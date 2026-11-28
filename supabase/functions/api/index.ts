@@ -11,7 +11,7 @@ import {
 } from "./db.ts";
 import { mailLeft, sendMail, smtpOn } from "./mail.ts";
 
-const SCRIPT_VERSION = '2026-11-26.1';   // vises af ?action=version
+const SCRIPT_VERSION = '2026-11-29.1';   // vises af ?action=version
 const CLUB = env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
 const SHORT = env('CLUB_SHORT', 'NKB');
 const APP_URL = env('APP_URL').replace(/\/?$/, '/');
@@ -1546,6 +1546,7 @@ async function tick_() {
   if (await prop('PUSH_PENDING') === '1') res.push(await ghDispatch_('push.yml'));
   try { if (await convStale_()) res.push('conventus:' + await conventusSync_()); } catch (e) { console.error('conventus', e); res.push('conventus:fejl'); }
   try { const iv = await inviteDrain_(); if (iv) res.push(iv); } catch (e) { console.error('invitationer', e); }
+  try { const pv = await trialTick_(); if (pv) res.push(pv); } catch (e) { console.error('prøvespillere', e); }
   try { await healthAlert_(); } catch (e) { console.error('healthAlert', e); }
   try { await statCleanup(); } catch { /* ok */ }
   await setProp('LAST_TICK', now.toISOString());
@@ -1819,6 +1820,194 @@ async function inviteDrain_() {   // fra tick_: send de næste invitationer
   return sent ? 'invitationer:' + sent : '';
 }
 
+// ---------- Prøvespillere (kun klubber med Conventus — i dag HØBK) ----------
+// Børn der er til prøvetræning (to gratis træninger, før de skal meldes ind). Trænere registrerer barnet (navn + forælderens e-mail)
+// og krydser af, når barnet er mødt. Efter anden prøvetræning sendes — dagen efter, kl. 8–20 — én mail til forælderen med link til
+// indmeldelse i Conventus på barnets hold. Mails sendes først, når en administrator har sendt en prøvemail med den aktuelle tekst
+// til sig selv og slået udsendelsen til (kv trial:on). Sletning: når barnet står i Conventus (14 dage efter) eller 90 dage efter
+// sidste prøvetræning. E-mailen vises kun for administratorer.
+// Kolonner: id, oprettet, navn, email, hold, traeninger (event-id'er adskilt af ;), sidst, mail ('' | sendt | fejl | springes over),
+//           mail_tid, fejl, af, medlem (tidspunkt hvor barnet blev fundet i Conventus)
+const TRIAL_FREE = 2, TRIAL_KEEP_DAYS = 90, TRIAL_MEMBER_DAYS = 14;
+const TRIAL_SUBJECT = 'Tak for prøvetræningen, {fornavn} – sådan melder I ind i {klub}';
+const TRIAL_TEXT = 'Kære forælder til {fornavn}\n\n' +
+  'Tak fordi {fornavn} har været med til prøvetræning på {hold} – det har været dejligt at have {fornavn} med på banen!\n\n' +
+  'Hos os kan man prøve to træninger gratis. Har {fornavn} lyst til at fortsætte, skal {fornavn} meldes ind i klubben inden næste træning. Det tager et par minutter her:\n{link}\n\n' +
+  'Når {fornavn} er meldt ind, kan I bruge klubbens app på {app}. Der finder I træningstider, nyheder fra trænerne og kan melde afbud.\n\n' +
+  'Har I spørgsmål, er I velkomne til at skrive til ungdomsudvalget på {kontakt}.\n\n' +
+  'Vi håber at se {fornavn} igen!\n\nSportslige hilsner\n{klub} – Ungdomsudvalget';
+const trialEid_ = (x) => { const v = clean_(x, 120); return /^t:\d{4}-\d{2}-\d{2}:[\w .æøåÆØÅ\/:-]+$/.test(v) ? v : ''; };
+const trialDay_ = (eid) => String(eid).slice(2, 12);
+const trialIds_ = (r) => String(r[5] || '').split(';').map((x) => x.trim()).filter(String);
+async function trialCfg_() {
+  return { subject: await prop('trial:subject') || TRIAL_SUBJECT, text: await prop('trial:text') || TRIAL_TEXT,
+    contact: await prop('trial:contact') || '', on: await prop('trial:on') === '1', tested: await prop('trial:tested') || '' };
+}
+// Conventus-gruppen til barnets hold: et træningshold med online-tilmelding, hvis titel rummer holdnavnet ("Bredde 1" ≠ "Bredde 10")
+async function trialGroup_(hold) {
+  const h = fold_(String(hold).split('/').pop()); if (!h) return null;
+  const re = new RegExp('(^| )' + h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^0-9])');
+  const hits = (await data('Conventus grupper')).filter((r) => r[0] && String(r[12]) === 'ja' && String(r[13]) === 'true' && String(r[4]) !== 'false' && re.test(fold_(r[1])));
+  hits.sort((a, b) => (/ungdom/.test(fold_(b[1])) ? 1 : 0) - (/ungdom/.test(fold_(a[1])) ? 1 : 0));
+  return hits[0] ? { id: String(hits[0][0]), title: String(hits[0][1]) } : null;
+}
+function trialLink_(gid) {
+  return 'https://www.conventus.dk/dataudv/www/new_tilmelding.php?foreningsid=' + encodeURIComponent(env('CONVENTUS_FORENING', '6493')) + (gid ? '&gruppe=' + encodeURIComponent(gid) : '');
+}
+async function trialMailOf_(cfg, name, hold, n) {
+  const g = await trialGroup_(hold), first = String(name).trim().split(/\s+/)[0] || String(name);
+  const fill = (s) => String(s).replace(/\{fornavn\}/g, first).replace(/\{navn\}/g, name).replace(/\{hold\}/g, String(hold).split('/').pop() || 'træningen')
+    .replace(/\{antal\}/g, String(n)).replace(/\{link\}/g, trialLink_(g && g.id)).replace(/\{kontakt\}/g, cfg.contact || 'klubben')
+    .replace(/\{app\}/g, APP_URL.replace(/^https?:\/\//, '').replace(/\/$/, '')).replace(/\{klub\}/g, CLUB);
+  return { subject: fill(cfg.subject), group: g, body: fill(cfg.text) +
+    '\n\n—\nDu får denne mail, fordi ' + name + ' har været til prøvetræning i ' + CLUB + '. Vi gemmer kun ' + first + 's navn og din e-mail til brug for ' +
+    'prøvetræningen og sletter dem igen, når ' + first + ' er meldt ind, eller senest 3 måneder efter sidste prøvetræning.' };
+}
+const trialHash_ = (cfg) => sha256hex_(cfg.subject + '\n' + cfg.text + '\n' + cfg.contact);
+function trialOut_(r, admin) {
+  const ids = trialIds_(r);
+  return { id: String(r[0]), name: String(r[2]), hold: String(r[4]), sessions: ids, count: ids.length, last: r[6] ? new Date(ts_(r[6])).toISOString() : '',
+    mail: String(r[7]), mailAt: r[8] ? new Date(ts_(r[8])).toISOString() : '', err: admin ? String(r[9]) : '', by: String(r[10]),
+    member: !!r[11], hasEmail: validEmail_(String(r[3])), email: admin ? String(r[3]) : '' };
+}
+async function trialList_(b) {
+  if (!convOn_()) return { ok: false, error: 'Prøvespillere kræver Conventus' };
+  const t = await exTrainer_(b); if (t.err) return t.err;
+  const kids = (await data('Prøvespillere')).filter((r) => r[0]).map((r) => trialOut_(r, t.admin));
+  const cfg = await trialCfg_(), out = { ok: true, kids, on: cfg.on, free: TRIAL_FREE, admin: t.admin };
+  if (t.admin) Object.assign(out, { cfg: { subject: cfg.subject, text: cfg.text, contact: cfg.contact, tested: !!cfg.tested && cfg.tested === await trialHash_(cfg) }, mailLeft: await mailLeft() });
+  return out;
+}
+async function trialSave_(b) {   // ny eller ret: {id?, name, email, hold, eid?} — eid krydser barnet af til den træning med det samme
+  if (!convOn_()) return { ok: false, error: 'Prøvespillere kræver Conventus' };
+  const t = await exTrainer_(b); if (t.err) return t.err;
+  const name = clean_(b.name, 80).replace(/\s+/g, ' '), email = clean_(b.email, 120).toLowerCase(), hold = clean_(b.hold, 60), eid = b.eid ? trialEid_(b.eid) : '';
+  if (name.length < 2) return { ok: false, error: 'Skriv barnets navn' };
+  if (email && !validEmail_(email)) return { ok: false, error: 'Ugyldig e-mail' };
+  if (b.eid && !eid) return { ok: false, error: 'Ukendt træning' };
+  const who = clean_(t.ses.playerName || t.ses.email, 80);
+  return await withLock(async () => {
+    const L = await load('Prøvespillere');
+    if (b.id) {
+      const i = L.rows.findIndex((r) => String(r[0]) === String(b.id)); if (i < 0) return { ok: false, error: 'Findes ikke længere' };
+      const r = L.rows[i], mail = String(r[7]) === 'fejl' && email && email !== em_(r[3]) ? '' : r[7];   // ny e-mail efter en fejl → prøv igen
+      // e-mailen kan kun ændres — ikke læses — af trænere; tom e-mail fra en træner betyder "uændret"
+      await set('Prøvespillere', L.ids[i], 2, [name, email || (t.admin ? '' : r[3]), hold || r[4]]);
+      if (mail !== r[7]) await set('Prøvespillere', L.ids[i], 7, [mail, '', '']);
+      return { ok: true, id: String(r[0]) };
+    }
+    const key = fold_(name), dup = L.rows.find((r) => fold_(r[2]) === key);
+    if (dup) return { ok: false, error: name + ' er allerede registreret som prøvespiller', id: String(dup[0]) };
+    const id = newId_('pv'), now = new Date();
+    await append('Prøvespillere', [id, now, name, email, hold, eid, eid ? now : '', '', '', '', who, '']);
+    return { ok: true, id };
+  });
+}
+async function trialCheck_(b) {   // {id, eid, on} — mødt / ikke mødt til en træning
+  if (!convOn_()) return { ok: false, error: 'Prøvespillere kræver Conventus' };
+  const t = await exTrainer_(b); if (t.err) return t.err;
+  const eid = trialEid_(b.eid); if (!eid) return { ok: false, error: 'Ukendt træning' };
+  if (trialDay_(eid) > cph(new Date(), false)) return { ok: false, error: 'Man kan først krydse af på dagen' };
+  return await withLock(async () => {
+    const L = await load('Prøvespillere'), i = L.rows.findIndex((r) => String(r[0]) === String(b.id));
+    if (i < 0) return { ok: false, error: 'Findes ikke længere' };
+    let ids = trialIds_(L.rows[i]).filter((x) => x !== eid);
+    if (b.on) ids.push(eid);
+    ids = ids.sort().slice(-20);
+    await set('Prøvespillere', L.ids[i], 5, [ids.join(';'), ids.length ? new Date() : L.rows[i][6]]);
+    return { ok: true, count: ids.length, sessions: ids };
+  });
+}
+async function trialDel_(b) {
+  if (!convOn_()) return { ok: false, error: 'Prøvespillere kræver Conventus' };
+  const t = await exTrainer_(b); if (t.err) return t.err;
+  return await withLock(async () => {
+    const L = await load('Prøvespillere'), i = L.rows.findIndex((r) => String(r[0]) === String(b.id));
+    if (i >= 0) await del('Prøvespillere', [L.ids[i]]);
+    return { ok: true };
+  });
+}
+async function trialSkip_(b) {   // administrator: send ikke mail til dette barn (eller fortryd)
+  const ses = await session_(b.token);
+  if (!ses || !await isAdmin_(ses.email, ses.playerId)) return { ok: false, error: 'Kun administrator' };
+  return await withLock(async () => {
+    const L = await load('Prøvespillere'), i = L.rows.findIndex((r) => String(r[0]) === String(b.id));
+    if (i < 0) return { ok: false, error: 'Findes ikke længere' };
+    const cur = String(L.rows[i][7]);
+    if (cur === 'sendt') return { ok: false, error: 'Mailen er allerede sendt' };
+    await set('Prøvespillere', L.ids[i], 7, [b.skip ? 'springes over' : '', '', '']);
+    return { ok: true };
+  });
+}
+// Administrator: tekst, prøvemail og til/fra. {subject, text, contact, test?} gemmer og sender evt. en prøve; {on: true|false} slår til/fra.
+// Udsendelsen kan kun slås til, når der er sendt en prøve med præcis den gemte tekst.
+async function trialMail_(b) {
+  const ses = await session_(b.token);
+  if (!ses || !await isAdmin_(ses.email, ses.playerId)) return { ok: false, error: 'Kun administrator' };
+  if (!convOn_()) return { ok: false, error: 'Prøvespillere kræver Conventus' };
+  if (typeof b.on === 'boolean' && b.subject == null) {
+    const cfg = await trialCfg_();
+    if (b.on && cfg.tested !== await trialHash_(cfg)) return { ok: false, error: 'Send først en prøvemail til dig selv med den nuværende tekst' };
+    await setProp('trial:on', b.on ? '1' : '0');
+    return { ok: true, on: b.on };
+  }
+  const subject = clean_(b.subject, 140), txt = text_(b.text, 4000), contact = clean_(b.contact, 120).toLowerCase();
+  if (!subject) return { ok: false, error: 'Skriv et emne' };
+  if (!txt) return { ok: false, error: 'Skriv en tekst' };
+  if (!/\{link\}/.test(txt)) return { ok: false, error: 'Teksten skal indeholde {link} (linket til indmeldelse)' };
+  if (contact && !validEmail_(contact)) return { ok: false, error: 'Ugyldig kontakt-e-mail' };
+  if (/\{kontakt\}/.test(txt + subject) && !contact) return { ok: false, error: 'Skriv kontakt-e-mailen (bruges i {kontakt})' };
+  const old = await trialCfg_(), changed = old.subject !== subject || old.text !== txt || old.contact !== contact;
+  await setProp('trial:subject', subject); await setProp('trial:text', txt); await setProp('trial:contact', contact);
+  if (changed && !b.test) { await setProp('trial:on', '0'); await setProp('trial:tested', ''); }   // ny tekst skal godkendes igen
+  if (b.test) {
+    if (await mailLeft() < 1) return { ok: false, error: 'Klubbens e-mail-kvote er brugt lige nu — prøv igen om nogle timer' };
+    const cfg = await trialCfg_(), m = await trialMailOf_(cfg, 'Emma Hansen', clean_(b.hold, 60) || 'Ungdom/Bredde 1', 2);
+    try { await sendMail({ to: ses.email, subject: '[TEST] ' + m.subject, body: m.body }); }
+    catch (e) { return { ok: false, error: /kvote/.test(String(e)) ? 'Klubbens e-mail-kvote er brugt lige nu' : 'Mailen kunne ikke sendes' }; }
+    await setProp('trial:tested', await trialHash_(cfg));
+    if (changed) await setProp('trial:on', '0');
+    return { ok: true, test: true, group: m.group ? m.group.title : '', on: !changed && old.on };
+  }
+  return { ok: true, saved: true, on: changed ? false : old.on };
+}
+// Fra tick_: marker børn der er meldt ind, slet gamle, og send mails dagen efter anden prøvetræning
+async function trialTick_() {
+  if (!convOn_()) return '';
+  const L = await load('Prøvespillere'); if (!L.rows.length) return '';
+  const now = new Date(), today = cph(now, false), gone = [];
+  const cv = await convIdx_({});
+  for (let i = 0; i < L.rows.length; i++) {
+    const r = L.rows[i], last = ts_(r[6]) || ts_(r[1]);
+    if (r[11] && now.getTime() - ts_(r[11]) > TRIAL_MEMBER_DAYS * 86400000) { gone.push(L.ids[i]); continue; }
+    if (now.getTime() - last > TRIAL_KEEP_DAYS * 86400000) { gone.push(L.ids[i]); continue; }
+    if (!r[11] && cv.all.length) {   // står barnet nu i Conventus? Hele navnet, eller forælderens e-mail + samme fornavn
+      const k = nameKeys_(r[2])[0], first = k.split(' ')[0], em = em_(r[3]);
+      const hit = (cv.full[k] || []).length || (em && (cv.em[em] || []).some((m) => nameKeys_(m.name)[0].split(' ')[0] === first));
+      if (hit) { await set('Prøvespillere', L.ids[i], 11, [now]); r[11] = now; }
+    }
+  }
+  if (gone.length) await del('Prøvespillere', gone);
+  const cfg = await trialCfg_(), h = cphHour(now);
+  if (!cfg.on || h < 8 || h >= 20 || cfg.tested !== await trialHash_(cfg)) return gone.length ? 'prøve:-' + gone.length : '';
+  let n = Math.min(5, (await mailLeft()) - INV_RESERVE()), sent = 0;
+  const L2 = await load('Prøvespillere');
+  for (let i = 0; i < L2.rows.length && n > 0; i++) {
+    const r = L2.rows[i], ids = trialIds_(r);
+    if (r[7] || r[11] || ids.length < TRIAL_FREE || !validEmail_(String(r[3]))) continue;
+    if (trialDay_(ids[ids.length - 1]) >= today) continue;   // dagen efter sidste afkrydsning — så træneren kan nå at rette
+    try {
+      const m = await trialMailOf_(cfg, String(r[2]), String(r[4]), ids.length);
+      await sendMail({ to: String(r[3]), subject: m.subject, body: m.body });
+      await set('Prøvespillere', L2.ids[i], 7, ['sendt', new Date(), '']); sent++; n--;
+    } catch (e) {
+      if (/kvote/.test(String(e))) break;
+      await set('Prøvespillere', L2.ids[i], 7, ['fejl', new Date(), clean_(String(e && e.message || e), 200)]); n--;
+    }
+  }
+  return (sent ? 'prøvemail:' + sent : '') + (gone.length ? ' prøve:-' + gone.length : '');
+}
+
 // ---------- Engangsimport fra Google Sheet (flytning af en klub fra Apps Script) ----------
 // Apps Script-funktionen migrateToSupabase() sender fane for fane. Kræver engangsnøglen, hvis SHA-256 ligger i kv som import_token_sha.
 // importTab {token, tab, part, rows[][]} — part 0 tømmer tabellen først. importEnd {token, props{}} gemmer indstillinger og sletter nøglen.
@@ -1914,6 +2103,12 @@ async function route_(b) {
     case 'convSignup': return convSignup_();
     case 'inviteSave': return inviteSave_(b);
     case 'inviteStop': return inviteStop_(b);
+    case 'trialList': return trialList_(b);
+    case 'trialSave': return trialSave_(b);
+    case 'trialCheck': return trialCheck_(b);
+    case 'trialDel': return trialDel_(b);
+    case 'trialSkip': return trialSkip_(b);
+    case 'trialMail': return trialMail_(b);
     case 'export': return export_(b);
     case 'importTab': return importTab_(b);
     case 'importEnd': return importEnd_(b);
