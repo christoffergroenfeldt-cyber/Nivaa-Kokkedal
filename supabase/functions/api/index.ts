@@ -11,7 +11,7 @@ import {
 } from "./db.ts";
 import { mailLeft, sendMail, smtpOn } from "./mail.ts";
 
-const SCRIPT_VERSION = '2026-11-29.3';   // vises af ?action=version
+const SCRIPT_VERSION = '2026-11-29.4';   // vises af ?action=version
 const CLUB = env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
 const SHORT = env('CLUB_SHORT', 'NKB');
 const APP_URL = env('APP_URL').replace(/\/?$/, '/');
@@ -1547,6 +1547,7 @@ async function tick_() {
   try { if (await convStale_()) res.push('conventus:' + await conventusSync_()); } catch (e) { console.error('conventus', e); res.push('conventus:fejl'); }
   try { const iv = await inviteDrain_(); if (iv) res.push(iv); } catch (e) { console.error('invitationer', e); }
   try { const pv = await trialTick_(); if (pv) res.push(pv); } catch (e) { console.error('prøvespillere', e); }
+  try { await attCleanup_(); } catch (e) { console.error('fremmøde', e); }
   try { await healthAlert_(); } catch (e) { console.error('healthAlert', e); }
   try { await statCleanup(); } catch { /* ok */ }
   await setProp('LAST_TICK', now.toISOString());
@@ -1851,54 +1852,112 @@ async function trialGroup_(hold) {
   hits.sort((a, b) => (/ungdom/.test(fold_(b[1])) ? 1 : 0) - (/ungdom/.test(fold_(a[1])) ? 1 : 0));
   return hits[0] ? { id: String(hits[0][0]), title: String(hits[0][1]) } : null;
 }
-// ---------- Holdets medlemmer fra Conventus (Fremmøde) ----------
-// Træneren ser navnene på de Conventus-medlemmer, der står på holdet. Hvem der må se hvad, bestemmer administratorerne under
-// Trænere (hele grupper som "Ungdom" eller enkelte hold som "Ungdom/Bredde 1") — eller Conventus selv, hvis træneren står som
-// leder af gruppen i Conventus (matchet på e-mail). Administratorer ser alle hold. Kun navne, aldrig e-mails.
+// ---------- Holdets medlemmer fra Conventus + fremmøde (Fremmøde) ----------
+// Træneren ser navnene på de børn, der står på holdet i Conventus, og krydser af, hvem der var til træning (erstatter papirlisterne).
+// Hvem der må se hvad, bestemmer administratorerne under Trænere (hele grupper som "Ungdom" eller enkelte hold som "Ungdom/Bredde 1")
+// — eller Conventus selv, hvis træneren står som leder af gruppen i Conventus (matchet på e-mail). Administratorer ser alle hold.
+// Kun børn: ungdomshold kobles kun til Conventus-grupper med "Ungdom" eller "MiniTon" i titlen. Kun navne, aldrig e-mails.
 // Holdnavnet fra appen ("Ungdom/Bredde 1", "Ungdom/Elite 3 + Senior 2") kobles til træningsgrupper, hvis titel rummer
-// navnet ("1.0 Ungdom Bredde 1 - …", "1.2 Ungdom Elite træning 3 - …", "3.2 Senior 2 - …"); "+" giver flere grupper.
+// navnet ("1.0 Ungdom Bredde 1 - …", "1.2 Ungdom Elite træning 3 - …"); "+" giver flere grupper.
 function rosterGroups_(hold, grows) {
-  const out = [];
+  const out = [], youth = String(hold).split('/')[0] === 'Ungdom';
   String(hold).split('/').pop().split('+').map((x) => fold_(x)).filter(String).forEach((part) => {
     const w = part.split(' ').map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
     const re = new RegExp('(^| )' + w.join('( [^ 0-9]+)? ') + '($|[^0-9])');
-    const hits = grows.filter((r) => r[0] && String(r[12]) === 'ja' && String(r[4]) !== 'false' && re.test(fold_(r[1])));
+    const hits = grows.filter((r) => r[0] && String(r[12]) === 'ja' && String(r[4]) !== 'false' && re.test(fold_(r[1])) && (!youth || /ungdom|miniton/.test(fold_(r[1]))));
     hits.sort((a, b) => (/ungdom/.test(fold_(b[1])) ? 1 : 0) - (/ungdom/.test(fold_(a[1])) ? 1 : 0));
     if (hits[0] && !out.some((g) => g.id === String(hits[0][0]))) out.push({ id: String(hits[0][0]), title: String(hits[0][1]) });
   });
   return out;
 }
-async function teamRoster_(b) {
-  if (!convOn_()) return { ok: false, error: 'Holdlister kræver Conventus' };
+const rosterSplit_ = (x) => String(x || '').split(';').map((t) => t.trim()).filter(String);
+async function rosterCtx_(b) {   // {ses, can(hold) → Conventus-grupper træneren må se på holdet, members(groups)} — ellers {err}
+  if (!convOn_()) return { err: { ok: false, error: 'Holdlister kræver Conventus' } };
   const ses = await session_(b.token);
-  if (!ses) return { ok: false, error: 'login', message: 'Log ind igen' };
+  if (!ses) return { err: { ok: false, error: 'login', message: 'Log ind igen' } };
   const admin = await isAdmin_(ses.email, ses.playerId), tr = trainerOf_(await data('Trænere'), ses.email);
-  const crows = await data('Conventus'), grows = await data('Conventus grupper'), em = em_(ses.email);
-  const split = (x) => String(x || '').split(';').map((t) => t.trim()).filter(String);
-  const leads = []; crows.forEach((r) => { if (em && em_(r[5]) === em) split(r[3]).forEach((t) => { if (leads.indexOf(t) < 0) leads.push(t); }); });
-  if (!admin && !tr.groups.length && !leads.length) return { ok: false, error: 'Kun for trænere' };
+  const crows = await data('Conventus'), grows = await data('Conventus grupper'), em = em_(ses.email), leads = [];
+  crows.forEach((r) => { if (em && em_(r[5]) === em) rosterSplit_(r[3]).forEach((t) => { if (leads.indexOf(t) < 0) leads.push(t); }); });
+  if (!admin && !tr.groups.length && !leads.length) return { err: { ok: false, error: 'Kun for trænere' } };
+  const can = (hold) => {
+    const groups = rosterGroups_(hold, grows);
+    const byAdmin = admin || tr.groups.indexOf(hold) >= 0 || tr.groups.indexOf(hold.split('/')[0]) >= 0;
+    return byAdmin ? { groups, ok: true } : { groups: groups.filter((g) => leads.indexOf(g.title) >= 0), ok: groups.some((g) => leads.indexOf(g.title) >= 0) };
+  };
+  const members = (groups) => {
+    const titles = groups.map((g) => g.title), seen = {}, out = [];
+    crows.forEach((r) => {
+      if (!r[1] || !r[0]) return;
+      const isM = rosterSplit_(r[2]).some((t) => titles.indexOf(t) >= 0), isL = rosterSplit_(r[3]).some((t) => titles.indexOf(t) >= 0);
+      if (!isM && !isL) return;
+      const k = String(r[0]); if (seen[k]) return; seen[k] = 1;
+      out.push({ cid: k, name: String(r[1]), leader: isL && !isM });
+    });
+    return out.sort((x, y) => Number(x.leader) - Number(y.leader) || x.name.localeCompare(y.name, 'da'));
+  };
+  return { ses, admin, can, members };
+}
+const attHold_ = (eid) => { const p = String(eid).slice(13).split(':'); return p[0] + (p[1] ? '/' + p.slice(1).join(':') : ''); };   // t:2026-11-30:Ungdom:Bredde 1 → Ungdom/Bredde 1
+const shortGroup_ = (t) => String(t).replace(/^[0-9.]+\s*/, '').split(' - ')[0];
+// {holds:[…], eids:[…]?} → navne pr. hold + hvem der er krydset af til de viste træninger
+async function teamRoster_(b) {
+  const x = await rosterCtx_(b); if (x.err) return x.err;
   const holds = (Array.isArray(b.holds) ? b.holds : []).map((h) => clean_(h, 60)).filter(String).slice(0, 40);
   const rosters = {}, denied = [];
   holds.forEach((hold) => {
     if (rosters[hold]) return;
-    const groups = rosterGroups_(hold, grows);
-    const byAdmin = admin || tr.groups.indexOf(hold) >= 0 || tr.groups.indexOf(hold.split('/')[0]) >= 0;
-    const mine = groups.filter((g) => leads.indexOf(g.title) >= 0);
-    const show = byAdmin ? groups : mine;
-    if (!show.length) { if (!byAdmin) denied.push(hold); else rosters[hold] = { groups: [], members: [] }; return; }
-    const titles = show.map((g) => g.title), seen = {}, members = [];
-    crows.forEach((r) => {
-      if (!r[1]) return;
-      const gm = split(r[2]), gl = split(r[3]);
-      const isM = gm.some((t) => titles.indexOf(t) >= 0), isL = gl.some((t) => titles.indexOf(t) >= 0);
-      if (!isM && !isL) return;
-      const k = String(r[0]); if (seen[k]) return; seen[k] = 1;
-      members.push({ name: String(r[1]), leader: isL && !isM });
-    });
-    members.sort((x, y) => Number(x.leader) - Number(y.leader) || x.name.localeCompare(y.name, 'da'));
-    rosters[hold] = { groups: show.map((g) => g.title.replace(/^[0-9.]+\s*/, '').split(' - ')[0]), members };
+    const c = x.can(hold);
+    if (!c.ok) { denied.push(hold); return; }
+    rosters[hold] = { groups: c.groups.map((g) => shortGroup_(g.title)), members: x.members(c.groups) };
   });
-  return { ok: true, rosters, denied, synced: Number(await prop('CONV_SYNC') || 0) };
+  const eids = (Array.isArray(b.eids) ? b.eids : []).map((e) => trialEid_(e)).filter((e) => e && rosters[attHold_(e)]).slice(0, 80), att = {};
+  if (eids.length) {
+    const rows = await sql`select traening, conventus_id from ${sql(TABS['Fremmøde'].t)} where traening in ${sql(eids)}`;
+    rows.forEach((r) => { (att[r.traening] = att[r.traening] || []).push(String(r.conventus_id)); });
+  }
+  return { ok: true, rosters, denied, att, synced: Number(await prop('CONV_SYNC') || 0) };
+}
+// {eid, cid, on} — barnet var / var ikke til træningen. Fra dagen selv og 14 dage tilbage.
+async function attSet_(b) {
+  const x = await rosterCtx_(b); if (x.err) return x.err;
+  const eid = trialEid_(b.eid); if (!eid) return { ok: false, error: 'Ukendt træning' };
+  const day = trialDay_(eid), today = cph(new Date(), false), oldest = cph(new Date(Date.now() - 14 * 86400000), false);
+  if (day > today) return { ok: false, error: 'Man kan først krydse af på dagen' };
+  if (day < oldest) return { ok: false, error: 'Træningen er mere end 14 dage gammel' };
+  const hold = attHold_(eid), c = x.can(hold);
+  if (!c.ok) return { ok: false, error: 'Du er ikke træner for ' + hold.split('/').pop() };
+  const m = x.members(c.groups).find((y) => y.cid === String(b.cid));
+  if (!m) return { ok: false, error: 'Barnet står ikke på holdet i Conventus' };
+  const T = TABS['Fremmøde'].t;
+  if (b.on) await sql`insert into ${sql(T)} (traening, dag, hold, conventus_id, navn, af, tidspunkt)
+    values (${eid}, ${day}, ${hold}, ${m.cid}, ${m.name}, ${clean_(x.ses.playerName || x.ses.email, 80)}, ${new Date()}) on conflict (traening, conventus_id) do nothing`;
+  else await sql`delete from ${sql(T)} where traening = ${eid} and conventus_id = ${m.cid}`;
+  const n = await sql`select count(*)::int as n from ${sql(T)} where traening = ${eid}`;
+  return { ok: true, on: !!b.on, n: n[0].n };
+}
+// Oversigt: {from, to, holds:[…]} (højst 190 dage) → pr. hold: antal træninger med afkrydsning og hvor mange gange hvert barn var der
+async function attStats_(b) {
+  const x = await rosterCtx_(b); if (x.err) return x.err;
+  const re = /^\d{4}-\d{2}-\d{2}$/, from = String(b.from || ''), to = String(b.to || '');
+  if (!re.test(from) || !re.test(to) || from > to) return { ok: false, error: 'Vælg en periode' };
+  if ((Date.parse(to) - Date.parse(from)) / 86400000 > 190) return { ok: false, error: 'Højst et halvt år ad gangen' };
+  const rows = await sql`select traening, hold, conventus_id, navn from ${sql(TABS['Fremmøde'].t)} where dag >= ${from} and dag <= ${to}`;
+  const holds = (Array.isArray(b.holds) ? b.holds : []).map((h) => clean_(h, 60)).filter(String).slice(0, 40);
+  rows.forEach((r) => { if (holds.indexOf(String(r.hold)) < 0) holds.push(String(r.hold)); });
+  const out = {};
+  holds.forEach((hold) => {
+    const c = x.can(hold); if (!c.ok) return;
+    const mine = rows.filter((r) => String(r.hold) === hold), sessions = {}, kids = {};
+    x.members(c.groups).filter((m) => !m.leader).forEach((m) => { kids[m.cid] = { name: m.name, n: 0, member: true }; });
+    mine.forEach((r) => { sessions[r.traening] = 1; const k = String(r.conventus_id); (kids[k] = kids[k] || { name: String(r.navn), n: 0, member: false }).n++; });
+    const list = Object.keys(kids).map((k) => kids[k]).sort((p, q) => q.n - p.n || p.name.localeCompare(q.name, 'da'));
+    out[hold] = { groups: c.groups.map((g) => shortGroup_(g.title)), sessions: Object.keys(sessions).length, kids: list };
+  });
+  return { ok: true, holds: out, from, to };
+}
+async function attCleanup_() {   // fremmøde gemmes i 400 dage
+  if (!convOn_()) return;
+  await sql`delete from ${sql(TABS['Fremmøde'].t)} where dag < ${cph(new Date(Date.now() - 400 * 86400000), false)}`;
 }
 function trialLink_(gid) {
   return 'https://www.conventus.dk/dataudv/www/new_tilmelding.php?foreningsid=' + encodeURIComponent(env('CONVENTUS_FORENING', '6493')) + (gid ? '&gruppe=' + encodeURIComponent(gid) : '');
@@ -2159,6 +2218,8 @@ async function route_(b) {
     case 'trialSkip': return trialSkip_(b);
     case 'trialMail': return trialMail_(b);
     case 'teamRoster': return teamRoster_(b);
+    case 'attSet': return attSet_(b);
+    case 'attStats': return attStats_(b);
     case 'export': return export_(b);
     case 'importTab': return importTab_(b);
     case 'importEnd': return importEnd_(b);
