@@ -11,7 +11,7 @@ import {
 } from "./db.ts";
 import { mailLeft, sendMail, smtpOn } from "./mail.ts";
 
-const SCRIPT_VERSION = '2026-11-29.2';   // vises af ?action=version
+const SCRIPT_VERSION = '2026-11-29.3';   // vises af ?action=version
 const CLUB = env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
 const SHORT = env('CLUB_SHORT', 'NKB');
 const APP_URL = env('APP_URL').replace(/\/?$/, '/');
@@ -1851,6 +1851,55 @@ async function trialGroup_(hold) {
   hits.sort((a, b) => (/ungdom/.test(fold_(b[1])) ? 1 : 0) - (/ungdom/.test(fold_(a[1])) ? 1 : 0));
   return hits[0] ? { id: String(hits[0][0]), title: String(hits[0][1]) } : null;
 }
+// ---------- Holdets medlemmer fra Conventus (Fremmøde) ----------
+// Træneren ser navnene på de Conventus-medlemmer, der står på holdet. Hvem der må se hvad, bestemmer administratorerne under
+// Trænere (hele grupper som "Ungdom" eller enkelte hold som "Ungdom/Bredde 1") — eller Conventus selv, hvis træneren står som
+// leder af gruppen i Conventus (matchet på e-mail). Administratorer ser alle hold. Kun navne, aldrig e-mails.
+// Holdnavnet fra appen ("Ungdom/Bredde 1", "Ungdom/Elite 3 + Senior 2") kobles til træningsgrupper, hvis titel rummer
+// navnet ("1.0 Ungdom Bredde 1 - …", "1.2 Ungdom Elite træning 3 - …", "3.2 Senior 2 - …"); "+" giver flere grupper.
+function rosterGroups_(hold, grows) {
+  const out = [];
+  String(hold).split('/').pop().split('+').map((x) => fold_(x)).filter(String).forEach((part) => {
+    const w = part.split(' ').map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    const re = new RegExp('(^| )' + w.join('( [^ 0-9]+)? ') + '($|[^0-9])');
+    const hits = grows.filter((r) => r[0] && String(r[12]) === 'ja' && String(r[4]) !== 'false' && re.test(fold_(r[1])));
+    hits.sort((a, b) => (/ungdom/.test(fold_(b[1])) ? 1 : 0) - (/ungdom/.test(fold_(a[1])) ? 1 : 0));
+    if (hits[0] && !out.some((g) => g.id === String(hits[0][0]))) out.push({ id: String(hits[0][0]), title: String(hits[0][1]) });
+  });
+  return out;
+}
+async function teamRoster_(b) {
+  if (!convOn_()) return { ok: false, error: 'Holdlister kræver Conventus' };
+  const ses = await session_(b.token);
+  if (!ses) return { ok: false, error: 'login', message: 'Log ind igen' };
+  const admin = await isAdmin_(ses.email, ses.playerId), tr = trainerOf_(await data('Trænere'), ses.email);
+  const crows = await data('Conventus'), grows = await data('Conventus grupper'), em = em_(ses.email);
+  const split = (x) => String(x || '').split(';').map((t) => t.trim()).filter(String);
+  const leads = []; crows.forEach((r) => { if (em && em_(r[5]) === em) split(r[3]).forEach((t) => { if (leads.indexOf(t) < 0) leads.push(t); }); });
+  if (!admin && !tr.groups.length && !leads.length) return { ok: false, error: 'Kun for trænere' };
+  const holds = (Array.isArray(b.holds) ? b.holds : []).map((h) => clean_(h, 60)).filter(String).slice(0, 40);
+  const rosters = {}, denied = [];
+  holds.forEach((hold) => {
+    if (rosters[hold]) return;
+    const groups = rosterGroups_(hold, grows);
+    const byAdmin = admin || tr.groups.indexOf(hold) >= 0 || tr.groups.indexOf(hold.split('/')[0]) >= 0;
+    const mine = groups.filter((g) => leads.indexOf(g.title) >= 0);
+    const show = byAdmin ? groups : mine;
+    if (!show.length) { if (!byAdmin) denied.push(hold); else rosters[hold] = { groups: [], members: [] }; return; }
+    const titles = show.map((g) => g.title), seen = {}, members = [];
+    crows.forEach((r) => {
+      if (!r[1]) return;
+      const gm = split(r[2]), gl = split(r[3]);
+      const isM = gm.some((t) => titles.indexOf(t) >= 0), isL = gl.some((t) => titles.indexOf(t) >= 0);
+      if (!isM && !isL) return;
+      const k = String(r[0]); if (seen[k]) return; seen[k] = 1;
+      members.push({ name: String(r[1]), leader: isL && !isM });
+    });
+    members.sort((x, y) => Number(x.leader) - Number(y.leader) || x.name.localeCompare(y.name, 'da'));
+    rosters[hold] = { groups: show.map((g) => g.title.replace(/^[0-9.]+\s*/, '').split(' - ')[0]), members };
+  });
+  return { ok: true, rosters, denied, synced: Number(await prop('CONV_SYNC') || 0) };
+}
 function trialLink_(gid) {
   return 'https://www.conventus.dk/dataudv/www/new_tilmelding.php?foreningsid=' + encodeURIComponent(env('CONVENTUS_FORENING', '6493')) + (gid ? '&gruppe=' + encodeURIComponent(gid) : '');
 }
@@ -2109,6 +2158,7 @@ async function route_(b) {
     case 'trialDel': return trialDel_(b);
     case 'trialSkip': return trialSkip_(b);
     case 'trialMail': return trialMail_(b);
+    case 'teamRoster': return teamRoster_(b);
     case 'export': return export_(b);
     case 'importTab': return importTab_(b);
     case 'importEnd': return importEnd_(b);
