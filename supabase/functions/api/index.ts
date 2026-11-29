@@ -11,7 +11,7 @@ import {
 } from "./db.ts";
 import { mailLeft, sendMail, smtpOn } from "./mail.ts";
 
-const SCRIPT_VERSION = '2026-11-29.1';   // vises af ?action=version
+const SCRIPT_VERSION = '2026-11-29.2';   // vises af ?action=version
 const CLUB = env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
 const SHORT = env('CLUB_SHORT', 'NKB');
 const APP_URL = env('APP_URL').replace(/\/?$/, '/');
@@ -1963,7 +1963,7 @@ async function trialMail_(b) {
   if (b.test) {
     if (await mailLeft() < 1) return { ok: false, error: 'Klubbens e-mail-kvote er brugt lige nu — prøv igen om nogle timer' };
     const cfg = await trialCfg_(), m = await trialMailOf_(cfg, 'Emma Hansen', clean_(b.hold, 60) || 'Ungdom/Bredde 1', 2);
-    try { await sendMail({ to: ses.email, subject: '[TEST] ' + m.subject, body: m.body }); }
+    try { await sendMail({ to: ses.email, subject: '[TEST] ' + m.subject, body: m.body, replyTo: cfg.contact }); }
     catch (e) { return { ok: false, error: /kvote/.test(String(e)) ? 'Klubbens e-mail-kvote er brugt lige nu' : 'Mailen kunne ikke sendes' }; }
     await setProp('trial:tested', await trialHash_(cfg));
     if (changed) await setProp('trial:on', '0');
@@ -1998,7 +1998,7 @@ async function trialTick_() {
     if (trialDay_(ids[ids.length - 1]) >= today) continue;   // dagen efter sidste afkrydsning — så træneren kan nå at rette
     try {
       const m = await trialMailOf_(cfg, String(r[2]), String(r[4]), ids.length);
-      await sendMail({ to: String(r[3]), subject: m.subject, body: m.body });
+      await sendMail({ to: String(r[3]), subject: m.subject, body: m.body, replyTo: cfg.contact });   // svar går til kontakt-e-mailen (USU)
       await set('Prøvespillere', L2.ids[i], 7, ['sendt', new Date(), '']); sent++; n--;
     } catch (e) {
       if (/kvote/.test(String(e))) break;

@@ -30,17 +30,19 @@ export async function mailLeft() {
   return Math.max(0, LIMIT - await statGet([dayKey()]));
 }
 
-export async function sendMail(m: { to: string; subject: string; body: string; name?: string }) {
+// replyTo (valgfri): svar på mailen går til den adresse i stedet for til afsenderen (fx ungdomsudvalgets e-mail ved prøvespillere).
+export async function sendMail(m: { to: string; subject: string; body: string; name?: string; replyTo?: string }) {
   if (!mailConfigured()) throw new Error('Mail er ikke sat op (SMTP_USER/SMTP_PASS eller RESEND_API_KEY mangler)');
   if (await mailLeft() < 1) throw new Error('kvote');
   const name = m.name || env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
+  const replyTo = /^[^\s@,]+@[^\s@,]+\.[^\s@,]{2,}$/.test(String(m.replyTo || '').trim()) ? String(m.replyTo).trim() : '';
   if (!DRYRUN && SMTP) {
     try {
       if (!transport) transport = nodemailer.createTransport({
         host: env('SMTP_HOST', 'smtp.gmail.com'), port: Number(env('SMTP_PORT', '465')), secure: true,
         auth: { user: env('SMTP_USER'), pass: env('SMTP_PASS') },
       });
-      await transport.sendMail({ from: { name, address: env('MAIL_FROM') || env('SMTP_USER') }, to: m.to, subject: m.subject, text: m.body });
+      await transport.sendMail({ from: { name, address: env('MAIL_FROM') || env('SMTP_USER') }, to: m.to, subject: m.subject, text: m.body, ...(replyTo ? { replyTo } : {}) });
       await bump(dayKey(), m.to.split(',').length);
       return;
     } catch (e) {
@@ -52,14 +54,14 @@ export async function sendMail(m: { to: string; subject: string; body: string; n
     console.log('MAIL(dryrun) til ' + m.to + ': ' + m.subject + '\n' + m.body);
   } else if (RELAY) {
     const r = await fetch(RELAY, { method: 'POST', headers: { 'Content-Type': 'text/plain' }, redirect: 'follow',
-      body: JSON.stringify({ action: 'relayMail', key: env('REG_KEY'), to: m.to, subject: m.subject, body: m.body, name }) });
+      body: JSON.stringify({ action: 'relayMail', key: env('REG_KEY'), to: m.to, subject: m.subject, body: m.body, name, replyTo }) });
     const j = await r.json().catch(() => null);
     if (!j || !j.ok) throw new Error('Mail-relæ: ' + ((j && j.error) || 'HTTP ' + r.status));
   } else if (RESEND) {
     const from = env('MAIL_FROM') || ('NKB <onboarding@resend.dev>');
     const r = await fetch('https://api.resend.com/emails', {
       method: 'POST', headers: { Authorization: 'Bearer ' + RESEND, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ from: from.includes('<') ? from : name + ' <' + from + '>', to: m.to.split(',').map((x) => x.trim()).filter(Boolean), subject: m.subject, text: m.body }),
+      body: JSON.stringify({ from: from.includes('<') ? from : name + ' <' + from + '>', to: m.to.split(',').map((x) => x.trim()).filter(Boolean), subject: m.subject, text: m.body, ...(replyTo ? { reply_to: replyTo } : {}) }),
     });
     if (!r.ok) throw new Error('Resend ' + r.status + ': ' + (await r.text()).slice(0, 200));
   } else {
@@ -67,7 +69,7 @@ export async function sendMail(m: { to: string; subject: string; body: string; n
       host: env('SMTP_HOST', 'smtp.gmail.com'), port: Number(env('SMTP_PORT', '465')), secure: true,
       auth: { user: env('SMTP_USER'), pass: env('SMTP_PASS') },
     });
-    await transport.sendMail({ from: { name, address: env('MAIL_FROM') || env('SMTP_USER') }, to: m.to, subject: m.subject, text: m.body });
+    await transport.sendMail({ from: { name, address: env('MAIL_FROM') || env('SMTP_USER') }, to: m.to, subject: m.subject, text: m.body, ...(replyTo ? { replyTo } : {}) });
   }
   await bump(dayKey(), m.to.split(',').length);
 }
