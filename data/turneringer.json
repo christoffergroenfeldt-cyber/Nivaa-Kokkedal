@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:02:31+00:00",
+ "updated": "2026-11-30T17:02:22+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -13191,7 +13191,7 @@
    "start": "2026-12-10",
    "end": "2026-12-10",
    "week": "50",
-   "deadline": "2026-11-30",
+   "deadline": "2026-12-02",
    "organiser": "Aftensmad EFTERSKOLEMESTERSKABER",
    "classes": [
     {
@@ -15430,9 +15430,11 @@
   {
    "id": "117292",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117292,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#117292"
    },
    "entryOpen": true,
@@ -19411,56 +19413,101 @@
    "organiser": "VICTOR LMU, Højbjerg U10-U18 CD",
    "classes": [
     {
-     "raw": "U10 C,D",
+     "raw": "U10 C",
      "ages": [
       "U10"
      ],
      "levels": [
-      "C",
+      "C"
+     ],
+     "days": "lø 30-sø 31"
+    },
+    {
+     "raw": "U10 D",
+     "ages": [
+      "U10"
+     ],
+     "levels": [
       "D"
      ],
      "days": "lø 30-sø 31"
     },
     {
-     "raw": "U12 C,D",
+     "raw": "U12 C",
      "ages": [
       "U12"
      ],
      "levels": [
-      "C",
+      "C"
+     ],
+     "days": "lø 30-sø 31"
+    },
+    {
+     "raw": "U12 D",
+     "ages": [
+      "U12"
+     ],
+     "levels": [
       "D"
      ],
      "days": "lø 30-sø 31"
     },
     {
-     "raw": "U14 C,D",
+     "raw": "U14 C",
      "ages": [
       "U14"
      ],
      "levels": [
-      "C",
+      "C"
+     ],
+     "days": "lø 30-sø 31"
+    },
+    {
+     "raw": "U14 D",
+     "ages": [
+      "U14"
+     ],
+     "levels": [
       "D"
      ],
      "days": "lø 30-sø 31"
     },
     {
-     "raw": "U16 C,D",
+     "raw": "U16 C",
      "ages": [
       "U16"
      ],
      "levels": [
-      "C",
+      "C"
+     ],
+     "days": "lø 30-sø 31"
+    },
+    {
+     "raw": "U16 D",
+     "ages": [
+      "U16"
+     ],
+     "levels": [
       "D"
      ],
      "days": "lø 30-sø 31"
     },
     {
-     "raw": "U18 C,D",
+     "raw": "U18 C",
      "ages": [
       "U18"
      ],
      "levels": [
-      "C",
+      "C"
+     ],
+     "days": "lø 30-sø 31"
+    },
+    {
+     "raw": "U18 D",
+     "ages": [
+      "U18"
+     ],
+     "levels": [
       "D"
      ],
      "days": "lø 30-sø 31"

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T05:15:51+00:00",
+  "updated": "2026-11-30T17:15:31+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -12,6 +12,17 @@
       "standing": [
         {
           "pos": "1",
+          "team": "Humlebæk 4",
+          "teamID": "122688",
+          "isUs": false,
+          "played": "5",
+          "won": "5",
+          "score": "26-4",
+          "sets": "56-12",
+          "points": "14"
+        },
+        {
+          "pos": "2",
           "team": "Slangerup 4",
           "teamID": "122691",
           "isUs": false,
@@ -20,17 +31,6 @@
           "score": "25-5",
           "sets": "54-18",
           "points": "13"
-        },
-        {
-          "pos": "2",
-          "team": "Humlebæk 4",
-          "teamID": "122688",
-          "isUs": false,
-          "played": "4",
-          "won": "4",
-          "score": "20-4",
-          "sets": "44-12",
-          "points": "11"
         },
         {
           "pos": "3",
@@ -125,10 +125,10 @@
           "team": "St. Lyngby 1",
           "teamID": "122694",
           "isUs": false,
-          "played": "3",
+          "played": "4",
           "won": "0",
-          "score": "4-14",
-          "sets": "12-30",
+          "score": "4-20",
+          "sets": "12-42",
           "points": "1"
         }
       ],
