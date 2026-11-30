@@ -68,12 +68,6 @@
     "t": "Invitationen er lagt ud"
    }
   ],
-  "123656": [
-   {
-    "d": "2026-11-18",
-    "t": "Ny turnering i kalenderen"
-   }
-  ],
   "119983": [
    {
     "d": "2026-11-19",
@@ -388,6 +382,14 @@
   ],
   "117187": [
    {
+    "d": "2026-11-30",
+    "t": "Nye rækker: SEN B,C,D"
+   },
+   {
+    "d": "2026-11-30",
+    "t": "Rækker fjernet: SEN C,D"
+   },
+   {
     "d": "2026-11-23",
     "t": "Invitationen er lagt ud"
    },
@@ -556,6 +558,10 @@
   ],
   "118861": [
    {
+    "d": "2026-11-30",
+    "t": "Datoen er ændret til lør 23. jan (var lør 23. jan–søn 24. jan)"
+   },
+   {
     "d": "2026-11-29",
     "t": "Invitationen er lagt ud"
    },
@@ -563,12 +569,25 @@
     "d": "2026-11-29",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
+  ],
+  "x3d9185f66b": [
+   {
+    "d": "2026-11-18",
+    "t": "Ny turnering i kalenderen"
+   }
+  ],
+  "116310": [
+   {
+    "d": "2026-11-30",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
   ]
  },
  "alias": {
   "xb540de5e1a": "123645",
   "xddfcf04009": "121353",
-  "x456c6b3ee4": "118959"
+  "x456c6b3ee4": "118959",
+  "123656": "x3d9185f66b"
  },
- "updated": "2026-11-29T20:18:37+00:00"
+ "updated": "2026-11-30T02:26:16+00:00"
 }
