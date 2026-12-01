@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:17:57+00:00",
+  "updated": "2026-12-01T20:17:24+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -5974,10 +5974,21 @@
       "name": "Nivå-Kokkedal 4",
       "pulje": "U15 D, 4500 (4 piger) Pulje 1",
       "label": "U15 D",
-      "position": "3",
+      "position": "1",
       "standing": [
         {
           "pos": "1",
+          "team": "Nivå-Kokkedal 4",
+          "teamID": "124492",
+          "isUs": true,
+          "played": "4",
+          "won": "4",
+          "score": "31-1",
+          "sets": "63-4",
+          "points": "16"
+        },
+        {
+          "pos": "2",
           "team": "Slangerup 2",
           "teamID": "124494",
           "isUs": false,
@@ -5988,7 +5999,18 @@
           "points": "16"
         },
         {
-          "pos": "2",
+          "pos": "3",
+          "team": "Hillerød 4",
+          "teamID": "124488",
+          "isUs": false,
+          "played": "4",
+          "won": "3",
+          "score": "26-6",
+          "sets": "46-15",
+          "points": "14"
+        },
+        {
+          "pos": "4",
           "team": "Lundtofte 3",
           "teamID": "124496",
           "isUs": false,
@@ -5999,29 +6021,18 @@
           "points": "13"
         },
         {
-          "pos": "3",
-          "team": "Nivå-Kokkedal 4",
-          "teamID": "124492",
-          "isUs": true,
-          "played": "3",
-          "won": "3",
-          "score": "23-1",
-          "sets": "47-4",
-          "points": "12"
-        },
-        {
-          "pos": "4",
-          "team": "Hillerød 4",
-          "teamID": "124488",
-          "isUs": false,
-          "played": "3",
-          "won": "2",
-          "score": "18-6",
-          "sets": "30-15",
-          "points": "10"
-        },
-        {
           "pos": "5",
+          "team": "Gentofte 3",
+          "teamID": "124490",
+          "isUs": false,
+          "played": "4",
+          "won": "1",
+          "score": "17-15",
+          "sets": "35-27",
+          "points": "7"
+        },
+        {
+          "pos": "6",
           "team": "Vallensbæk 2",
           "teamID": "124493",
           "isUs": false,
@@ -6032,7 +6043,18 @@
           "points": "5"
         },
         {
-          "pos": "6",
+          "pos": "7",
+          "team": "Brøndby BK 2",
+          "teamID": "124495",
+          "isUs": false,
+          "played": "4",
+          "won": "1",
+          "score": "11-21",
+          "sets": "25-43",
+          "points": "4"
+        },
+        {
+          "pos": "8",
           "team": "Badminton Roskilde 7",
           "teamID": "124497",
           "isUs": false,
@@ -6043,18 +6065,7 @@
           "points": "4"
         },
         {
-          "pos": "7",
-          "team": "Gentofte 3",
-          "teamID": "124490",
-          "isUs": false,
-          "played": "3",
-          "won": "0",
-          "score": "9-15",
-          "sets": "19-27",
-          "points": "3"
-        },
-        {
-          "pos": "8",
+          "pos": "9",
           "team": "Birkerød BK13 4",
           "teamID": "124491",
           "isUs": false,
@@ -6065,25 +6076,14 @@
           "points": "1"
         },
         {
-          "pos": "9",
-          "team": "Brøndby BK 2",
-          "teamID": "124495",
-          "isUs": false,
-          "played": "3",
-          "won": "0",
-          "score": "3-21",
-          "sets": "9-43",
-          "points": "0"
-        },
-        {
           "pos": "10",
           "team": "Charlottenlund 2",
           "teamID": "124489",
           "isUs": false,
-          "played": "0",
+          "played": "4",
           "won": "0",
-          "score": "0-0",
-          "sets": "0-0",
+          "score": "0-32",
+          "sets": "0-64",
           "points": "0"
         }
       ],

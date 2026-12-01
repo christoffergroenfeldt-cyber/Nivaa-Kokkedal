@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:03:00+00:00",
+ "updated": "2026-12-01T20:02:55+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -17023,9 +17023,11 @@
   {
    "id": "119105",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119105,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119105"
    },
    "entryOpen": true,
@@ -19089,7 +19091,7 @@
    "entryOpen": true,
    "hasResults": false,
    "start": "2027-01-30",
-   "end": "2027-01-31",
+   "end": "2027-01-30",
    "week": "4",
    "deadline": "2027-01-14",
    "organiser": "Skive-Resen",
@@ -19120,9 +19122,11 @@
   {
    "id": "119514",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119514"
    },
    "entryOpen": true,
@@ -19191,9 +19195,11 @@
   {
    "id": "119515",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119515"
    },
    "entryOpen": true,
@@ -19262,9 +19268,11 @@
   {
    "id": "119524",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119524"
    },
    "entryOpen": true,
@@ -19303,9 +19311,11 @@
   {
    "id": "119518",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119518"
    },
    "entryOpen": true,
@@ -19364,9 +19374,11 @@
   {
    "id": "119513",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119513"
    },
    "entryOpen": true,
@@ -19401,9 +19413,11 @@
   {
    "id": "119516",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119516"
    },
    "entryOpen": true,
