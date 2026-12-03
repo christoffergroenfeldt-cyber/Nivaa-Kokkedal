@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:02:26+00:00",
+ "updated": "2026-12-03T20:02:50+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -16634,11 +16634,13 @@
   {
    "id": "116764",
    "links": [
+    "invitation",
     "program",
     "resultater",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116764,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116764,-8",
     "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116764,-8",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#116764"
@@ -18649,6 +18651,40 @@
      "raw": "SEN E",
      "ages": [
       "SEN"
+     ],
+     "levels": [
+      "E"
+     ],
+     "days": "to 28-sø 31"
+    }
+   ],
+   "place": {
+    "abroad": true,
+    "region": "Udland"
+   }
+  },
+  {
+   "id": "123773",
+   "links": [
+    "invitation",
+    "tilmelding"
+   ],
+   "urls": {
+    "invitation": "https://web.badminton.dk/upload/Invitation---Spanish-U17-Open-2027---updated-2.pdf",
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123773"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-01-28",
+   "end": "2027-01-31",
+   "week": "4",
+   "deadline": "2026-12-27",
+   "organiser": "Spanish U17 Open",
+   "classes": [
+    {
+     "raw": "U17 E",
+     "ages": [
+      "U17"
      ],
      "levels": [
       "E"
@@ -23049,11 +23085,12 @@
    "organiser": "Hillerød",
    "classes": [
     {
-     "raw": "U09 D",
+     "raw": "U09 C,D",
      "ages": [
       "U09"
      ],
      "levels": [
+      "C",
       "D"
      ],
      "days": "lø 13"
@@ -23067,16 +23104,6 @@
       "B"
      ],
      "days": "lø 13"
-    },
-    {
-     "raw": "U09 C",
-     "ages": [
-      "U09"
-     ],
-     "levels": [
-      "C"
-     ],
-     "days": "lø 13-sø 14"
     },
     {
      "raw": "U11 C,D",
@@ -26623,11 +26650,12 @@
    "organiser": "Ringsted",
    "classes": [
     {
-     "raw": "U09 D",
+     "raw": "U09 C,D",
      "ages": [
       "U09"
      ],
      "levels": [
+      "C",
       "D"
      ],
      "days": "sø 25"

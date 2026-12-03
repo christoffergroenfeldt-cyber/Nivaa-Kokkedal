@@ -1917,6 +1917,9 @@
   "min": 45,
   "roadKm": 59
  },
+ "Spanish U17 Open": {
+  "abroad": true
+ },
  "St. Restrup": {
   "sted": "Store Restrup",
   "lat": 57.0051,
