@@ -30,6 +30,10 @@
   ],
   "117388": [
    {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-16",
     "t": "Invitationen er lagt ud"
    }
@@ -542,6 +546,10 @@
   ],
   "122061": [
    {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-28",
     "t": "Tilmeldingsfristen er ændret til tor 26. nov (var fre 27. nov)"
    },
@@ -602,6 +610,10 @@
   ],
   "116310": [
    {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-30",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
@@ -627,6 +639,10 @@
    }
   ],
   "119225": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-11-30",
     "t": "Programmet er klar (lodtrækning og spilletider)"
@@ -711,6 +727,74 @@
     "d": "2026-12-03",
     "t": "Rækker fjernet: U09 D"
    }
+  ],
+  "116479": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "119969": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "119268": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "118706": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "115354": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
+    "d": "2026-12-04",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
+  ],
+  "117320": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "116278": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "115718": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "115474": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "117761": [
+   {
+    "d": "2026-12-04",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
+    "d": "2026-12-04",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
   ]
  },
  "alias": {
@@ -719,5 +803,5 @@
   "x456c6b3ee4": "118959",
   "123656": "x3d9185f66b"
  },
- "updated": "2026-12-03T20:15:43+00:00"
+ "updated": "2026-12-04T05:17:29+00:00"
 }

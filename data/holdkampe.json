@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:15:39+00:00",
+  "updated": "2026-12-04T05:17:24+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -9356,7 +9356,7 @@
       "name": "Nivå-Kokkedal",
       "pulje": "Danmarksserien Pulje 5",
       "label": "Danmarksserien",
-      "position": "5",
+      "position": "6",
       "standing": [
         {
           "pos": "1",
@@ -9404,6 +9404,17 @@
         },
         {
           "pos": "5",
+          "team": "KBK Kbh. 4 (O)",
+          "teamID": "122007",
+          "isUs": false,
+          "played": "6",
+          "won": "3",
+          "score": "37-41",
+          "sets": "89-96",
+          "points": "46"
+        },
+        {
+          "pos": "6",
           "team": "Nivå-Kokkedal",
           "teamID": "122006",
           "isUs": true,
@@ -9414,26 +9425,15 @@
           "points": "40"
         },
         {
-          "pos": "6",
-          "team": "KBK Kbh. 4 (O)",
-          "teamID": "122007",
-          "isUs": false,
-          "played": "5",
-          "won": "2",
-          "score": "29-36",
-          "sets": "70-83",
-          "points": "35"
-        },
-        {
           "pos": "7",
           "team": "SAIF Kbh. (N)",
           "teamID": "122003",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "1",
-          "score": "15-50",
-          "sets": "40-108",
-          "points": "18"
+          "score": "20-58",
+          "sets": "53-127",
+          "points": "23"
         },
         {
           "pos": "8",

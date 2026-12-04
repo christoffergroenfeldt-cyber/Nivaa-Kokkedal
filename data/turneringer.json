@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:02:50+00:00",
+ "updated": "2026-12-04T05:02:40+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -13263,10 +13263,12 @@
   {
    "id": "122061",
    "links": [
+    "deltagere",
     "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#122061,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#122061,",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/122061"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13290,6 +13292,7 @@
   {
    "id": "119225",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -13297,7 +13300,8 @@
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119225,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119225,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119225,-8"
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119225,-8",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119225"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13331,10 +13335,12 @@
   {
    "id": "116479",
    "links": [
+    "deltagere",
     "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116479,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116479,",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/116479"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13371,10 +13377,12 @@
   {
    "id": "119969",
    "links": [
+    "deltagere",
     "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119969,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119969,",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119969"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13438,10 +13446,12 @@
   {
    "id": "119268",
    "links": [
+    "deltagere",
     "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119268,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119268,",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119268"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13520,6 +13530,7 @@
   {
    "id": "118706",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -13527,7 +13538,8 @@
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118706,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118706,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118706,-8"
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118706,-8",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118706"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13679,10 +13691,16 @@
   {
    "id": "115354",
    "links": [
-    "invitation"
+    "deltagere",
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115354,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115354,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115354,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115354,-8",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115354"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13728,10 +13746,12 @@
   {
    "id": "117320",
    "links": [
+    "deltagere",
     "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117320,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117320,",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117320"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13825,10 +13845,12 @@
   {
    "id": "116278",
    "links": [
+    "deltagere",
     "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116278,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116278,",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/116278"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13883,6 +13905,7 @@
   {
    "id": "115718",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -13890,7 +13913,8 @@
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115718,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115718,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115718,-8"
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115718,-8",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115718"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13926,6 +13950,7 @@
   {
    "id": "115474",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -13933,7 +13958,8 @@
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115474,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115474,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115474,-8"
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115474,-8",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115474"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -13969,6 +13995,7 @@
   {
    "id": "116310",
    "links": [
+    "deltagere",
     "invitation",
     "program",
     "resultater"
@@ -13976,7 +14003,8 @@
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116310,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116310,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116310,-8"
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116310,-8",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/116310"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -14059,10 +14087,16 @@
   {
    "id": "117761",
    "links": [
-    "invitation"
+    "deltagere",
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117761,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117761,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117761,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117761,-8",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117761"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -14203,10 +14237,12 @@
   {
    "id": "117388",
    "links": [
+    "deltagere",
     "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117388,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117388,",
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117388"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -14288,14 +14324,12 @@
   {
    "id": "116964",
    "links": [
-    "invitation",
-    "tilmelding"
+    "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116964,",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#116964"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116964,"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-19",
@@ -14380,14 +14414,12 @@
   {
    "id": "116973",
    "links": [
-    "invitation",
-    "tilmelding"
+    "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116973,",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#116973"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116973,"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-19",
@@ -14422,14 +14454,12 @@
   {
    "id": "119789",
    "links": [
-    "invitation",
-    "tilmelding"
+    "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119789,",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119789"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119789,"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-20",
@@ -14463,16 +14493,14 @@
    "links": [
     "invitation",
     "program",
-    "resultater",
-    "tilmelding"
+    "resultater"
    ],
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117606,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117606,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117606,-8",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#117606"
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117606,-8"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-20",
@@ -14528,16 +14556,14 @@
    "links": [
     "invitation",
     "program",
-    "resultater",
-    "tilmelding"
+    "resultater"
    ],
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119380,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119380,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119380,-8",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119380"
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119380,-8"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-20",
@@ -14572,14 +14598,12 @@
   {
    "id": "117997",
    "links": [
-    "invitation",
-    "tilmelding"
+    "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117997,",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#117997"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117997,"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-20",
@@ -14621,14 +14645,12 @@
   {
    "id": "115694",
    "links": [
-    "invitation",
-    "tilmelding"
+    "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115694,",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#115694"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115694,"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-20",
@@ -14670,14 +14692,12 @@
   {
    "id": "118651",
    "links": [
-    "invitation",
-    "tilmelding"
+    "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118651,",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#118651"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118651,"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-20",
@@ -14709,14 +14729,12 @@
   {
    "id": "119790",
    "links": [
-    "invitation",
-    "tilmelding"
+    "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119790,",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119790"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119790,"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-20",
@@ -14768,14 +14786,12 @@
   {
    "id": "118528",
    "links": [
-    "invitation",
-    "tilmelding"
+    "invitation"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118528,",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#118528"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118528,"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2026-12-19",
    "end": "2026-12-20",
