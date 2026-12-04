@@ -372,6 +372,14 @@
   ],
   "123705": [
    {
+    "d": "2026-12-04",
+    "t": "Tilmeldingsfristen er ændret til ons 9. dec (var ons 2. dec)"
+   },
+   {
+    "d": "2026-12-04",
+    "t": "Tilmeldingen er åbnet"
+   },
+   {
     "d": "2026-11-30",
     "t": "Tilmeldingsfristen er ændret til ons 2. dec (var man 30. nov)"
    },
@@ -527,6 +535,14 @@
    }
   ],
   "117894": [
+   {
+    "d": "2026-12-04",
+    "t": "Nye rækker: U09 C,D"
+   },
+   {
+    "d": "2026-12-04",
+    "t": "Rækker fjernet: U09 D"
+   },
    {
     "d": "2026-11-26",
     "t": "Invitationen er lagt ud"
@@ -743,6 +759,10 @@
   "119268": [
    {
     "d": "2026-12-04",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   },
+   {
+    "d": "2026-12-04",
     "t": "Deltagerlisten er offentliggjort"
    }
   ],
@@ -771,6 +791,10 @@
   "116278": [
    {
     "d": "2026-12-04",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   },
+   {
+    "d": "2026-12-04",
     "t": "Deltagerlisten er offentliggjort"
    }
   ],
@@ -795,6 +819,24 @@
     "d": "2026-12-04",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
+  ],
+  "118989": [
+   {
+    "d": "2026-12-04",
+    "t": "Invitationen er lagt ud"
+   }
+  ],
+  "118386": [
+   {
+    "d": "2026-12-04",
+    "t": "Invitationen er lagt ud"
+   }
+  ],
+  "116982": [
+   {
+    "d": "2026-12-04",
+    "t": "Invitationen er lagt ud"
+   }
   ]
  },
  "alias": {
@@ -803,5 +845,5 @@
   "x456c6b3ee4": "118959",
   "123656": "x3d9185f66b"
  },
- "updated": "2026-12-04T06:16:35+00:00"
+ "updated": "2026-12-04T20:17:56+00:00"
 }

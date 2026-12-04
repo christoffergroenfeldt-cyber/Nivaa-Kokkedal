@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:02:43+00:00",
+ "updated": "2026-12-04T20:02:55+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -13171,17 +13171,19 @@
   {
    "id": "123705",
    "links": [
-    "invitation"
+    "invitation",
+    "tilmelding"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#123705,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#123705,",
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123705"
    },
-   "entryOpen": false,
+   "entryOpen": true,
    "hasResults": false,
    "start": "2026-12-10",
    "end": "2026-12-10",
    "week": "50",
-   "deadline": "2026-12-02",
+   "deadline": "2026-12-09",
    "organiser": "Aftensmad EFTERSKOLEMESTERSKABER",
    "classes": [
     {
@@ -13447,10 +13449,14 @@
    "id": "119268",
    "links": [
     "deltagere",
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119268,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119268,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119268,-8",
     "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119268"
    },
    "entryOpen": false,
@@ -13846,10 +13852,14 @@
    "id": "116278",
    "links": [
     "deltagere",
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116278,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116278,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116278,-8",
     "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/116278"
    },
    "entryOpen": false,
@@ -16746,9 +16756,11 @@
   {
    "id": "118989",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118989,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#118989"
    },
    "entryOpen": true,
@@ -17078,9 +17090,11 @@
   {
    "id": "118386",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118386,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#118386"
    },
    "entryOpen": true,
@@ -17551,9 +17565,11 @@
   {
    "id": "116982",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116982,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#116982"
    },
    "entryOpen": true,
@@ -22450,11 +22466,12 @@
    "organiser": "Storstrømmen",
    "classes": [
     {
-     "raw": "U09 D",
+     "raw": "U09 C,D",
      "ages": [
       "U09"
      ],
      "levels": [
+      "C",
       "D"
      ],
      "days": "sø 28"
