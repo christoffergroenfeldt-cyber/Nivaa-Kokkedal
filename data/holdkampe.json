@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:30:35+00:00",
+  "updated": "2026-12-05T16:00:39+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -15,11 +15,11 @@
           "team": "Vanløse",
           "teamID": "122001",
           "isUs": false,
-          "played": "5",
-          "won": "4",
-          "score": "47-18",
-          "sets": "100-53",
-          "points": "60"
+          "played": "6",
+          "won": "5",
+          "score": "55-23",
+          "sets": "118-66",
+          "points": "71"
         },
         {
           "pos": "2",
@@ -45,6 +45,17 @@
         },
         {
           "pos": "4",
+          "team": "BC37 Amager 2",
+          "teamID": "122005",
+          "isUs": false,
+          "played": "6",
+          "won": "3",
+          "score": "45-33",
+          "sets": "100-84",
+          "points": "54"
+        },
+        {
+          "pos": "5",
           "team": "Herlev/Hjorten 2",
           "teamID": "122008",
           "isUs": false,
@@ -53,17 +64,6 @@
           "score": "42-23",
           "sets": "95-57",
           "points": "51"
-        },
-        {
-          "pos": "5",
-          "team": "BC37 Amager 2",
-          "teamID": "122005",
-          "isUs": false,
-          "played": "5",
-          "won": "3",
-          "score": "40-25",
-          "sets": "87-66",
-          "points": "49"
         },
         {
           "pos": "6",
