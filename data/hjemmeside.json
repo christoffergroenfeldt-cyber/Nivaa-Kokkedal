@@ -1,20 +1,9 @@
 {
- "updated": "2026-12-05T12:30:33+00:00",
+ "updated": "2026-12-05T16:30:36+00:00",
  "season": "2026",
  "app": "https://christoffergroenfeldt-cyber.github.io/Nivaa-Kokkedal/",
  "teams": 13,
  "upcoming": [
-  {
-   "team": "Serie 1",
-   "club": "Nivå-Kokkedal 3",
-   "date": "2026-12-05",
-   "time": "13:00",
-   "opponent": "Tune",
-   "home": true,
-   "listedHome": true,
-   "venue": "NKK-Hallen 1-4",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18928,1,10,,509612,1153,"
-  },
   {
    "team": "Serie 1",
    "club": "Nivå-Kokkedal 2",
@@ -91,9 +80,34 @@
    "listedHome": false,
    "venue": "NKK-Hallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19089,5,10,,513831,1153,"
+  },
+  {
+   "team": "U15 D",
+   "club": "Nivå-Kokkedal 3",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "opponent": "Virum 3",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19089,5,10,,513833,1153,"
   }
  ],
  "results": [
+  {
+   "team": "Serie 1",
+   "club": "Nivå-Kokkedal 3",
+   "date": "2026-12-05",
+   "time": "13:00",
+   "opponent": "Tune",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18928,1,10,,509612,1153,",
+   "result": "0-13",
+   "outcome": "T",
+   "walkover": ""
+  },
   {
    "team": "Danmarksserien",
    "club": "Nivå-Kokkedal",
@@ -190,20 +204,6 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19110,4,10,,514610,1153,",
    "result": "7-1",
    "outcome": "T",
-   "walkover": ""
-  },
-  {
-   "team": "6+4 A-række",
-   "club": "Nivå-Kokkedal",
-   "date": "2026-11-15",
-   "time": "10:00",
-   "opponent": "Næstved-Herlufsholm",
-   "home": false,
-   "listedHome": false,
-   "venue": "Herlufsholm Idrætcenter (Hal 1 & Hal 2)",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19064,9,10,,513057,1153,",
-   "result": "5-6",
-   "outcome": "V",
    "walkover": ""
   }
  ]
