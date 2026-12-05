@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:02:15+00:00",
+ "updated": "2026-12-05T17:30:30+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -116,20 +116,6 @@
   },
   {
    "rank": 9,
-   "id": "11005",
-   "name": "Merete Meinertz",
-   "teams": [
-    "6+4 A-række"
-   ],
-   "played": 6,
-   "won": 5,
-   "winPct": 83,
-   "pointsFor": 193,
-   "avgPoints": 32.2,
-   "avgDiff": 2.8
-  },
-  {
-   "rank": 10,
    "id": "382",
    "name": "Rasmus Overgaard Olsen",
    "teams": [
@@ -143,7 +129,7 @@
    "avgDiff": 7.9
   },
   {
-   "rank": 11,
+   "rank": 10,
    "id": "343983",
    "name": "Sophie Sönnergren-Larsen",
    "teams": [
@@ -157,7 +143,7 @@
    "avgDiff": 7.8
   },
   {
-   "rank": 12,
+   "rank": 11,
    "id": "339233",
    "name": "Tristan Ullerup",
    "teams": [
@@ -169,6 +155,20 @@
    "pointsFor": 151,
    "avgPoints": 30.2,
    "avgDiff": 7.0
+  },
+  {
+   "rank": 12,
+   "id": "15955",
+   "name": "Sonny Olsen",
+   "teams": [
+    "Serie 1"
+   ],
+   "played": 10,
+   "won": 8,
+   "winPct": 80,
+   "pointsFor": 343,
+   "avgPoints": 34.3,
+   "avgDiff": 5.5
   },
   {
    "rank": 13,
@@ -186,6 +186,20 @@
   },
   {
    "rank": 14,
+   "id": "227074",
+   "name": "Søren Mørup Petersen",
+   "teams": [
+    "Serie 1"
+   ],
+   "played": 12,
+   "won": 9,
+   "winPct": 75,
+   "pointsFor": 384,
+   "avgPoints": 32.0,
+   "avgDiff": 6.0
+  },
+  {
+   "rank": 15,
    "id": "250889",
    "name": "Mikkel Fynboe",
    "teams": [
@@ -199,7 +213,7 @@
    "avgDiff": 6.6
   },
   {
-   "rank": 15,
+   "rank": 16,
    "id": "264704",
    "name": "Villiam Fischer-Møller",
    "teams": [
@@ -211,20 +225,6 @@
    "pointsFor": 268,
    "avgPoints": 33.5,
    "avgDiff": 8.2
-  },
-  {
-   "rank": 16,
-   "id": "15955",
-   "name": "Sonny Olsen",
-   "teams": [
-    "Serie 1"
-   ],
-   "played": 8,
-   "won": 6,
-   "winPct": 75,
-   "pointsFor": 264,
-   "avgPoints": 33.0,
-   "avgDiff": 5.0
   },
   {
    "rank": 17,
@@ -270,6 +270,20 @@
   },
   {
    "rank": 20,
+   "id": "84478",
+   "name": "Lasse Søgaard",
+   "teams": [
+    "Serie 1"
+   ],
+   "played": 12,
+   "won": 9,
+   "winPct": 75,
+   "pointsFor": 381,
+   "avgPoints": 31.8,
+   "avgDiff": 3.3
+  },
+  {
+   "rank": 21,
    "id": "30903",
    "name": "Jonathan Søgaard Larsen",
    "teams": [
@@ -284,7 +298,7 @@
    "avgDiff": 7.9
   },
   {
-   "rank": 21,
+   "rank": 22,
    "id": "93102",
    "name": "Frederik Butler",
    "teams": [
@@ -298,35 +312,7 @@
    "avgDiff": 5.4
   },
   {
-   "rank": 22,
-   "id": "227074",
-   "name": "Søren Mørup Petersen",
-   "teams": [
-    "Serie 1"
-   ],
-   "played": 10,
-   "won": 7,
-   "winPct": 70,
-   "pointsFor": 324,
-   "avgPoints": 32.4,
-   "avgDiff": 4.5
-  },
-  {
    "rank": 23,
-   "id": "84478",
-   "name": "Lasse Søgaard",
-   "teams": [
-    "Serie 1"
-   ],
-   "played": 10,
-   "won": 7,
-   "winPct": 70,
-   "pointsFor": 305,
-   "avgPoints": 30.5,
-   "avgDiff": 2.3
-  },
-  {
-   "rank": 24,
    "id": "325531",
    "name": "Akshitha",
    "teams": [
@@ -340,7 +326,7 @@
    "avgDiff": 5.3
   },
   {
-   "rank": 25,
+   "rank": 24,
    "id": "291355",
    "name": "Ida Tofte",
    "teams": [
@@ -354,7 +340,7 @@
    "avgDiff": 6.0
   },
   {
-   "rank": 26,
+   "rank": 25,
    "id": "358948",
    "name": "Thor Løbger",
    "teams": [
@@ -368,7 +354,7 @@
    "avgDiff": 1.0
   },
   {
-   "rank": 27,
+   "rank": 26,
    "id": "85146",
    "name": "Andreas Toft Overgaard",
    "teams": [
@@ -382,7 +368,7 @@
    "avgDiff": 1.8
   },
   {
-   "rank": 28,
+   "rank": 27,
    "id": "360236",
    "name": "Amanda Bjerrum Feer",
    "teams": [
@@ -396,7 +382,7 @@
    "avgDiff": 1.9
   },
   {
-   "rank": 29,
+   "rank": 28,
    "id": "8849",
    "name": "Kenneth Filskov",
    "teams": [
@@ -408,6 +394,21 @@
    "pointsFor": 89,
    "avgPoints": 29.7,
    "avgDiff": 0.3
+  },
+  {
+   "rank": 29,
+   "id": "11005",
+   "name": "Merete Meinertz",
+   "teams": [
+    "6+4 A-række",
+    "Serie 1"
+   ],
+   "played": 8,
+   "won": 5,
+   "winPct": 62,
+   "pointsFor": 273,
+   "avgPoints": 34.1,
+   "avgDiff": 1.2
   },
   {
    "rank": 30,
@@ -495,6 +496,21 @@
   },
   {
    "rank": 36,
+   "id": "250888",
+   "name": "Christian Lindvik",
+   "teams": [
+    "Danmarksserien",
+    "Serie 1"
+   ],
+   "played": 12,
+   "won": 6,
+   "winPct": 50,
+   "pointsFor": 427,
+   "avgPoints": 35.6,
+   "avgDiff": 3.2
+  },
+  {
+   "rank": 37,
    "id": "9805",
    "name": "Nicolai Jonas Maltesen",
    "teams": [
@@ -509,7 +525,7 @@
    "avgDiff": 1.0
   },
   {
-   "rank": 37,
+   "rank": 38,
    "id": "247550",
    "name": "Gustav Kronmann Nielsen",
    "teams": [
@@ -523,7 +539,7 @@
    "avgDiff": 1.5
   },
   {
-   "rank": 38,
+   "rank": 39,
    "id": "169315",
    "name": "Patrick Eriksson",
    "teams": [
@@ -537,7 +553,7 @@
    "avgDiff": 0.0
   },
   {
-   "rank": 39,
+   "rank": 40,
    "id": "77427",
    "name": "Jonathan Friis",
    "teams": [
@@ -551,7 +567,7 @@
    "avgDiff": -0.5
   },
   {
-   "rank": 40,
+   "rank": 41,
    "id": "368787",
    "name": "Jakob Westergaard",
    "teams": [
@@ -565,7 +581,7 @@
    "avgDiff": -0.5
   },
   {
-   "rank": 41,
+   "rank": 42,
    "id": "303427",
    "name": "Christoffer Norman Rose Søndergaard",
    "teams": [
@@ -579,7 +595,7 @@
    "avgDiff": -0.7
   },
   {
-   "rank": 42,
+   "rank": 43,
    "id": "158875",
    "name": "Klaus Bom Werge",
    "teams": [
@@ -593,7 +609,7 @@
    "avgDiff": -1.2
   },
   {
-   "rank": 43,
+   "rank": 44,
    "id": "286845",
    "name": "Jesper Fischer-Møller",
    "teams": [
@@ -607,7 +623,7 @@
    "avgDiff": -1.5
   },
   {
-   "rank": 44,
+   "rank": 45,
    "id": "366216",
    "name": "Elias Søgaard Ørum",
    "teams": [
@@ -621,7 +637,7 @@
    "avgDiff": -2.5
   },
   {
-   "rank": 45,
+   "rank": 46,
    "id": "352852",
    "name": "Theodor Rahman Fink",
    "teams": [
@@ -635,7 +651,7 @@
    "avgDiff": -1.8
   },
   {
-   "rank": 46,
+   "rank": 47,
    "id": "335693",
    "name": "Willads Hye Nørgaard-Højen",
    "teams": [
@@ -650,7 +666,7 @@
    "avgDiff": -2.5
   },
   {
-   "rank": 47,
+   "rank": 48,
    "id": "276370",
    "name": "Esther Sander-Thomsen",
    "teams": [
@@ -664,7 +680,7 @@
    "avgDiff": -2.6
   },
   {
-   "rank": 48,
+   "rank": 49,
    "id": "254761",
    "name": "Emma Kronmann Nielsen",
    "teams": [
@@ -678,7 +694,7 @@
    "avgDiff": 0.5
   },
   {
-   "rank": 49,
+   "rank": 50,
    "id": "91687",
    "name": "William Conrad",
    "teams": [
@@ -692,7 +708,7 @@
    "avgDiff": -0.9
   },
   {
-   "rank": 50,
+   "rank": 51,
    "id": "361719",
    "name": "Martin Ullerup",
    "teams": [
@@ -706,22 +722,21 @@
    "avgDiff": -1.3
   },
   {
-   "rank": 51,
-   "id": "250888",
-   "name": "Christian Lindvik",
+   "rank": 52,
+   "id": "63202",
+   "name": "Jacob Møller",
    "teams": [
-    "Danmarksserien",
     "Serie 1"
    ],
    "played": 10,
    "won": 4,
    "winPct": 40,
-   "pointsFor": 367,
-   "avgPoints": 36.7,
-   "avgDiff": 1.3
+   "pointsFor": 337,
+   "avgPoints": 33.7,
+   "avgDiff": 1.2
   },
   {
-   "rank": 52,
+   "rank": 53,
    "id": "361721",
    "name": "Nicolas Feer",
    "teams": [
@@ -735,7 +750,7 @@
    "avgDiff": -0.6
   },
   {
-   "rank": 53,
+   "rank": 54,
    "id": "88685",
    "name": "Emil Kronmann Nielsen",
    "teams": [
@@ -749,7 +764,7 @@
    "avgDiff": -1.2
   },
   {
-   "rank": 54,
+   "rank": 55,
    "id": "285231",
    "name": "Margrethe Lauesen",
    "teams": [
@@ -763,7 +778,7 @@
    "avgDiff": -4.0
   },
   {
-   "rank": 55,
+   "rank": 56,
    "id": "93884",
    "name": "Josefine Friis",
    "teams": [
@@ -775,20 +790,6 @@
    "pointsFor": 283,
    "avgPoints": 28.3,
    "avgDiff": -1.6
-  },
-  {
-   "rank": 56,
-   "id": "63202",
-   "name": "Jacob Møller",
-   "teams": [
-    "Serie 1"
-   ],
-   "played": 8,
-   "won": 3,
-   "winPct": 38,
-   "pointsFor": 267,
-   "avgPoints": 33.4,
-   "avgDiff": 1.0
   },
   {
    "rank": 57,
@@ -878,6 +879,35 @@
   },
   {
    "rank": 63,
+   "id": "245501",
+   "name": "Colin Brun Lillholm",
+   "teams": [
+    "Serie 1"
+   ],
+   "played": 6,
+   "won": 2,
+   "winPct": 33,
+   "pointsFor": 152,
+   "avgPoints": 25.3,
+   "avgDiff": -0.3
+  },
+  {
+   "rank": 64,
+   "id": "276371",
+   "name": "Isabel Sander-Thomsen",
+   "teams": [
+    "Danmarksserien",
+    "Serie 1"
+   ],
+   "played": 12,
+   "won": 4,
+   "winPct": 33,
+   "pointsFor": 286,
+   "avgPoints": 23.8,
+   "avgDiff": -6.8
+  },
+  {
+   "rank": 65,
    "id": "363067",
    "name": "Adam Vindal Grønbech",
    "teams": [
@@ -891,22 +921,7 @@
    "avgDiff": -7.0
   },
   {
-   "rank": 64,
-   "id": "276371",
-   "name": "Isabel Sander-Thomsen",
-   "teams": [
-    "Danmarksserien",
-    "Serie 1"
-   ],
-   "played": 10,
-   "won": 3,
-   "winPct": 30,
-   "pointsFor": 212,
-   "avgPoints": 21.2,
-   "avgDiff": -7.4
-  },
-  {
-   "rank": 65,
+   "rank": 66,
    "id": "366220",
    "name": "Ishita Yadav",
    "teams": [
@@ -920,7 +935,35 @@
    "avgDiff": -7.3
   },
   {
-   "rank": 66,
+   "rank": 67,
+   "id": "76688",
+   "name": "Stine Brehmer",
+   "teams": [
+    "Serie 1"
+   ],
+   "played": 8,
+   "won": 2,
+   "winPct": 25,
+   "pointsFor": 220,
+   "avgPoints": 27.5,
+   "avgDiff": -4.2
+  },
+  {
+   "rank": 68,
+   "id": "303521",
+   "name": "Louise Byrn",
+   "teams": [
+    "Serie 1"
+   ],
+   "played": 12,
+   "won": 3,
+   "winPct": 25,
+   "pointsFor": 337,
+   "avgPoints": 28.1,
+   "avgDiff": -6.3
+  },
+  {
+   "rank": 69,
    "id": "94218",
    "name": "Christina Sloth",
    "teams": [
@@ -934,7 +977,7 @@
    "avgDiff": -8.0
   },
   {
-   "rank": 67,
+   "rank": 70,
    "id": "63174",
    "name": "Alberthe Victoria Flagstad",
    "teams": [
@@ -948,7 +991,7 @@
    "avgDiff": -4.5
   },
   {
-   "rank": 68,
+   "rank": 71,
    "id": "250289",
    "name": "Natascha Lindborg",
    "teams": [
@@ -962,21 +1005,7 @@
    "avgDiff": -7.2
   },
   {
-   "rank": 69,
-   "id": "76688",
-   "name": "Stine Brehmer",
-   "teams": [
-    "Serie 1"
-   ],
-   "played": 6,
-   "won": 1,
-   "winPct": 17,
-   "pointsFor": 146,
-   "avgPoints": 24.3,
-   "avgDiff": -6.5
-  },
-  {
-   "rank": 70,
+   "rank": 72,
    "id": "336218",
    "name": "Alma Forchhammer Ali",
    "teams": [
@@ -990,7 +1019,7 @@
    "avgDiff": -7.8
   },
   {
-   "rank": 71,
+   "rank": 73,
    "id": "335677",
    "name": "Frederik Visby Sandbæk",
    "teams": [
@@ -1004,7 +1033,7 @@
    "avgDiff": -8.2
   },
   {
-   "rank": 72,
+   "rank": 74,
    "id": "329201",
    "name": "Emma Gaudesen",
    "teams": [
@@ -1018,21 +1047,7 @@
    "avgDiff": -9.2
   },
   {
-   "rank": 73,
-   "id": "303521",
-   "name": "Louise Byrn",
-   "teams": [
-    "Serie 1"
-   ],
-   "played": 10,
-   "won": 1,
-   "winPct": 10,
-   "pointsFor": 262,
-   "avgPoints": 26.2,
-   "avgDiff": -8.7
-  },
-  {
-   "rank": 74,
+   "rank": 75,
    "id": "336219",
    "name": "Arthur Asser Kaldahl",
    "teams": [
@@ -1046,7 +1061,7 @@
    "avgDiff": -12.8
   },
   {
-   "rank": 75,
+   "rank": 76,
    "id": "366215",
    "name": "Julie Westergaard",
    "teams": [
@@ -1060,7 +1075,7 @@
    "avgDiff": -11.0
   },
   {
-   "rank": 76,
+   "rank": 77,
    "id": "366218",
    "name": "Inez Hardy",
    "teams": [
@@ -1074,7 +1089,7 @@
    "avgDiff": -10.0
   },
   {
-   "rank": 77,
+   "rank": 78,
    "id": "352850",
    "name": "Valdemar Skotte Mikkelsen",
    "teams": [
@@ -1088,7 +1103,7 @@
    "avgDiff": -10.0
   },
   {
-   "rank": 78,
+   "rank": 79,
    "id": "323622",
    "name": "Advika Nair",
    "teams": [
@@ -1102,7 +1117,7 @@
    "avgDiff": -12.0
   },
   {
-   "rank": 79,
+   "rank": 80,
    "id": "305182",
    "name": "Oscar Bom Werge",
    "teams": [
@@ -1116,7 +1131,7 @@
    "avgDiff": -6.0
   },
   {
-   "rank": 80,
+   "rank": 81,
    "id": "25428",
    "name": "Jesper Kryger Petersen",
    "teams": [
@@ -1128,20 +1143,6 @@
    "pointsFor": 47,
    "avgPoints": 23.5,
    "avgDiff": -7.5
-  },
-  {
-   "rank": 81,
-   "id": "245501",
-   "name": "Colin Brun Lillholm",
-   "teams": [
-    "Serie 1"
-   ],
-   "played": 4,
-   "won": 0,
-   "winPct": 0,
-   "pointsFor": 91,
-   "avgPoints": 22.8,
-   "avgDiff": -7.8
   },
   {
    "rank": 82,
@@ -6532,6 +6533,57 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "1. HS",
+     "partner": [],
+     "opponents": [
+      "Victor De Lima"
+     ],
+     "sets": [
+      [
+       15,
+       5
+      ],
+      [
+       15,
+       10
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "3. HD",
+     "partner": [
+      "Søren Mørup Petersen"
+     ],
+     "opponents": [
+      "Thomas Rudkøbning",
+      "Jeppe Conradsen"
+     ],
+     "sets": [
+      [
+       15,
+       9
+      ],
+      [
+       15,
+       11
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Nivå-Kokkedal",
@@ -6815,24 +6867,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 4,
+   "played": 12,
+   "won": 6,
    "lost": 6,
-   "winPct": 40,
-   "pointsFor": 367,
-   "pointsAgainst": 354,
-   "avgPoints": 36.7,
-   "avgDiff": 1.3,
-   "setsWon": 13,
+   "winPct": 50,
+   "pointsFor": 427,
+   "pointsAgainst": 389,
+   "avgPoints": 35.6,
+   "avgDiff": 3.2,
+   "setsWon": 17,
    "setsLost": 14,
    "byDiscipline": {
     "HS": {
-     "played": 5,
-     "won": 3
+     "played": 6,
+     "won": 4
     },
     "HD": {
-     "played": 5,
-     "won": 1
+     "played": 6,
+     "won": 2
     }
    },
    "clubMember": true,
@@ -8094,6 +8146,57 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "4. HS",
+     "partner": [],
+     "opponents": [
+      "Jeppe Conradsen"
+     ],
+     "sets": [
+      [
+       15,
+       5
+      ],
+      [
+       15,
+       3
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "2. HD",
+     "partner": [
+      "Jacob Møller"
+     ],
+     "opponents": [
+      "Niels Troelsen",
+      "Kenneth Rasmussen"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       16,
+       14
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 3",
@@ -8199,24 +8302,24 @@
      "walkover": ""
     }
    ],
-   "played": 4,
-   "won": 0,
+   "played": 6,
+   "won": 2,
    "lost": 4,
-   "winPct": 0,
-   "pointsFor": 91,
-   "pointsAgainst": 122,
-   "avgPoints": 22.8,
-   "avgDiff": -7.8,
-   "setsWon": 0,
+   "winPct": 33,
+   "pointsFor": 152,
+   "pointsAgainst": 154,
+   "avgPoints": 25.3,
+   "avgDiff": -0.3,
+   "setsWon": 4,
    "setsLost": 8,
    "byDiscipline": {
     "HS": {
-     "played": 1,
-     "won": 0
+     "played": 2,
+     "won": 1
     },
     "HD": {
-     "played": 2,
-     "won": 0
+     "played": 3,
+     "won": 1
     },
     "MD": {
      "played": 1,
@@ -12669,6 +12772,65 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "1. DS",
+     "partner": [],
+     "opponents": [
+      "Simone Gents Nielsen"
+     ],
+     "sets": [
+      [
+       5,
+       15
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "2. DD",
+     "partner": [
+      "Louise Byrn"
+     ],
+     "opponents": [
+      "Simone Gents Nielsen",
+      "Tasja Roswall Dekkerhus"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       14,
+       16
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Danmarksserien",
      "teamName": "Nivå-Kokkedal",
@@ -12928,24 +13090,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 3,
-   "lost": 7,
-   "winPct": 30,
-   "pointsFor": 212,
-   "pointsAgainst": 286,
-   "avgPoints": 21.2,
-   "avgDiff": -7.4,
-   "setsWon": 6,
-   "setsLost": 15,
+   "played": 12,
+   "won": 4,
+   "lost": 8,
+   "winPct": 33,
+   "pointsFor": 286,
+   "pointsAgainst": 367,
+   "avgPoints": 23.8,
+   "avgDiff": -6.8,
+   "setsWon": 9,
+   "setsLost": 18,
    "byDiscipline": {
     "DS": {
-     "played": 5,
+     "played": 6,
      "won": 2
     },
     "DD": {
-     "played": 5,
-     "won": 1
+     "played": 6,
+     "won": 2
     }
    },
    "clubMember": true,
@@ -13349,6 +13511,64 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "1. MD",
+     "partner": [
+      "Merete Meinertz"
+     ],
+     "opponents": [
+      "Morten Soede Nielsen",
+      "Mica Roswall"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "2. HD",
+     "partner": [
+      "Colin Brun Lillholm"
+     ],
+     "opponents": [
+      "Niels Troelsen",
+      "Kenneth Rasmussen"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       16,
+       14
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 3",
@@ -13577,24 +13797,24 @@
      "walkover": ""
     }
    ],
-   "played": 8,
-   "won": 3,
-   "lost": 5,
-   "winPct": 38,
-   "pointsFor": 267,
-   "pointsAgainst": 259,
-   "avgPoints": 33.4,
-   "avgDiff": 1.0,
-   "setsWon": 9,
-   "setsLost": 10,
+   "played": 10,
+   "won": 4,
+   "lost": 6,
+   "winPct": 40,
+   "pointsFor": 337,
+   "pointsAgainst": 325,
+   "avgPoints": 33.7,
+   "avgDiff": 1.2,
+   "setsWon": 12,
+   "setsLost": 12,
    "byDiscipline": {
     "MD": {
-     "played": 4,
+     "played": 5,
      "won": 2
     },
     "HD": {
-     "played": 4,
-     "won": 1
+     "played": 5,
+     "won": 2
     }
    },
    "clubMember": true,
@@ -17611,6 +17831,61 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "2. HS",
+     "partner": [],
+     "opponents": [
+      "Kenneth Rasmussen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       15,
+       11
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "1. HD",
+     "partner": [
+      "Sonny Olsen"
+     ],
+     "opponents": [
+      "Morten Soede Nielsen",
+      "Victor De Lima"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       16,
+       18
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 2",
@@ -17878,24 +18153,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 7,
+   "played": 12,
+   "won": 9,
    "lost": 3,
-   "winPct": 70,
-   "pointsFor": 305,
-   "pointsAgainst": 282,
-   "avgPoints": 30.5,
-   "avgDiff": 2.3,
-   "setsWon": 14,
-   "setsLost": 9,
+   "winPct": 75,
+   "pointsFor": 381,
+   "pointsAgainst": 341,
+   "avgPoints": 31.8,
+   "avgDiff": 3.3,
+   "setsWon": 18,
+   "setsLost": 10,
    "byDiscipline": {
     "HS": {
-     "played": 5,
-     "won": 3
+     "played": 6,
+     "won": 4
     },
     "HD": {
-     "played": 5,
-     "won": 4
+     "played": 6,
+     "won": 5
     }
    },
    "clubMember": true,
@@ -18728,6 +19003,61 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "2. DS",
+     "partner": [],
+     "opponents": [
+      "Michelle Gents Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       11
+      ],
+      [
+       16,
+       14
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "2. DD",
+     "partner": [
+      "Isabel Sander-Thomsen"
+     ],
+     "opponents": [
+      "Simone Gents Nielsen",
+      "Tasja Roswall Dekkerhus"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       14,
+       16
+      ],
+      [
+       15,
+       13
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 2",
@@ -19005,24 +19335,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 1,
+   "played": 12,
+   "won": 3,
    "lost": 9,
-   "winPct": 10,
-   "pointsFor": 262,
-   "pointsAgainst": 349,
-   "avgPoints": 26.2,
-   "avgDiff": -8.7,
-   "setsWon": 5,
-   "setsLost": 19,
+   "winPct": 25,
+   "pointsFor": 337,
+   "pointsAgainst": 413,
+   "avgPoints": 28.1,
+   "avgDiff": -6.3,
+   "setsWon": 9,
+   "setsLost": 20,
    "byDiscipline": {
     "DS": {
-     "played": 3,
-     "won": 0
+     "played": 4,
+     "won": 1
     },
     "DD": {
-     "played": 5,
-     "won": 1
+     "played": 6,
+     "won": 2
     },
     "MD": {
      "played": 2,
@@ -21367,10 +21697,73 @@
    "id": "11005",
    "name": "Merete Meinertz",
    "teams": [
-    "6+4 A-række"
+    "6+4 A-række",
+    "Serie 1"
    ],
    "adult": true,
    "games": [
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "1. MD",
+     "partner": [
+      "Jacob Møller"
+     ],
+     "opponents": [
+      "Morten Soede Nielsen",
+      "Mica Roswall"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "1. DD",
+     "partner": [
+      "Stine Brehmer"
+     ],
+     "opponents": [
+      "Mica Roswall",
+      "Michelle Gents Nielsen"
+     ],
+     "sets": [
+      [
+       17,
+       15
+      ],
+      [
+       12,
+       15
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
     {
      "date": "2026-11-15",
      "team": "6+4 A-række",
@@ -21538,23 +21931,23 @@
      "walkover": ""
     }
    ],
-   "played": 6,
+   "played": 8,
    "won": 5,
-   "lost": 1,
-   "winPct": 83,
-   "pointsFor": 193,
-   "pointsAgainst": 176,
-   "avgPoints": 32.2,
-   "avgDiff": 2.8,
-   "setsWon": 10,
-   "setsLost": 3,
+   "lost": 3,
+   "winPct": 62,
+   "pointsFor": 273,
+   "pointsAgainst": 263,
+   "avgPoints": 34.1,
+   "avgDiff": 1.2,
+   "setsWon": 12,
+   "setsLost": 7,
    "byDiscipline": {
     "MD": {
-     "played": 4,
+     "played": 5,
      "won": 4
     },
     "DD": {
-     "played": 2,
+     "played": 3,
      "won": 1
     }
    },
@@ -27464,6 +27857,64 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "2. MD",
+     "partner": [
+      "Stine Brehmer"
+     ],
+     "opponents": [
+      "Niels Troelsen",
+      "Tasja Roswall Dekkerhus"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       18,
+       16
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "1. HD",
+     "partner": [
+      "Lasse Søgaard"
+     ],
+     "opponents": [
+      "Morten Soede Nielsen",
+      "Victor De Lima"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       16,
+       18
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 2",
@@ -27692,24 +28143,24 @@
      "walkover": ""
     }
    ],
-   "played": 8,
-   "won": 6,
+   "played": 10,
+   "won": 8,
    "lost": 2,
-   "winPct": 75,
-   "pointsFor": 264,
-   "pointsAgainst": 224,
-   "avgPoints": 33.0,
-   "avgDiff": 5.0,
-   "setsWon": 13,
-   "setsLost": 6,
+   "winPct": 80,
+   "pointsFor": 343,
+   "pointsAgainst": 288,
+   "avgPoints": 34.3,
+   "avgDiff": 5.5,
+   "setsWon": 17,
+   "setsLost": 7,
    "byDiscipline": {
     "MD": {
-     "played": 4,
-     "won": 2
+     "played": 5,
+     "won": 3
     },
     "HD": {
-     "played": 4,
-     "won": 4
+     "played": 5,
+     "won": 5
     }
    },
    "clubMember": true,
@@ -28364,6 +28815,64 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "2. MD",
+     "partner": [
+      "Sonny Olsen"
+     ],
+     "opponents": [
+      "Niels Troelsen",
+      "Tasja Roswall Dekkerhus"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       18,
+       16
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "1. DD",
+     "partner": [
+      "Merete Meinertz"
+     ],
+     "opponents": [
+      "Mica Roswall",
+      "Michelle Gents Nielsen"
+     ],
+     "sets": [
+      [
+       17,
+       15
+      ],
+      [
+       12,
+       15
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 2",
@@ -28530,23 +29039,23 @@
      "walkover": ""
     }
    ],
-   "played": 6,
-   "won": 1,
-   "lost": 5,
-   "winPct": 17,
-   "pointsFor": 146,
-   "pointsAgainst": 185,
-   "avgPoints": 24.3,
-   "avgDiff": -6.5,
-   "setsWon": 3,
-   "setsLost": 10,
+   "played": 8,
+   "won": 2,
+   "lost": 6,
+   "winPct": 25,
+   "pointsFor": 220,
+   "pointsAgainst": 254,
+   "avgPoints": 27.5,
+   "avgDiff": -4.2,
+   "setsWon": 6,
+   "setsLost": 12,
    "byDiscipline": {
     "MD": {
-     "played": 3,
-     "won": 1
+     "played": 4,
+     "won": 2
     },
     "DD": {
-     "played": 3,
+     "played": 4,
      "won": 0
     }
    },
@@ -28932,6 +29441,57 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "3. HS",
+     "partner": [],
+     "opponents": [
+      "Thomas Rudkøbning"
+     ],
+     "sets": [
+      [
+       15,
+       5
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-05",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Gribskov Badminton",
+     "matchID": "509640",
+     "discipline": "3. HD",
+     "partner": [
+      "Christian Lindvik"
+     ],
+     "opponents": [
+      "Thomas Rudkøbning",
+      "Jeppe Conradsen"
+     ],
+     "sets": [
+      [
+       15,
+       9
+      ],
+      [
+       15,
+       11
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-14",
      "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 2",
@@ -29203,24 +29763,24 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 7,
+   "played": 12,
+   "won": 9,
    "lost": 3,
-   "winPct": 70,
-   "pointsFor": 324,
-   "pointsAgainst": 279,
-   "avgPoints": 32.4,
-   "avgDiff": 4.5,
-   "setsWon": 16,
+   "winPct": 75,
+   "pointsFor": 384,
+   "pointsAgainst": 312,
+   "avgPoints": 32.0,
+   "avgDiff": 6.0,
+   "setsWon": 20,
    "setsLost": 8,
    "byDiscipline": {
     "HS": {
-     "played": 5,
-     "won": 3
+     "played": 6,
+     "won": 4
     },
     "HD": {
-     "played": 5,
-     "won": 4
+     "played": 6,
+     "won": 5
     }
    },
    "clubMember": true,

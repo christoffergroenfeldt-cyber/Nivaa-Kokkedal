@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:02:15+00:00",
+  "updated": "2026-12-05T17:30:30+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -12,6 +12,17 @@
       "standing": [
         {
           "pos": "1",
+          "team": "Hørsholm",
+          "teamID": "122004",
+          "isUs": false,
+          "played": "6",
+          "won": "5",
+          "score": "58-20",
+          "sets": "116-53",
+          "points": "73"
+        },
+        {
+          "pos": "2",
           "team": "Vanløse",
           "teamID": "122001",
           "isUs": false,
@@ -20,17 +31,6 @@
           "score": "55-23",
           "sets": "118-66",
           "points": "71"
-        },
-        {
-          "pos": "2",
-          "team": "Hørsholm",
-          "teamID": "122004",
-          "isUs": false,
-          "played": "5",
-          "won": "4",
-          "score": "47-18",
-          "sets": "93-43",
-          "points": "59"
         },
         {
           "pos": "3",
@@ -59,11 +59,11 @@
           "team": "Herlev/Hjorten 2",
           "teamID": "122008",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "3",
-          "score": "42-23",
-          "sets": "95-57",
-          "points": "51"
+          "score": "44-34",
+          "sets": "105-80",
+          "points": "53"
         },
         {
           "pos": "6",
@@ -12840,11 +12840,11 @@
           "team": "Nivå-Kokkedal 2",
           "teamID": "122507",
           "isUs": true,
-          "played": "5",
-          "won": "3",
-          "score": "34-31",
-          "sets": "81-71",
-          "points": "9"
+          "played": "6",
+          "won": "4",
+          "score": "44-34",
+          "sets": "104-79",
+          "points": "12"
         },
         {
           "pos": "4",
@@ -12862,10 +12862,10 @@
           "team": "Gribskov Badminton",
           "teamID": "122503",
           "isUs": false,
-          "played": "4",
+          "played": "5",
           "won": "2",
-          "score": "25-27",
-          "sets": "59-63",
+          "score": "28-37",
+          "sets": "67-86",
           "points": "7"
         },
         {
@@ -15184,14 +15184,442 @@
           "opponent": "Gribskov Badminton",
           "organiser": "Nivå-Kokkedal",
           "venue": "NKK-Hallen 1-4",
-          "result": null,
-          "points": null,
-          "outcome": null,
+          "result": "10-3",
+          "points": "3-0",
+          "outcome": "V",
           "walkover": "",
-          "played": false,
+          "played": true,
           "matchID": "509640",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18929,1,10,,509640,1153,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. MD",
+              "home": [
+                {
+                  "id": "63202",
+                  "name": "Jacob Møller"
+                },
+                {
+                  "id": "11005",
+                  "name": "Merete Meinertz"
+                }
+              ],
+              "away": [
+                {
+                  "id": "10595",
+                  "name": "Morten Soede Nielsen"
+                },
+                {
+                  "id": "11615",
+                  "name": "Mica Roswall"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  15,
+                  12
+                ],
+                [
+                  12,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. MD",
+              "home": [
+                {
+                  "id": "15955",
+                  "name": "Sonny Olsen"
+                },
+                {
+                  "id": "76688",
+                  "name": "Stine Brehmer"
+                }
+              ],
+              "away": [
+                {
+                  "id": "6903",
+                  "name": "Niels Troelsen"
+                },
+                {
+                  "id": "12825",
+                  "name": "Tasja Roswall Dekkerhus"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  8
+                ],
+                [
+                  18,
+                  16
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. DS",
+              "home": [
+                {
+                  "id": "276371",
+                  "name": "Isabel Sander-Thomsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "69134",
+                  "name": "Simone Gents Nielsen"
+                }
+              ],
+              "sets": [
+                [
+                  5,
+                  15
+                ],
+                [
+                  15,
+                  12
+                ],
+                [
+                  10,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. DS",
+              "home": [
+                {
+                  "id": "303521",
+                  "name": "Louise Byrn"
+                }
+              ],
+              "away": [
+                {
+                  "id": "47231",
+                  "name": "Michelle Gents Nielsen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  11
+                ],
+                [
+                  16,
+                  14
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. HS",
+              "home": [
+                {
+                  "id": "250888",
+                  "name": "Christian Lindvik"
+                }
+              ],
+              "away": [
+                {
+                  "id": "340822",
+                  "name": "Victor De Lima"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  5
+                ],
+                [
+                  15,
+                  10
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. HS",
+              "home": [
+                {
+                  "id": "84478",
+                  "name": "Lasse Søgaard"
+                }
+              ],
+              "away": [
+                {
+                  "id": "332667",
+                  "name": "Kenneth Rasmussen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  8
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. HS",
+              "home": [
+                {
+                  "id": "227074",
+                  "name": "Søren Mørup Petersen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "8534",
+                  "name": "Thomas Rudkøbning"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  5
+                ],
+                [
+                  15,
+                  8
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. HS",
+              "home": [
+                {
+                  "id": "245501",
+                  "name": "Colin Brun Lillholm"
+                }
+              ],
+              "away": [
+                {
+                  "id": "321855",
+                  "name": "Jeppe Conradsen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  5
+                ],
+                [
+                  15,
+                  3
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. DD",
+              "home": [
+                {
+                  "id": "76688",
+                  "name": "Stine Brehmer"
+                },
+                {
+                  "id": "11005",
+                  "name": "Merete Meinertz"
+                }
+              ],
+              "away": [
+                {
+                  "id": "11615",
+                  "name": "Mica Roswall"
+                },
+                {
+                  "id": "47231",
+                  "name": "Michelle Gents Nielsen"
+                }
+              ],
+              "sets": [
+                [
+                  17,
+                  15
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  12,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. DD",
+              "home": [
+                {
+                  "id": "276371",
+                  "name": "Isabel Sander-Thomsen"
+                },
+                {
+                  "id": "303521",
+                  "name": "Louise Byrn"
+                }
+              ],
+              "away": [
+                {
+                  "id": "69134",
+                  "name": "Simone Gents Nielsen"
+                },
+                {
+                  "id": "12825",
+                  "name": "Tasja Roswall Dekkerhus"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  10
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  15,
+                  13
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. HD",
+              "home": [
+                {
+                  "id": "84478",
+                  "name": "Lasse Søgaard"
+                },
+                {
+                  "id": "15955",
+                  "name": "Sonny Olsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "10595",
+                  "name": "Morten Soede Nielsen"
+                },
+                {
+                  "id": "340822",
+                  "name": "Victor De Lima"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  10
+                ],
+                [
+                  16,
+                  18
+                ],
+                [
+                  15,
+                  12
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. HD",
+              "home": [
+                {
+                  "id": "63202",
+                  "name": "Jacob Møller"
+                },
+                {
+                  "id": "245501",
+                  "name": "Colin Brun Lillholm"
+                }
+              ],
+              "away": [
+                {
+                  "id": "6903",
+                  "name": "Niels Troelsen"
+                },
+                {
+                  "id": "332667",
+                  "name": "Kenneth Rasmussen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  10
+                ],
+                [
+                  16,
+                  14
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. HD",
+              "home": [
+                {
+                  "id": "227074",
+                  "name": "Søren Mørup Petersen"
+                },
+                {
+                  "id": "250888",
+                  "name": "Christian Lindvik"
+                }
+              ],
+              "away": [
+                {
+                  "id": "8534",
+                  "name": "Thomas Rudkøbning"
+                },
+                {
+                  "id": "321855",
+                  "name": "Jeppe Conradsen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 0,
             "km": 0,
@@ -15232,8 +15660,8 @@
         {
           "id": "84478",
           "name": "Lasse Søgaard",
-          "games": 10,
-          "won": 7,
+          "games": 12,
+          "won": 9,
           "disciplines": [
             "HS",
             "HD"
@@ -15243,8 +15671,8 @@
         {
           "id": "227074",
           "name": "Søren Mørup Petersen",
-          "games": 10,
-          "won": 7,
+          "games": 12,
+          "won": 9,
           "disciplines": [
             "HS",
             "HD"
@@ -15254,8 +15682,8 @@
         {
           "id": "303521",
           "name": "Louise Byrn",
-          "games": 8,
-          "won": 1,
+          "games": 10,
+          "won": 3,
           "disciplines": [
             "DS",
             "DD",
@@ -15266,13 +15694,35 @@
         {
           "id": "15955",
           "name": "Sonny Olsen",
-          "games": 8,
-          "won": 6,
+          "games": 10,
+          "won": 8,
           "disciplines": [
             "MD",
             "HD"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#15955"
+        },
+        {
+          "id": "276371",
+          "name": "Isabel Sander-Thomsen",
+          "games": 8,
+          "won": 4,
+          "disciplines": [
+            "DS",
+            "DD"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#276371"
+        },
+        {
+          "id": "76688",
+          "name": "Stine Brehmer",
+          "games": 8,
+          "won": 2,
+          "disciplines": [
+            "MD",
+            "DD"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#76688"
         },
         {
           "id": "30903",
@@ -15286,6 +15736,17 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#30903"
         },
         {
+          "id": "250888",
+          "name": "Christian Lindvik",
+          "games": 6,
+          "won": 5,
+          "disciplines": [
+            "HS",
+            "HD"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#250888"
+        },
+        {
           "id": "291355",
           "name": "Ida Tofte",
           "games": 6,
@@ -15295,17 +15756,6 @@
             "DD"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#291355"
-        },
-        {
-          "id": "276371",
-          "name": "Isabel Sander-Thomsen",
-          "games": 6,
-          "won": 3,
-          "disciplines": [
-            "DS",
-            "DD"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#276371"
         },
         {
           "id": "250289",
@@ -15330,17 +15780,6 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#9805"
         },
         {
-          "id": "76688",
-          "name": "Stine Brehmer",
-          "games": 6,
-          "won": 1,
-          "disciplines": [
-            "MD",
-            "DD"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#76688"
-        },
-        {
           "id": "264704",
           "name": "Villiam Fischer-Møller",
           "games": 6,
@@ -15352,15 +15791,27 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#264704"
         },
         {
-          "id": "250888",
-          "name": "Christian Lindvik",
+          "id": "245501",
+          "name": "Colin Brun Lillholm",
           "games": 4,
-          "won": 3,
+          "won": 2,
           "disciplines": [
-            "HS",
+            "MD",
+            "HD",
+            "HS"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#245501"
+        },
+        {
+          "id": "63202",
+          "name": "Jacob Møller",
+          "games": 4,
+          "won": 1,
+          "disciplines": [
+            "MD",
             "HD"
           ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#250888"
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#63202"
         },
         {
           "id": "304386",
@@ -15396,17 +15847,6 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#303427"
         },
         {
-          "id": "245501",
-          "name": "Colin Brun Lillholm",
-          "games": 2,
-          "won": 0,
-          "disciplines": [
-            "MD",
-            "HD"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#245501"
-        },
-        {
           "id": "254761",
           "name": "Emma Kronmann Nielsen",
           "games": 2,
@@ -15418,17 +15858,6 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#254761"
         },
         {
-          "id": "63202",
-          "name": "Jacob Møller",
-          "games": 2,
-          "won": 0,
-          "disciplines": [
-            "MD",
-            "HD"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#63202"
-        },
-        {
           "id": "77427",
           "name": "Jonathan Friis",
           "games": 2,
@@ -15438,6 +15867,17 @@
             "HD"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#77427"
+        },
+        {
+          "id": "11005",
+          "name": "Merete Meinertz",
+          "games": 2,
+          "won": 0,
+          "disciplines": [
+            "MD",
+            "DD"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#11005"
         },
         {
           "id": "305182",

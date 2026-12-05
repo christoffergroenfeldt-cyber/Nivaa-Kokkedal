@@ -1,20 +1,9 @@
 {
- "updated": "2026-12-05T16:30:36+00:00",
+ "updated": "2026-12-05T17:30:30+00:00",
  "season": "2026",
  "app": "https://christoffergroenfeldt-cyber.github.io/Nivaa-Kokkedal/",
  "teams": 13,
  "upcoming": [
-  {
-   "team": "Serie 1",
-   "club": "Nivå-Kokkedal 2",
-   "date": "2026-12-05",
-   "time": "15:00",
-   "opponent": "Gribskov Badminton",
-   "home": true,
-   "listedHome": true,
-   "venue": "NKK-Hallen 1-4",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18929,1,10,,509640,1153,"
-  },
   {
    "team": "4+2 B-række",
    "club": "Nivå-Kokkedal 4",
@@ -91,9 +80,34 @@
    "listedHome": true,
    "venue": "NKK-Hallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19089,5,10,,513833,1153,"
+  },
+  {
+   "team": "U15 B",
+   "club": "Nivå-Kokkedal 1",
+   "date": "2026-12-06",
+   "time": "14:45",
+   "opponent": "Herlev/Hjorten 1",
+   "home": true,
+   "listedHome": false,
+   "venue": "NKK-Hallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514339,1153,"
   }
  ],
  "results": [
+  {
+   "team": "Serie 1",
+   "club": "Nivå-Kokkedal 2",
+   "date": "2026-12-05",
+   "time": "15:00",
+   "opponent": "Gribskov Badminton",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18929,1,10,,509640,1153,",
+   "result": "10-3",
+   "outcome": "V",
+   "walkover": ""
+  },
   {
    "team": "Serie 1",
    "club": "Nivå-Kokkedal 3",
@@ -191,20 +205,6 @@
    "result": "0-8",
    "outcome": "V",
    "walkover": "Afb."
-  },
-  {
-   "team": "U13 D",
-   "club": "Nivå-Kokkedal 2",
-   "date": "2026-11-15",
-   "time": "10:00",
-   "opponent": "Farum 4",
-   "home": false,
-   "listedHome": false,
-   "venue": "Stenvadhallen 4-7",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19110,4,10,,514610,1153,",
-   "result": "7-1",
-   "outcome": "T",
-   "walkover": ""
   }
  ]
 }
