@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:00:45+00:00",
+  "updated": "2026-12-06T13:30:38+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -12306,6 +12306,17 @@
         },
         {
           "pos": "3",
+          "team": "Hillerød 1",
+          "teamID": "124563",
+          "isUs": false,
+          "played": "5",
+          "won": "2",
+          "score": "23-17",
+          "sets": "50-38",
+          "points": "10"
+        },
+        {
+          "pos": "4",
           "team": "Virum 1",
           "teamID": "124568",
           "isUs": false,
@@ -12316,7 +12327,7 @@
           "points": "10"
         },
         {
-          "pos": "4",
+          "pos": "5",
           "team": "Herlev/Hjorten 1",
           "teamID": "124565",
           "isUs": false,
@@ -12327,25 +12338,14 @@
           "points": "7"
         },
         {
-          "pos": "5",
-          "team": "Hillerød 1",
-          "teamID": "124563",
-          "isUs": false,
-          "played": "4",
-          "won": "1",
-          "score": "15-17",
-          "sets": "34-38",
-          "points": "6"
-        },
-        {
           "pos": "6",
           "team": "Hørsholm 2",
           "teamID": "124566",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "1",
-          "score": "12-28",
-          "sets": "34-61",
+          "score": "12-36",
+          "sets": "34-77",
           "points": "6"
         },
         {
@@ -16570,17 +16570,28 @@
         },
         {
           "pos": "5",
-          "team": "Glostrup 2",
-          "teamID": "124508",
+          "team": "Rudersdal 1",
+          "teamID": "124513",
           "isUs": false,
-          "played": "2",
+          "played": "3",
           "won": "1",
-          "score": "8-8",
-          "sets": "17-19",
-          "points": "4"
+          "score": "11-13",
+          "sets": "26-29",
+          "points": "6"
         },
         {
           "pos": "6",
+          "team": "Glostrup 2",
+          "teamID": "124508",
+          "isUs": false,
+          "played": "3",
+          "won": "1",
+          "score": "10-14",
+          "sets": "23-32",
+          "points": "4"
+        },
+        {
+          "pos": "7",
           "team": "Skovlunde 2",
           "teamID": "124511",
           "isUs": false,
@@ -16589,17 +16600,6 @@
           "score": "9-15",
           "sets": "25-32",
           "points": "4"
-        },
-        {
-          "pos": "7",
-          "team": "Rudersdal 1",
-          "teamID": "124513",
-          "isUs": false,
-          "played": "2",
-          "won": "0",
-          "score": "5-11",
-          "sets": "13-23",
-          "points": "2"
         },
         {
           "pos": "8",
