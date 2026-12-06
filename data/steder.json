@@ -2304,6 +2304,60 @@
   "min": 219,
   "roadKm": 330
  },
+ "VICTOR LMU, Højbjerg: U10 - U18 A-rækker": {
+  "ukendt": true,
+  "prøvet": [
+   "LMU Højbjerg A-rækker",
+   "LMU Højbjerg A",
+   "LMU Højbjerg",
+   "Højbjerg A-rækker"
+  ]
+ },
+ "VICTOR LMU, Højbjerg: U10 - U18 B-rækker": {
+  "ukendt": true,
+  "prøvet": [
+   "LMU Højbjerg B-rækker",
+   "LMU Højbjerg B",
+   "LMU Højbjerg",
+   "Højbjerg B-rækker"
+  ]
+ },
+ "VICTOR LMU, Højbjerg: U10 - U18 CD-rækker": {
+  "ukendt": true,
+  "prøvet": [
+   "LMU Højbjerg CD-rækker",
+   "LMU Højbjerg CD",
+   "LMU Højbjerg",
+   "Højbjerg CD-rækker"
+  ]
+ },
+ "VICTOR LMU, Højbjerg: U12 - U18 M-rækker": {
+  "ukendt": true,
+  "prøvet": [
+   "LMU Højbjerg M-rækker",
+   "LMU Højbjerg M",
+   "LMU Højbjerg",
+   "Højbjerg M-rækker"
+  ]
+ },
+ "VICTOR LMU, Højbjerg: U14 - U16 E-rækker": {
+  "ukendt": true,
+  "prøvet": [
+   "LMU Højbjerg E-rækker",
+   "LMU Højbjerg E",
+   "LMU Højbjerg",
+   "Højbjerg E-rækker"
+  ]
+ },
+ "VICTOR LMU, Højbjerg: U8 D-række": {
+  "ukendt": true,
+  "prøvet": [
+   "LMU Højbjerg D-række",
+   "LMU Højbjerg D",
+   "LMU Højbjerg",
+   "Højbjerg D-række"
+  ]
+ },
  "VICTOR UDM, Brøndby": {
   "sted": "Brøndby",
   "lat": 55.6441,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:29:15+00:00",
+ "updated": "2026-12-06T01:54:36+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -13281,6 +13281,12 @@
    "organiser": "VICTOR Efterskolemesterskaber - specielle tilmeldingsbetingelser",
    "classes": [
     {
+     "raw": "U17/U19 Bxtra",
+     "ages": [],
+     "levels": [],
+     "days": "to 10"
+    },
+    {
      "raw": "E-M*-række",
      "ages": [],
      "levels": [],
@@ -19209,7 +19215,7 @@
    "end": "2027-01-31",
    "week": "4",
    "deadline": "2027-01-14",
-   "organiser": "VICTOR LMU, Højbjerg - A-rækker",
+   "organiser": "VICTOR LMU, Højbjerg: U10 - U18 A-rækker",
    "classes": [
     {
      "raw": "U10 A",
@@ -19282,7 +19288,7 @@
    "end": "2027-01-31",
    "week": "4",
    "deadline": "2027-01-14",
-   "organiser": "VICTOR LMU, Højbjerg - B-rækker",
+   "organiser": "VICTOR LMU, Højbjerg: U10 - U18 B-rækker",
    "classes": [
     {
      "raw": "U10 B",
@@ -19340,151 +19346,6 @@
    }
   },
   {
-   "id": "119524",
-   "links": [
-    "invitation",
-    "tilmelding"
-   ],
-   "urls": {
-    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119524"
-   },
-   "entryOpen": true,
-   "hasResults": false,
-   "start": "2027-01-30",
-   "end": "2027-01-31",
-   "week": "4",
-   "deadline": "2027-01-14",
-   "organiser": "VICTOR LMU, Højbjerg - E-rækker",
-   "classes": [
-    {
-     "raw": "U14 E",
-     "ages": [
-      "U14"
-     ],
-     "levels": [
-      "E"
-     ],
-     "days": "lø 30-sø 31"
-    },
-    {
-     "raw": "U16 E",
-     "ages": [
-      "U16"
-     ],
-     "levels": [
-      "E"
-     ],
-     "days": "lø 30-sø 31"
-    }
-   ],
-   "place": {
-    "unknown": true
-   }
-  },
-  {
-   "id": "119518",
-   "links": [
-    "invitation",
-    "tilmelding"
-   ],
-   "urls": {
-    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119518"
-   },
-   "entryOpen": true,
-   "hasResults": false,
-   "start": "2027-01-30",
-   "end": "2027-01-31",
-   "week": "4",
-   "deadline": "2027-01-14",
-   "organiser": "VICTOR LMU, Højbjerg - M-rækker",
-   "classes": [
-    {
-     "raw": "U12 M",
-     "ages": [
-      "U12"
-     ],
-     "levels": [
-      "M"
-     ],
-     "days": "lø 30-sø 31"
-    },
-    {
-     "raw": "U14 M",
-     "ages": [
-      "U14"
-     ],
-     "levels": [
-      "M"
-     ],
-     "days": "lø 30-sø 31"
-    },
-    {
-     "raw": "U16 M",
-     "ages": [
-      "U16"
-     ],
-     "levels": [
-      "M"
-     ],
-     "days": "lø 30-sø 31"
-    },
-    {
-     "raw": "U18 M",
-     "ages": [
-      "U18"
-     ],
-     "levels": [
-      "M"
-     ],
-     "days": "lø 30-sø 31"
-    }
-   ],
-   "place": {
-    "unknown": true
-   }
-  },
-  {
-   "id": "119513",
-   "links": [
-    "invitation",
-    "tilmelding"
-   ],
-   "urls": {
-    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119513"
-   },
-   "entryOpen": true,
-   "hasResults": false,
-   "start": "2027-01-30",
-   "end": "2027-01-30",
-   "week": "4",
-   "deadline": "2027-01-14",
-   "organiser": "VICTOR LMU, Højbjerg - U8D",
-   "classes": [
-    {
-     "raw": "U08 D",
-     "ages": [
-      "U08"
-     ],
-     "levels": [
-      "D"
-     ],
-     "days": "lø 30"
-    }
-   ],
-   "place": {
-    "name": "Højbjerg",
-    "lat": 56.1134,
-    "lon": 10.2064,
-    "km": 144,
-    "region": "Midtjylland",
-    "min": 219,
-    "roadKm": 330
-   }
-  },
-  {
    "id": "119516",
    "links": [
     "invitation",
@@ -19500,7 +19361,7 @@
    "end": "2027-01-31",
    "week": "4",
    "deadline": "2027-01-14",
-   "organiser": "VICTOR LMU, Højbjerg U10-U18 CD",
+   "organiser": "VICTOR LMU, Højbjerg: U10 - U18 CD-rækker",
    "classes": [
     {
      "raw": "U10 C",
@@ -19604,13 +19465,146 @@
     }
    ],
    "place": {
-    "name": "Højbjerg CD",
-    "lat": 56.1134,
-    "lon": 10.2064,
-    "km": 144,
-    "region": "Midtjylland",
-    "min": 219,
-    "roadKm": 330
+    "unknown": true
+   }
+  },
+  {
+   "id": "119518",
+   "links": [
+    "invitation",
+    "tilmelding"
+   ],
+   "urls": {
+    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119518"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "week": "4",
+   "deadline": "2027-01-14",
+   "organiser": "VICTOR LMU, Højbjerg: U12 - U18 M-rækker",
+   "classes": [
+    {
+     "raw": "U12 M",
+     "ages": [
+      "U12"
+     ],
+     "levels": [
+      "M"
+     ],
+     "days": "lø 30-sø 31"
+    },
+    {
+     "raw": "U14 M",
+     "ages": [
+      "U14"
+     ],
+     "levels": [
+      "M"
+     ],
+     "days": "lø 30-sø 31"
+    },
+    {
+     "raw": "U16 M",
+     "ages": [
+      "U16"
+     ],
+     "levels": [
+      "M"
+     ],
+     "days": "lø 30-sø 31"
+    },
+    {
+     "raw": "U18 M",
+     "ages": [
+      "U18"
+     ],
+     "levels": [
+      "M"
+     ],
+     "days": "lø 30-sø 31"
+    }
+   ],
+   "place": {
+    "unknown": true
+   }
+  },
+  {
+   "id": "119524",
+   "links": [
+    "invitation",
+    "tilmelding"
+   ],
+   "urls": {
+    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119524"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "week": "4",
+   "deadline": "2027-01-14",
+   "organiser": "VICTOR LMU, Højbjerg: U14 - U16 E-rækker",
+   "classes": [
+    {
+     "raw": "U14 E",
+     "ages": [
+      "U14"
+     ],
+     "levels": [
+      "E"
+     ],
+     "days": "lø 30-sø 31"
+    },
+    {
+     "raw": "U16 E",
+     "ages": [
+      "U16"
+     ],
+     "levels": [
+      "E"
+     ],
+     "days": "lø 30-sø 31"
+    }
+   ],
+   "place": {
+    "unknown": true
+   }
+  },
+  {
+   "id": "119513",
+   "links": [
+    "invitation",
+    "tilmelding"
+   ],
+   "urls": {
+    "invitation": "https://mesterskab.badminton.dk/victor-lmu/",
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119513"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "week": "4",
+   "deadline": "2027-01-14",
+   "organiser": "VICTOR LMU, Højbjerg: U8 D-række",
+   "classes": [
+    {
+     "raw": "U08 D",
+     "ages": [
+      "U08"
+     ],
+     "levels": [
+      "D"
+     ],
+     "days": "lø 30"
+    }
+   ],
+   "place": {
+    "unknown": true
    }
   },
   {
@@ -20320,10 +20314,14 @@
    "id": "119088",
    "links": [
     "invitation",
+    "program",
+    "resultater",
     "tilmelding"
    ],
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119088,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119088,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119088,-8",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119088"
    },
    "entryOpen": true,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:02:21+00:00",
+ "updated": "2026-12-06T02:09:25+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -287,8 +287,8 @@
    "id": "30903",
    "name": "Jonathan Søgaard Larsen",
    "teams": [
-    "Danmarksserien",
-    "Serie 1"
+    "Serie 1",
+    "Danmarksserien"
    ],
    "played": 11,
    "won": 8,
@@ -400,8 +400,8 @@
    "id": "11005",
    "name": "Merete Meinertz",
    "teams": [
-    "6+4 A-række",
-    "Serie 1"
+    "Serie 1",
+    "6+4 A-række"
    ],
    "played": 8,
    "won": 5,
@@ -499,8 +499,8 @@
    "id": "250888",
    "name": "Christian Lindvik",
    "teams": [
-    "Danmarksserien",
-    "Serie 1"
+    "Serie 1",
+    "Danmarksserien"
    ],
    "played": 12,
    "won": 6,
@@ -514,8 +514,8 @@
    "id": "9805",
    "name": "Nicolai Jonas Maltesen",
    "teams": [
-    "Danmarksserien",
-    "Serie 1"
+    "Serie 1",
+    "Danmarksserien"
    ],
    "played": 10,
    "won": 5,
@@ -796,8 +796,8 @@
    "id": "3805",
    "name": "Lars Lau Jensen",
    "teams": [
-    "6+4 A-række",
-    "Serie 1"
+    "Serie 1",
+    "6+4 A-række"
    ],
    "played": 8,
    "won": 3,
@@ -896,8 +896,8 @@
    "id": "276371",
    "name": "Isabel Sander-Thomsen",
    "teams": [
-    "Danmarksserien",
-    "Serie 1"
+    "Serie 1",
+    "Danmarksserien"
    ],
    "played": 12,
    "won": 4,
@@ -1594,57 +1594,6 @@
     {
      "date": "2026-10-03",
      "team": "Serie 1",
-     "teamName": "Nivå-Kokkedal 3",
-     "opponentTeam": "Køge 2",
-     "matchID": "509601",
-     "discipline": "2. DS",
-     "partner": [],
-     "opponents": [
-      "Rebekkah Korsbæk"
-     ],
-     "sets": [
-      [
-       12,
-       15
-      ],
-      [
-       12,
-       15
-      ]
-     ],
-     "won": false,
-     "walkover": ""
-    },
-    {
-     "date": "2026-10-03",
-     "team": "Serie 1",
-     "teamName": "Nivå-Kokkedal 3",
-     "opponentTeam": "Køge 2",
-     "matchID": "509601",
-     "discipline": "2. DD",
-     "partner": [
-      "Christina Sloth"
-     ],
-     "opponents": [
-      "Maria Wolf Harkamp",
-      "Rebekkah Korsbæk"
-     ],
-     "sets": [
-      [
-       3,
-       15
-      ],
-      [
-       4,
-       15
-      ]
-     ],
-     "won": false,
-     "walkover": ""
-    },
-    {
-     "date": "2026-10-03",
-     "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 2",
      "opponentTeam": "Slangerup/Frederiksværk",
      "matchID": "509629",
@@ -1691,6 +1640,57 @@
       ],
       [
        13,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-10-03",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Køge 2",
+     "matchID": "509601",
+     "discipline": "2. DS",
+     "partner": [],
+     "opponents": [
+      "Rebekkah Korsbæk"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-10-03",
+     "team": "Serie 1",
+     "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Køge 2",
+     "matchID": "509601",
+     "discipline": "2. DD",
+     "partner": [
+      "Christina Sloth"
+     ],
+     "opponents": [
+      "Maria Wolf Harkamp",
+      "Rebekkah Korsbæk"
+     ],
+     "sets": [
+      [
+       3,
+       15
+      ],
+      [
+       4,
        15
       ]
      ],
@@ -6527,8 +6527,8 @@
    "id": "250888",
    "name": "Christian Lindvik",
    "teams": [
-    "Danmarksserien",
-    "Serie 1"
+    "Serie 1",
+    "Danmarksserien"
    ],
    "adult": true,
    "games": [
@@ -12766,8 +12766,8 @@
    "id": "276371",
    "name": "Isabel Sander-Thomsen",
    "teams": [
-    "Danmarksserien",
-    "Serie 1"
+    "Serie 1",
+    "Danmarksserien"
    ],
    "adult": true,
    "games": [
@@ -15317,8 +15317,8 @@
    "id": "30903",
    "name": "Jonathan Søgaard Larsen",
    "teams": [
-    "Danmarksserien",
-    "Serie 1"
+    "Serie 1",
+    "Danmarksserien"
    ],
    "adult": true,
    "games": [
@@ -17422,8 +17422,8 @@
    "id": "3805",
    "name": "Lars Lau Jensen",
    "teams": [
-    "6+4 A-række",
-    "Serie 1"
+    "Serie 1",
+    "6+4 A-række"
    ],
    "adult": true,
    "games": [
@@ -21697,8 +21697,8 @@
    "id": "11005",
    "name": "Merete Meinertz",
    "teams": [
-    "6+4 A-række",
-    "Serie 1"
+    "Serie 1",
+    "6+4 A-række"
    ],
    "adult": true,
    "games": [
@@ -23582,8 +23582,8 @@
    "id": "9805",
    "name": "Nicolai Jonas Maltesen",
    "teams": [
-    "Danmarksserien",
-    "Serie 1"
+    "Serie 1",
+    "Danmarksserien"
    ],
    "adult": true,
    "games": [
