@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:30:35+00:00",
+  "updated": "2026-12-06T21:00:39+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -17048,6 +17048,17 @@
       "standing": [
         {
           "pos": "1",
+          "team": "Slangerup/Frederiksværk 3",
+          "teamID": "122630",
+          "isUs": false,
+          "played": "3",
+          "won": "2",
+          "score": "26-7",
+          "sets": "55-16",
+          "points": "6"
+        },
+        {
+          "pos": "2",
           "team": "Virum 2",
           "teamID": "122628",
           "isUs": false,
@@ -17056,17 +17067,6 @@
           "score": "18-4",
           "sets": "38-11",
           "points": "6"
-        },
-        {
-          "pos": "2",
-          "team": "Slangerup/Frederiksværk 3",
-          "teamID": "122630",
-          "isUs": false,
-          "played": "2",
-          "won": "1",
-          "score": "15-7",
-          "sets": "33-16",
-          "points": "3"
         },
         {
           "pos": "3",
@@ -17084,10 +17084,10 @@
           "team": "Nivå-Kokkedal 4",
           "teamID": "122629",
           "isUs": true,
-          "played": "2",
+          "played": "3",
           "won": "0",
-          "score": "0-22",
-          "sets": "0-22",
+          "score": "0-33",
+          "sets": "0-44",
           "points": "0"
         }
       ],
@@ -17339,14 +17339,186 @@
           "opponent": "Slangerup/Frederiksværk 3",
           "organiser": "",
           "venue": "NKK-Hallen 1-4",
-          "result": null,
-          "points": null,
-          "outcome": null,
-          "walkover": "",
-          "played": false,
+          "result": "0-11",
+          "points": "0-3",
+          "outcome": "T",
+          "walkover": "Afb.",
+          "played": true,
           "matchID": "509870",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18958,1,10,,509870,1153,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. MD",
+              "home": [],
+              "away": [
+                {
+                  "id": "352751",
+                  "name": "Marcus Piel-Steenberg"
+                },
+                {
+                  "id": "249826",
+                  "name": "Lina Gottlieb Jepsen"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. MD",
+              "home": [],
+              "away": [
+                {
+                  "id": "361453",
+                  "name": "Pernille Piel-Steenberg"
+                },
+                {
+                  "id": "335956",
+                  "name": "Rasmus Mortensen"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. HS",
+              "home": [],
+              "away": [
+                {
+                  "id": "277747",
+                  "name": "Rasmus H. Buchardt"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. HS",
+              "home": [],
+              "away": [
+                {
+                  "id": "329015",
+                  "name": "Christian Valdemar Jacobsen"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. DS",
+              "home": [],
+              "away": [
+                {
+                  "id": "249826",
+                  "name": "Lina Gottlieb Jepsen"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. MD",
+              "home": [],
+              "away": [
+                {
+                  "id": "361453",
+                  "name": "Pernille Piel-Steenberg"
+                },
+                {
+                  "id": "335956",
+                  "name": "Rasmus Mortensen"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. HS",
+              "home": [],
+              "away": [
+                {
+                  "id": "352751",
+                  "name": "Marcus Piel-Steenberg"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. HD",
+              "home": [],
+              "away": [
+                {
+                  "id": "277747",
+                  "name": "Rasmus H. Buchardt"
+                },
+                {
+                  "id": "329015",
+                  "name": "Christian Valdemar Jacobsen"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. DD",
+              "home": [],
+              "away": [
+                {
+                  "id": "361453",
+                  "name": "Pernille Piel-Steenberg"
+                },
+                {
+                  "id": "249826",
+                  "name": "Lina Gottlieb Jepsen"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. HD",
+              "home": [],
+              "away": [
+                {
+                  "id": "335956",
+                  "name": "Rasmus Mortensen"
+                },
+                {
+                  "id": "277747",
+                  "name": "Rasmus H. Buchardt"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. HD",
+              "home": [],
+              "away": [
+                {
+                  "id": "329015",
+                  "name": "Christian Valdemar Jacobsen"
+                },
+                {
+                  "id": "352751",
+                  "name": "Marcus Piel-Steenberg"
+                }
+              ],
+              "sets": [],
+              "winner": "away",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 0,
             "km": 0,
