@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:00:47+00:00",
+  "updated": "2026-12-06T18:30:42+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -18231,11 +18231,11 @@
           "team": "Værløse 4",
           "teamID": "124457",
           "isUs": false,
-          "played": "2",
-          "won": "2",
-          "score": "15-1",
-          "sets": "31-5",
-          "points": "8"
+          "played": "3",
+          "won": "3",
+          "score": "23-1",
+          "sets": "47-6",
+          "points": "12"
         },
         {
           "pos": "2",
@@ -18250,25 +18250,25 @@
         },
         {
           "pos": "3",
-          "team": "Rudersdal 2",
-          "teamID": "124465",
+          "team": "Frederikssund 3",
+          "teamID": "124459",
           "isUs": false,
-          "played": "2",
+          "played": "3",
           "won": "2",
-          "score": "12-4",
-          "sets": "24-10",
+          "score": "14-10",
+          "sets": "31-25",
           "points": "8"
         },
         {
           "pos": "4",
-          "team": "Frederikssund 3",
-          "teamID": "124459",
+          "team": "Rudersdal 2",
+          "teamID": "124465",
           "isUs": false,
-          "played": "2",
-          "won": "1",
-          "score": "7-9",
-          "sets": "17-21",
-          "points": "4"
+          "played": "3",
+          "won": "2",
+          "score": "13-11",
+          "sets": "28-24",
+          "points": "8"
         },
         {
           "pos": "5",
@@ -18297,10 +18297,10 @@
           "team": "Virum 3",
           "teamID": "124463",
           "isUs": false,
-          "played": "2",
+          "played": "3",
           "won": "0",
-          "score": "6-10",
-          "sets": "12-21",
+          "score": "6-18",
+          "sets": "13-37",
           "points": "2"
         },
         {
