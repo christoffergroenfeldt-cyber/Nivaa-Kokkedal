@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:00:41+00:00",
+  "updated": "2026-12-06T12:30:37+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -13536,7 +13536,7 @@
       "name": "Nivå-Kokkedal",
       "pulje": "6+4 A-række Pulje 1",
       "label": "6+4 A-række",
-      "position": "2",
+      "position": "3",
       "standing": [
         {
           "pos": "1",
@@ -13551,6 +13551,17 @@
         },
         {
           "pos": "2",
+          "team": "Greve",
+          "teamID": "124269",
+          "isUs": false,
+          "played": "2",
+          "won": "2",
+          "score": "12-10",
+          "sets": "24-22",
+          "points": "4"
+        },
+        {
+          "pos": "3",
           "team": "Nivå-Kokkedal",
           "teamID": "124271",
           "isUs": true,
@@ -13561,26 +13572,15 @@
           "points": "4"
         },
         {
-          "pos": "3",
-          "team": "Greve",
-          "teamID": "124269",
-          "isUs": false,
-          "played": "1",
-          "won": "1",
-          "score": "6-5",
-          "sets": "10-11",
-          "points": "2"
-        },
-        {
           "pos": "4",
           "team": "Næstved-Herlufsholm",
           "teamID": "124270",
           "isUs": false,
-          "played": "2",
+          "played": "3",
           "won": "0",
-          "score": "9-13",
-          "sets": "23-27",
-          "points": "1"
+          "score": "14-19",
+          "sets": "34-41",
+          "points": "2"
         }
       ],
       "leagueGroupID": "19064",
