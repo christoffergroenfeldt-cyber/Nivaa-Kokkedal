@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:00:43+00:00",
+ "updated": "2026-12-06T20:00:48+00:00",
  "season": "2026",
  "app": "https://christoffergroenfeldt-cyber.github.io/Nivaa-Kokkedal/",
  "teams": 13,
@@ -36,17 +36,6 @@
    "listedHome": true,
    "venue": "NKK-Hallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19089,5,10,,513833,1153,"
-  },
-  {
-   "team": "U15 B",
-   "club": "Nivå-Kokkedal 1",
-   "date": "2026-12-06",
-   "time": "16:45",
-   "opponent": "Lillerød 1",
-   "home": true,
-   "listedHome": true,
-   "venue": "NKK-Hallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514337,1153,"
   },
   {
    "team": "Serie 1",
@@ -91,9 +80,34 @@
    "listedHome": false,
    "venue": "Lundtoftehallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19093,5,8,,516356,1153,"
+  },
+  {
+   "team": "Danmarksserien",
+   "club": "Nivå-Kokkedal",
+   "date": "2027-01-16",
+   "time": "15:00",
+   "opponent": "SAIF Kbh.",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18858,1,1,,507833,1153,"
   }
  ],
  "results": [
+  {
+   "team": "U15 B",
+   "club": "Nivå-Kokkedal 1",
+   "date": "2026-12-06",
+   "time": "16:45",
+   "opponent": "Lillerød 1",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514337,1153,",
+   "result": "1-7",
+   "outcome": "T",
+   "walkover": ""
+  },
   {
    "team": "U15 B",
    "club": "Nivå-Kokkedal 1",
@@ -189,20 +203,6 @@
    "venue": "NKK-Hallen 1-4",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18858,1,1,,507829,1153,",
    "result": "12-1",
-   "outcome": "V",
-   "walkover": ""
-  },
-  {
-   "team": "MOT 4 spillere Serie 6",
-   "club": "Nivå-Kokkedal 1",
-   "date": "2026-11-24",
-   "time": "19:00",
-   "opponent": "Karlebo Idrætsforening 1",
-   "home": true,
-   "listedHome": false,
-   "venue": "Niverødgårdshallen - Nivå Skole",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18966,16,19,,510274,1153,",
-   "result": "2-4",
    "outcome": "V",
    "walkover": ""
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:30:43+00:00",
+ "updated": "2026-12-06T20:00:48+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -941,12 +941,12 @@
    "teams": [
     "U15 B"
    ],
-   "played": 15,
-   "won": 4,
-   "winPct": 27,
-   "pointsFor": 397,
-   "avgPoints": 26.5,
-   "avgDiff": -5.2
+   "played": 18,
+   "won": 5,
+   "winPct": 28,
+   "pointsFor": 482,
+   "avgPoints": 26.8,
+   "avgDiff": -5.4
   },
   {
    "rank": 68,
@@ -1034,20 +1034,6 @@
   },
   {
    "rank": 74,
-   "id": "335677",
-   "name": "Frederik Visby Sandbæk",
-   "teams": [
-    "U15 B"
-   ],
-   "played": 15,
-   "won": 3,
-   "winPct": 20,
-   "pointsFor": 387,
-   "avgPoints": 25.8,
-   "avgDiff": -7.4
-  },
-  {
-   "rank": 75,
    "id": "250289",
    "name": "Natascha Lindborg",
    "teams": [
@@ -1061,18 +1047,32 @@
    "avgDiff": -7.2
   },
   {
+   "rank": 75,
+   "id": "335677",
+   "name": "Frederik Visby Sandbæk",
+   "teams": [
+    "U15 B"
+   ],
+   "played": 18,
+   "won": 3,
+   "winPct": 17,
+   "pointsFor": 452,
+   "avgPoints": 25.1,
+   "avgDiff": -8.2
+  },
+  {
    "rank": 76,
    "id": "329201",
    "name": "Emma Gaudesen",
    "teams": [
     "U15 B"
    ],
-   "played": 9,
+   "played": 12,
    "won": 1,
-   "winPct": 11,
-   "pointsFor": 199,
-   "avgPoints": 22.1,
-   "avgDiff": -10.6
+   "winPct": 8,
+   "pointsFor": 259,
+   "avgPoints": 21.6,
+   "avgDiff": -11.0
   },
   {
    "rank": 77,
@@ -1081,12 +1081,12 @@
    "teams": [
     "U15 B"
    ],
-   "played": 15,
+   "played": 18,
    "won": 1,
-   "winPct": 7,
-   "pointsFor": 291,
-   "avgPoints": 19.4,
-   "avgDiff": -12.5
+   "winPct": 6,
+   "pointsFor": 354,
+   "avgPoints": 19.7,
+   "avgDiff": -12.1
   },
   {
    "rank": 78,
@@ -2671,6 +2671,88 @@
      "walkover": ""
     },
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "1. D",
+     "partner": [
+      "Frederik Visby Sandbæk"
+     ],
+     "opponents": [
+      "Laurits Schmidt Erikson",
+      "Emily Zou"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "3. D",
+     "partner": [
+      "Emma Gaudesen"
+     ],
+     "opponents": [
+      "Emily Zou",
+      "Jens Christian Uhrbrand"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       17,
+       19
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "2. S",
+     "partner": [],
+     "opponents": [
+      "Laurits Schmidt Erikson"
+     ],
+     "sets": [
+      [
+       13,
+       15
+      ],
+      [
+       17,
+       15
+      ],
+      [
+       15,
+       11
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -2995,24 +3077,24 @@
      "walkover": ""
     }
    ],
-   "played": 15,
-   "won": 4,
-   "lost": 11,
-   "winPct": 27,
-   "pointsFor": 397,
-   "pointsAgainst": 475,
-   "avgPoints": 26.5,
-   "avgDiff": -5.2,
-   "setsWon": 9,
-   "setsLost": 25,
+   "played": 18,
+   "won": 5,
+   "lost": 13,
+   "winPct": 28,
+   "pointsFor": 482,
+   "pointsAgainst": 580,
+   "avgPoints": 26.8,
+   "avgDiff": -5.4,
+   "setsWon": 11,
+   "setsLost": 30,
    "byDiscipline": {
     "D": {
-     "played": 10,
+     "played": 12,
      "won": 3
     },
     "S": {
-     "played": 5,
-     "won": 1
+     "played": 6,
+     "won": 2
     }
    },
    "clubMember": true,
@@ -4772,6 +4854,84 @@
      "walkover": ""
     },
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "4. D",
+     "partner": [
+      "Emma Gaudesen"
+     ],
+     "opponents": [
+      "Frede Winberg",
+      "Jens Christian Uhrbrand"
+     ],
+     "sets": [
+      [
+       16,
+       18
+      ],
+      [
+       11,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "2. D",
+     "partner": [
+      "Frederik Visby Sandbæk"
+     ],
+     "opponents": [
+      "Laurits Schmidt Erikson",
+      "Frede Winberg"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "3. S",
+     "partner": [],
+     "opponents": [
+      "Frede Winberg"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       6,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -5088,23 +5248,23 @@
      "walkover": ""
     }
    ],
-   "played": 15,
+   "played": 18,
    "won": 1,
-   "lost": 14,
-   "winPct": 7,
-   "pointsFor": 291,
-   "pointsAgainst": 478,
-   "avgPoints": 19.4,
-   "avgDiff": -12.5,
+   "lost": 17,
+   "winPct": 6,
+   "pointsFor": 354,
+   "pointsAgainst": 571,
+   "avgPoints": 19.7,
+   "avgDiff": -12.1,
    "setsWon": 3,
-   "setsLost": 29,
+   "setsLost": 35,
    "byDiscipline": {
     "D": {
-     "played": 10,
+     "played": 12,
      "won": 1
     },
     "S": {
-     "played": 5,
+     "played": 6,
      "won": 0
     }
    },
@@ -9859,6 +10019,84 @@
      "walkover": ""
     },
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "4. D",
+     "partner": [
+      "Arthur Asser Kaldahl"
+     ],
+     "opponents": [
+      "Frede Winberg",
+      "Jens Christian Uhrbrand"
+     ],
+     "sets": [
+      [
+       16,
+       18
+      ],
+      [
+       11,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "3. D",
+     "partner": [
+      "Alma Forchhammer Ali"
+     ],
+     "opponents": [
+      "Emily Zou",
+      "Jens Christian Uhrbrand"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       17,
+       19
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "4. S",
+     "partner": [],
+     "opponents": [
+      "Jens Christian Uhrbrand"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       4,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-10-25",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -10019,23 +10257,23 @@
      "walkover": ""
     }
    ],
-   "played": 9,
+   "played": 12,
    "won": 1,
-   "lost": 8,
-   "winPct": 11,
-   "pointsFor": 199,
-   "pointsAgainst": 294,
-   "avgPoints": 22.1,
-   "avgDiff": -10.6,
+   "lost": 11,
+   "winPct": 8,
+   "pointsFor": 259,
+   "pointsAgainst": 391,
+   "avgPoints": 21.6,
+   "avgDiff": -11.0,
    "setsWon": 3,
-   "setsLost": 17,
+   "setsLost": 23,
    "byDiscipline": {
     "D": {
-     "played": 6,
+     "played": 8,
      "won": 1
     },
     "S": {
-     "played": 3,
+     "played": 4,
      "won": 0
     }
    },
@@ -11528,6 +11766,88 @@
      "walkover": ""
     },
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "1. D",
+     "partner": [
+      "Alma Forchhammer Ali"
+     ],
+     "opponents": [
+      "Laurits Schmidt Erikson",
+      "Emily Zou"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "2. D",
+     "partner": [
+      "Arthur Asser Kaldahl"
+     ],
+     "opponents": [
+      "Laurits Schmidt Erikson",
+      "Frede Winberg"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Lillerød 1",
+     "matchID": "514337",
+     "discipline": "1. S",
+     "partner": [],
+     "opponents": [
+      "Emily Zou"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       5,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -11852,23 +12172,23 @@
      "walkover": ""
     }
    ],
-   "played": 15,
+   "played": 18,
    "won": 3,
-   "lost": 12,
-   "winPct": 20,
-   "pointsFor": 387,
-   "pointsAgainst": 498,
-   "avgPoints": 25.8,
-   "avgDiff": -7.4,
-   "setsWon": 9,
-   "setsLost": 26,
+   "lost": 15,
+   "winPct": 17,
+   "pointsFor": 452,
+   "pointsAgainst": 600,
+   "avgPoints": 25.1,
+   "avgDiff": -8.2,
+   "setsWon": 10,
+   "setsLost": 32,
    "byDiscipline": {
     "D": {
-     "played": 10,
+     "played": 12,
      "won": 3
     },
     "S": {
-     "played": 5,
+     "played": 6,
      "won": 0
     }
    },

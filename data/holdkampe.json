@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:30:43+00:00",
+  "updated": "2026-12-06T20:00:48+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -13713,6 +13713,17 @@
       "standing": [
         {
           "pos": "1",
+          "team": "Lillerød 1",
+          "teamID": "124562",
+          "isUs": false,
+          "played": "6",
+          "won": "6",
+          "score": "35-13",
+          "sets": "77-34",
+          "points": "21"
+        },
+        {
+          "pos": "2",
           "team": "Frederikssund 1",
           "teamID": "124564",
           "isUs": false,
@@ -13721,17 +13732,6 @@
           "score": "40-8",
           "sets": "82-23",
           "points": "21"
-        },
-        {
-          "pos": "2",
-          "team": "Lillerød 1",
-          "teamID": "124562",
-          "isUs": false,
-          "played": "5",
-          "won": "5",
-          "score": "28-12",
-          "sets": "62-31",
-          "points": "17"
         },
         {
           "pos": "3",
@@ -13782,10 +13782,10 @@
           "team": "Nivå-Kokkedal 1",
           "teamID": "124567",
           "isUs": true,
-          "played": "5",
+          "played": "6",
           "won": "0",
-          "score": "5-35",
-          "sets": "15-74",
+          "score": "6-42",
+          "sets": "18-89",
           "points": "0"
         }
       ],
@@ -15224,14 +15224,271 @@
           "opponent": "Lillerød 1",
           "organiser": "Nivå-Kokkedal",
           "venue": "NKK-Hallen",
-          "result": null,
-          "points": null,
-          "outcome": null,
+          "result": "1-7",
+          "points": "0-4",
+          "outcome": "T",
           "walkover": "",
-          "played": false,
+          "played": true,
           "matchID": "514337",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514337,1153,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "336218",
+                  "name": "Alma Forchhammer Ali"
+                },
+                {
+                  "id": "335677",
+                  "name": "Frederik Visby Sandbæk"
+                }
+              ],
+              "away": [
+                {
+                  "id": "328962",
+                  "name": "Laurits Schmidt Erikson"
+                },
+                {
+                  "id": "325664",
+                  "name": "Emily Zou"
+                }
+              ],
+              "sets": [
+                [
+                  9,
+                  15
+                ],
+                [
+                  8,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "329201",
+                  "name": "Emma Gaudesen"
+                },
+                {
+                  "id": "336219",
+                  "name": "Arthur Asser Kaldahl"
+                }
+              ],
+              "away": [
+                {
+                  "id": "334007",
+                  "name": "Frede Winberg"
+                },
+                {
+                  "id": "334299",
+                  "name": "Jens Christian Uhrbrand"
+                }
+              ],
+              "sets": [
+                [
+                  16,
+                  18
+                ],
+                [
+                  11,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "336219",
+                  "name": "Arthur Asser Kaldahl"
+                },
+                {
+                  "id": "335677",
+                  "name": "Frederik Visby Sandbæk"
+                }
+              ],
+              "away": [
+                {
+                  "id": "328962",
+                  "name": "Laurits Schmidt Erikson"
+                },
+                {
+                  "id": "334007",
+                  "name": "Frede Winberg"
+                }
+              ],
+              "sets": [
+                [
+                  12,
+                  15
+                ],
+                [
+                  7,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "329201",
+                  "name": "Emma Gaudesen"
+                },
+                {
+                  "id": "336218",
+                  "name": "Alma Forchhammer Ali"
+                }
+              ],
+              "away": [
+                {
+                  "id": "325664",
+                  "name": "Emily Zou"
+                },
+                {
+                  "id": "334299",
+                  "name": "Jens Christian Uhrbrand"
+                }
+              ],
+              "sets": [
+                [
+                  6,
+                  15
+                ],
+                [
+                  17,
+                  19
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "335677",
+                  "name": "Frederik Visby Sandbæk"
+                }
+              ],
+              "away": [
+                {
+                  "id": "325664",
+                  "name": "Emily Zou"
+                }
+              ],
+              "sets": [
+                [
+                  9,
+                  15
+                ],
+                [
+                  15,
+                  12
+                ],
+                [
+                  5,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "336218",
+                  "name": "Alma Forchhammer Ali"
+                }
+              ],
+              "away": [
+                {
+                  "id": "328962",
+                  "name": "Laurits Schmidt Erikson"
+                }
+              ],
+              "sets": [
+                [
+                  13,
+                  15
+                ],
+                [
+                  17,
+                  15
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "336219",
+                  "name": "Arthur Asser Kaldahl"
+                }
+              ],
+              "away": [
+                {
+                  "id": "334007",
+                  "name": "Frede Winberg"
+                }
+              ],
+              "sets": [
+                [
+                  11,
+                  15
+                ],
+                [
+                  6,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "329201",
+                  "name": "Emma Gaudesen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "334299",
+                  "name": "Jens Christian Uhrbrand"
+                }
+              ],
+              "sets": [
+                [
+                  6,
+                  15
+                ],
+                [
+                  4,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 0,
             "km": 0,
@@ -15402,8 +15659,8 @@
         {
           "id": "336218",
           "name": "Alma Forchhammer Ali",
-          "games": 15,
-          "won": 4,
+          "games": 18,
+          "won": 5,
           "disciplines": [
             "D",
             "S"
@@ -15413,7 +15670,7 @@
         {
           "id": "336219",
           "name": "Arthur Asser Kaldahl",
-          "games": 15,
+          "games": 18,
           "won": 1,
           "disciplines": [
             "D",
@@ -15424,7 +15681,7 @@
         {
           "id": "335677",
           "name": "Frederik Visby Sandbæk",
-          "games": 15,
+          "games": 18,
           "won": 3,
           "disciplines": [
             "D",
@@ -15435,7 +15692,7 @@
         {
           "id": "329201",
           "name": "Emma Gaudesen",
-          "games": 9,
+          "games": 12,
           "won": 1,
           "disciplines": [
             "D",
