@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:30:42+00:00",
+ "updated": "2026-12-06T16:00:43+00:00",
  "season": "2026",
  "app": "https://christoffergroenfeldt-cyber.github.io/Nivaa-Kokkedal/",
  "teams": 13,
@@ -36,17 +36,6 @@
    "listedHome": true,
    "venue": "NKK-Hallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19089,5,10,,513833,1153,"
-  },
-  {
-   "team": "U15 B",
-   "club": "Nivå-Kokkedal 1",
-   "date": "2026-12-06",
-   "time": "14:45",
-   "opponent": "Herlev/Hjorten 1",
-   "home": true,
-   "listedHome": false,
-   "venue": "NKK-Hallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514339,1153,"
   },
   {
    "team": "U15 B",
@@ -91,9 +80,34 @@
    "listedHome": true,
    "venue": "NKK-Hallen 1-4",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18929,1,10,,509644,1153,"
+  },
+  {
+   "team": "U15 D",
+   "club": "Nivå-Kokkedal 4",
+   "date": "2027-01-16",
+   "time": "14:00",
+   "opponent": "Slangerup 2",
+   "home": false,
+   "listedHome": false,
+   "venue": "Lundtoftehallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19093,5,8,,516356,1153,"
   }
  ],
  "results": [
+  {
+   "team": "U15 B",
+   "club": "Nivå-Kokkedal 1",
+   "date": "2026-12-06",
+   "time": "14:45",
+   "opponent": "Herlev/Hjorten 1",
+   "home": true,
+   "listedHome": false,
+   "venue": "NKK-Hallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514339,1153,",
+   "result": "6-2",
+   "outcome": "T",
+   "walkover": ""
+  },
   {
    "team": "6+4 A-række",
    "club": "Nivå-Kokkedal",
@@ -190,20 +204,6 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18966,16,19,,510274,1153,",
    "result": "2-4",
    "outcome": "V",
-   "walkover": ""
-  },
-  {
-   "team": "U15 B",
-   "club": "Nivå-Kokkedal 1",
-   "date": "2026-11-15",
-   "time": "13:00",
-   "opponent": "Hillerød 1",
-   "home": false,
-   "listedHome": true,
-   "venue": "Hillerød Badmintonklub 4-6",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514336,1153,",
-   "result": "0-8",
-   "outcome": "T",
    "walkover": ""
   }
  ]

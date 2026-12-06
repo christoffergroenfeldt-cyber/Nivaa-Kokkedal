@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:30:42+00:00",
+ "updated": "2026-12-06T16:00:43+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -936,6 +936,20 @@
   },
   {
    "rank": 67,
+   "id": "336218",
+   "name": "Alma Forchhammer Ali",
+   "teams": [
+    "U15 B"
+   ],
+   "played": 15,
+   "won": 4,
+   "winPct": 27,
+   "pointsFor": 397,
+   "avgPoints": 26.5,
+   "avgDiff": -5.2
+  },
+  {
+   "rank": 68,
    "id": "76688",
    "name": "Stine Brehmer",
    "teams": [
@@ -949,7 +963,7 @@
    "avgDiff": -4.2
   },
   {
-   "rank": 68,
+   "rank": 69,
    "id": "303521",
    "name": "Louise Byrn",
    "teams": [
@@ -963,7 +977,7 @@
    "avgDiff": -6.3
   },
   {
-   "rank": 69,
+   "rank": 70,
    "id": "94218",
    "name": "Christina Sloth",
    "teams": [
@@ -977,7 +991,7 @@
    "avgDiff": -8.0
   },
   {
-   "rank": 70,
+   "rank": 71,
    "id": "169315",
    "name": "Patrick Eriksson",
    "teams": [
@@ -991,7 +1005,7 @@
    "avgDiff": -4.5
   },
   {
-   "rank": 71,
+   "rank": 72,
    "id": "63174",
    "name": "Alberthe Victoria Flagstad",
    "teams": [
@@ -1005,7 +1019,7 @@
    "avgDiff": -4.5
   },
   {
-   "rank": 72,
+   "rank": 73,
    "id": "286845",
    "name": "Jesper Fischer-Møller",
    "teams": [
@@ -1019,7 +1033,21 @@
    "avgDiff": -7.0
   },
   {
-   "rank": 73,
+   "rank": 74,
+   "id": "335677",
+   "name": "Frederik Visby Sandbæk",
+   "teams": [
+    "U15 B"
+   ],
+   "played": 15,
+   "won": 3,
+   "winPct": 20,
+   "pointsFor": 387,
+   "avgPoints": 25.8,
+   "avgDiff": -7.4
+  },
+  {
+   "rank": 75,
    "id": "250289",
    "name": "Natascha Lindborg",
    "teams": [
@@ -1033,46 +1061,18 @@
    "avgDiff": -7.2
   },
   {
-   "rank": 74,
-   "id": "336218",
-   "name": "Alma Forchhammer Ali",
-   "teams": [
-    "U15 B"
-   ],
-   "played": 12,
-   "won": 2,
-   "winPct": 17,
-   "pointsFor": 299,
-   "avgPoints": 24.9,
-   "avgDiff": -7.8
-  },
-  {
-   "rank": 75,
-   "id": "335677",
-   "name": "Frederik Visby Sandbæk",
-   "teams": [
-    "U15 B"
-   ],
-   "played": 12,
-   "won": 2,
-   "winPct": 17,
-   "pointsFor": 287,
-   "avgPoints": 23.9,
-   "avgDiff": -8.2
-  },
-  {
    "rank": 76,
    "id": "329201",
    "name": "Emma Gaudesen",
    "teams": [
     "U15 B"
    ],
-   "played": 6,
+   "played": 9,
    "won": 1,
-   "winPct": 17,
-   "pointsFor": 134,
-   "avgPoints": 22.3,
-   "avgDiff": -9.2
+   "winPct": 11,
+   "pointsFor": 199,
+   "avgPoints": 22.1,
+   "avgDiff": -10.6
   },
   {
    "rank": 77,
@@ -1081,12 +1081,12 @@
    "teams": [
     "U15 B"
    ],
-   "played": 12,
+   "played": 15,
    "won": 1,
-   "winPct": 8,
-   "pointsFor": 222,
-   "avgPoints": 18.5,
-   "avgDiff": -12.8
+   "winPct": 7,
+   "pointsFor": 291,
+   "avgPoints": 19.4,
+   "avgDiff": -12.5
   },
   {
    "rank": 78,
@@ -2589,6 +2589,88 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "1. D",
+     "partner": [
+      "Frederik Visby Sandbæk"
+     ],
+     "opponents": [
+      "William E Greenaway-Skive",
+      "Pranav Mutyala"
+     ],
+     "sets": [
+      [
+       15,
+       13
+      ],
+      [
+       15,
+       11
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "2. D",
+     "partner": [
+      "Arthur Asser Kaldahl"
+     ],
+     "opponents": [
+      "Jacob Trolle Boding",
+      "Pranav Mutyala"
+     ],
+     "sets": [
+      [
+       13,
+       15
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "2. S",
+     "partner": [],
+     "opponents": [
+      "William E Greenaway-Skive"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       7
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -2913,24 +2995,24 @@
      "walkover": ""
     }
    ],
-   "played": 12,
-   "won": 2,
-   "lost": 10,
-   "winPct": 17,
-   "pointsFor": 299,
-   "pointsAgainst": 392,
-   "avgPoints": 24.9,
-   "avgDiff": -7.8,
-   "setsWon": 5,
-   "setsLost": 22,
+   "played": 15,
+   "won": 4,
+   "lost": 11,
+   "winPct": 27,
+   "pointsFor": 397,
+   "pointsAgainst": 475,
+   "avgPoints": 26.5,
+   "avgDiff": -5.2,
+   "setsWon": 9,
+   "setsLost": 25,
    "byDiscipline": {
     "D": {
-     "played": 8,
-     "won": 2
+     "played": 10,
+     "won": 3
     },
     "S": {
-     "played": 4,
-     "won": 0
+     "played": 5,
+     "won": 1
     }
    },
    "clubMember": true,
@@ -4608,6 +4690,88 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "4. D",
+     "partner": [
+      "Emma Gaudesen"
+     ],
+     "opponents": [
+      "Mads Berthelsen",
+      "Jacob Trolle Boding"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "2. D",
+     "partner": [
+      "Alma Forchhammer Ali"
+     ],
+     "opponents": [
+      "Jacob Trolle Boding",
+      "Pranav Mutyala"
+     ],
+     "sets": [
+      [
+       13,
+       15
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "3. S",
+     "partner": [],
+     "opponents": [
+      "Jacob Trolle Boding"
+     ],
+     "sets": [
+      [
+       15,
+       12
+      ],
+      [
+       6,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -4924,23 +5088,23 @@
      "walkover": ""
     }
    ],
-   "played": 12,
+   "played": 15,
    "won": 1,
-   "lost": 11,
-   "winPct": 8,
-   "pointsFor": 222,
-   "pointsAgainst": 375,
-   "avgPoints": 18.5,
-   "avgDiff": -12.8,
-   "setsWon": 2,
-   "setsLost": 23,
+   "lost": 14,
+   "winPct": 7,
+   "pointsFor": 291,
+   "pointsAgainst": 478,
+   "avgPoints": 19.4,
+   "avgDiff": -12.5,
+   "setsWon": 3,
+   "setsLost": 29,
    "byDiscipline": {
     "D": {
-     "played": 8,
+     "played": 10,
      "won": 1
     },
     "S": {
-     "played": 4,
+     "played": 5,
      "won": 0
     }
    },
@@ -9613,6 +9777,88 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "4. D",
+     "partner": [
+      "Arthur Asser Kaldahl"
+     ],
+     "opponents": [
+      "Mads Berthelsen",
+      "Jacob Trolle Boding"
+     ],
+     "sets": [
+      [
+       6,
+       15
+      ],
+      [
+       7,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "3. D",
+     "partner": [
+      "Frederik Visby Sandbæk"
+     ],
+     "opponents": [
+      "Mads Berthelsen",
+      "William E Greenaway-Skive"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       17,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "4. S",
+     "partner": [],
+     "opponents": [
+      "Pranav Mutyala"
+     ],
+     "sets": [
+      [
+       5,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-10-25",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -9773,23 +10019,23 @@
      "walkover": ""
     }
    ],
-   "played": 6,
+   "played": 9,
    "won": 1,
-   "lost": 5,
-   "winPct": 17,
-   "pointsFor": 134,
-   "pointsAgainst": 189,
-   "avgPoints": 22.3,
-   "avgDiff": -9.2,
-   "setsWon": 2,
-   "setsLost": 11,
+   "lost": 8,
+   "winPct": 11,
+   "pointsFor": 199,
+   "pointsAgainst": 294,
+   "avgPoints": 22.1,
+   "avgDiff": -10.6,
+   "setsWon": 3,
+   "setsLost": 17,
    "byDiscipline": {
     "D": {
-     "played": 4,
+     "played": 6,
      "won": 1
     },
     "S": {
-     "played": 2,
+     "played": 3,
      "won": 0
     }
    },
@@ -11196,6 +11442,92 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "1. D",
+     "partner": [
+      "Alma Forchhammer Ali"
+     ],
+     "opponents": [
+      "William E Greenaway-Skive",
+      "Pranav Mutyala"
+     ],
+     "sets": [
+      [
+       15,
+       13
+      ],
+      [
+       15,
+       11
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "3. D",
+     "partner": [
+      "Emma Gaudesen"
+     ],
+     "opponents": [
+      "Mads Berthelsen",
+      "William E Greenaway-Skive"
+     ],
+     "sets": [
+      [
+       10,
+       15
+      ],
+      [
+       17,
+       15
+      ],
+      [
+       10,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 B",
+     "teamName": "Nivå-Kokkedal 1",
+     "opponentTeam": "Herlev/Hjorten 1",
+     "matchID": "514339",
+     "discipline": "1. S",
+     "partner": [],
+     "opponents": [
+      "Mads Berthelsen"
+     ],
+     "sets": [
+      [
+       15,
+       13
+      ],
+      [
+       9,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -11520,23 +11852,23 @@
      "walkover": ""
     }
    ],
-   "played": 12,
-   "won": 2,
-   "lost": 10,
-   "winPct": 17,
-   "pointsFor": 287,
-   "pointsAgainst": 386,
-   "avgPoints": 23.9,
-   "avgDiff": -8.2,
-   "setsWon": 5,
-   "setsLost": 22,
+   "played": 15,
+   "won": 3,
+   "lost": 12,
+   "winPct": 20,
+   "pointsFor": 387,
+   "pointsAgainst": 498,
+   "avgPoints": 25.8,
+   "avgDiff": -7.4,
+   "setsWon": 9,
+   "setsLost": 26,
    "byDiscipline": {
     "D": {
-     "played": 8,
-     "won": 2
+     "played": 10,
+     "won": 3
     },
     "S": {
-     "played": 4,
+     "played": 5,
      "won": 0
     }
    },
