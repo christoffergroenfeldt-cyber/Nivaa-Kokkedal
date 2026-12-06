@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:30:45+00:00",
+ "updated": "2026-12-06T13:00:45+00:00",
  "season": "2026",
  "app": "https://christoffergroenfeldt-cyber.github.io/Nivaa-Kokkedal/",
  "teams": 13,
@@ -14,17 +14,6 @@
    "listedHome": false,
    "venue": "Hillerød Badmintonklub 4-6",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19095,5,9,,514093,1153,"
-  },
-  {
-   "team": "MOT 4 spillere Serie 6",
-   "club": "Nivå-Kokkedal 1",
-   "date": "2026-12-06",
-   "time": "09:30",
-   "opponent": "Rudersdal 3",
-   "home": true,
-   "listedHome": true,
-   "venue": "NKK-Hallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18966,16,19,,510282,1153,"
   },
   {
    "team": "U15 C-D",
@@ -91,6 +80,17 @@
    "listedHome": true,
    "venue": "NKK-Hallen 1-4",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18955,1,10,,509837,1153,"
+  },
+  {
+   "team": "Serie 1",
+   "club": "Nivå-Kokkedal 2",
+   "date": "2027-01-16",
+   "time": "13:00",
+   "opponent": "Team Nordkysten",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18929,1,10,,509644,1153,"
   }
  ],
  "results": [
@@ -106,6 +106,20 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19064,9,10,,513060,1153,",
    "result": "5-6",
    "outcome": "T",
+   "walkover": ""
+  },
+  {
+   "team": "MOT 4 spillere Serie 6",
+   "club": "Nivå-Kokkedal 1",
+   "date": "2026-12-06",
+   "time": "09:30",
+   "opponent": "Rudersdal 3",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18966,16,19,,510282,1153,",
+   "result": "3-3",
+   "outcome": "U",
    "walkover": ""
   },
   {
@@ -190,20 +204,6 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19093,5,8,,514025,1153,",
    "result": "0-8",
    "outcome": "V",
-   "walkover": ""
-  },
-  {
-   "team": "U15 B",
-   "club": "Nivå-Kokkedal 1",
-   "date": "2026-11-15",
-   "time": "11:30",
-   "opponent": "Frederikssund 1",
-   "home": false,
-   "listedHome": false,
-   "venue": "Hillerød Badmintonklub 4-6",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514334,1153,",
-   "result": "8-0",
-   "outcome": "T",
    "walkover": ""
   }
  ]

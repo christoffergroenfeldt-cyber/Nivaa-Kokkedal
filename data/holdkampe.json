@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:30:37+00:00",
+  "updated": "2026-12-06T13:00:45+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -8613,7 +8613,7 @@
       "name": "Nivå-Kokkedal 1",
       "pulje": "MOT 4 spillere Serie 6 Pulje 1",
       "label": "MOT 4 spillere Serie 6",
-      "position": "5",
+      "position": "4",
       "standing": [
         {
           "pos": "1",
@@ -8650,6 +8650,17 @@
         },
         {
           "pos": "4",
+          "team": "Nivå-Kokkedal 1",
+          "teamID": "122689",
+          "isUs": true,
+          "played": "5",
+          "won": "2",
+          "score": "16-14",
+          "sets": "39-35",
+          "points": "7"
+        },
+        {
+          "pos": "5",
           "team": "Græsted 4",
           "teamID": "122692",
           "isUs": false,
@@ -8658,17 +8669,6 @@
           "score": "13-17",
           "sets": "31-39",
           "points": "7"
-        },
-        {
-          "pos": "5",
-          "team": "Nivå-Kokkedal 1",
-          "teamID": "122689",
-          "isUs": true,
-          "played": "4",
-          "won": "2",
-          "score": "13-11",
-          "sets": "30-27",
-          "points": "6"
         },
         {
           "pos": "6",
@@ -8705,6 +8705,17 @@
         },
         {
           "pos": "9",
+          "team": "Rudersdal 3",
+          "teamID": "122695",
+          "isUs": false,
+          "played": "6",
+          "won": "0",
+          "score": "10-26",
+          "sets": "27-58",
+          "points": "3"
+        },
+        {
+          "pos": "10",
           "team": "Skovlunde 1",
           "teamID": "122690",
           "isUs": false,
@@ -8712,17 +8723,6 @@
           "won": "0",
           "score": "8-16",
           "sets": "20-38",
-          "points": "2"
-        },
-        {
-          "pos": "10",
-          "team": "Rudersdal 3",
-          "teamID": "122695",
-          "isUs": false,
-          "played": "5",
-          "won": "0",
-          "score": "7-23",
-          "sets": "19-49",
           "points": "2"
         },
         {
@@ -9745,14 +9745,245 @@
           "opponent": "Rudersdal 3",
           "organiser": "",
           "venue": "NKK-Hallen",
-          "result": null,
-          "points": null,
-          "outcome": null,
+          "result": "3-3",
+          "points": "1-1",
+          "outcome": "U",
           "walkover": "",
-          "played": false,
+          "played": true,
           "matchID": "510282",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18966,16,19,,510282,1153,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "361719",
+                  "name": "Martin Ullerup"
+                },
+                {
+                  "id": "360236",
+                  "name": "Amanda Bjerrum Feer"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366595",
+                  "name": "Troels Kristensen"
+                },
+                {
+                  "id": "366594",
+                  "name": "Anne Sofie Dueholm"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  12
+                ],
+                [
+                  8,
+                  15
+                ],
+                [
+                  12,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "361721",
+                  "name": "Nicolas Feer"
+                },
+                {
+                  "id": "361718",
+                  "name": "Allan Kay"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366593",
+                  "name": "Natasha Danielsson"
+                },
+                {
+                  "id": "366589",
+                  "name": "Christine Lindeløv-Rasmussen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  13
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  15,
+                  13
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "361719",
+                  "name": "Martin Ullerup"
+                },
+                {
+                  "id": "361721",
+                  "name": "Nicolas Feer"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366595",
+                  "name": "Troels Kristensen"
+                },
+                {
+                  "id": "366593",
+                  "name": "Natasha Danielsson"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  10
+                ],
+                [
+                  15,
+                  11
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "360236",
+                  "name": "Amanda Bjerrum Feer"
+                },
+                {
+                  "id": "361718",
+                  "name": "Allan Kay"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366594",
+                  "name": "Anne Sofie Dueholm"
+                },
+                {
+                  "id": "366589",
+                  "name": "Christine Lindeløv-Rasmussen"
+                }
+              ],
+              "sets": [
+                [
+                  19,
+                  21
+                ],
+                [
+                  15,
+                  11
+                ],
+                [
+                  7,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "5. D",
+              "home": [
+                {
+                  "id": "361719",
+                  "name": "Martin Ullerup"
+                },
+                {
+                  "id": "361718",
+                  "name": "Allan Kay"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366595",
+                  "name": "Troels Kristensen"
+                },
+                {
+                  "id": "366589",
+                  "name": "Christine Lindeløv-Rasmussen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  8
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  8,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "6. D",
+              "home": [
+                {
+                  "id": "360236",
+                  "name": "Amanda Bjerrum Feer"
+                },
+                {
+                  "id": "361721",
+                  "name": "Nicolas Feer"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366594",
+                  "name": "Anne Sofie Dueholm"
+                },
+                {
+                  "id": "366593",
+                  "name": "Natasha Danielsson"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  8
+                ],
+                [
+                  10,
+                  15
+                ],
+                [
+                  19,
+                  17
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 0,
             "km": 0,
@@ -9897,12 +10128,22 @@
         {
           "id": "361719",
           "name": "Martin Ullerup",
-          "games": 12,
-          "won": 5,
+          "games": 15,
+          "won": 6,
           "disciplines": [
             "D"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#361719"
+        },
+        {
+          "id": "360236",
+          "name": "Amanda Bjerrum Feer",
+          "games": 12,
+          "won": 7,
+          "disciplines": [
+            "D"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#360236"
         },
         {
           "id": "366053",
@@ -9915,14 +10156,14 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#366053"
         },
         {
-          "id": "360236",
-          "name": "Amanda Bjerrum Feer",
-          "games": 9,
-          "won": 6,
+          "id": "361721",
+          "name": "Nicolas Feer",
+          "games": 8,
+          "won": 5,
           "disciplines": [
             "D"
           ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#360236"
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#361721"
         },
         {
           "id": "363619",
@@ -9945,14 +10186,14 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#361720"
         },
         {
-          "id": "361721",
-          "name": "Nicolas Feer",
-          "games": 5,
-          "won": 2,
+          "id": "361718",
+          "name": "Allan Kay",
+          "games": 3,
+          "won": 1,
           "disciplines": [
             "D"
           ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#361721"
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#361718"
         },
         {
           "id": "368787",
@@ -16299,11 +16540,11 @@
           "team": "Herlev/Hjorten 3",
           "teamID": "124509",
           "isUs": false,
-          "played": "2",
+          "played": "3",
           "won": "2",
-          "score": "13-3",
-          "sets": "27-7",
-          "points": "7"
+          "score": "16-8",
+          "sets": "34-19",
+          "points": "8"
         },
         {
           "pos": "3",
@@ -16318,6 +16559,17 @@
         },
         {
           "pos": "4",
+          "team": "Badminton Roskilde 5",
+          "teamID": "124512",
+          "isUs": false,
+          "played": "3",
+          "won": "1",
+          "score": "12-12",
+          "sets": "29-27",
+          "points": "6"
+        },
+        {
+          "pos": "5",
           "team": "Glostrup 2",
           "teamID": "124508",
           "isUs": false,
@@ -16328,7 +16580,7 @@
           "points": "4"
         },
         {
-          "pos": "5",
+          "pos": "6",
           "team": "Skovlunde 2",
           "teamID": "124511",
           "isUs": false,
@@ -16337,17 +16589,6 @@
           "score": "9-15",
           "sets": "25-32",
           "points": "4"
-        },
-        {
-          "pos": "6",
-          "team": "Badminton Roskilde 5",
-          "teamID": "124512",
-          "isUs": false,
-          "played": "2",
-          "won": "0",
-          "score": "7-9",
-          "sets": "17-20",
-          "points": "3"
         },
         {
           "pos": "7",
