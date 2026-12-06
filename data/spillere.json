@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:00:41+00:00",
+ "updated": "2026-12-06T11:30:45+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -228,20 +228,6 @@
   },
   {
    "rank": 17,
-   "id": "11010",
-   "name": "Christoffer Grønfeldt",
-   "teams": [
-    "6+4 A-række"
-   ],
-   "played": 4,
-   "won": 3,
-   "winPct": 75,
-   "pointsFor": 123,
-   "avgPoints": 30.8,
-   "avgDiff": 5.0
-  },
-  {
-   "rank": 18,
    "id": "363836",
    "name": "Lauritz Kim Laursen",
    "teams": [
@@ -255,21 +241,7 @@
    "avgDiff": 4.5
   },
   {
-   "rank": 19,
-   "id": "238058",
-   "name": "Søren Fynboe",
-   "teams": [
-    "6+4 A-række"
-   ],
-   "played": 4,
-   "won": 3,
-   "winPct": 75,
-   "pointsFor": 126,
-   "avgPoints": 31.5,
-   "avgDiff": 1.5
-  },
-  {
-   "rank": 20,
+   "rank": 18,
    "id": "84478",
    "name": "Lasse Søgaard",
    "teams": [
@@ -283,7 +255,7 @@
    "avgDiff": 3.3
   },
   {
-   "rank": 21,
+   "rank": 19,
    "id": "30903",
    "name": "Jonathan Søgaard Larsen",
    "teams": [
@@ -298,7 +270,21 @@
    "avgDiff": 7.9
   },
   {
-   "rank": 22,
+   "rank": 20,
+   "id": "11010",
+   "name": "Christoffer Grønfeldt",
+   "teams": [
+    "6+4 A-række"
+   ],
+   "played": 7,
+   "won": 5,
+   "winPct": 71,
+   "pointsFor": 205,
+   "avgPoints": 29.3,
+   "avgDiff": 4.7
+  },
+  {
+   "rank": 21,
    "id": "93102",
    "name": "Frederik Butler",
    "teams": [
@@ -312,7 +298,7 @@
    "avgDiff": 5.4
   },
   {
-   "rank": 23,
+   "rank": 22,
    "id": "325531",
    "name": "Akshitha",
    "teams": [
@@ -326,7 +312,7 @@
    "avgDiff": 5.3
   },
   {
-   "rank": 24,
+   "rank": 23,
    "id": "291355",
    "name": "Ida Tofte",
    "teams": [
@@ -340,7 +326,7 @@
    "avgDiff": 6.0
   },
   {
-   "rank": 25,
+   "rank": 24,
    "id": "358948",
    "name": "Thor Løbger",
    "teams": [
@@ -354,7 +340,7 @@
    "avgDiff": 1.0
   },
   {
-   "rank": 26,
+   "rank": 25,
    "id": "85146",
    "name": "Andreas Toft Overgaard",
    "teams": [
@@ -368,7 +354,7 @@
    "avgDiff": 1.8
   },
   {
-   "rank": 27,
+   "rank": 26,
    "id": "360236",
    "name": "Amanda Bjerrum Feer",
    "teams": [
@@ -380,6 +366,20 @@
    "pointsFor": 284,
    "avgPoints": 31.6,
    "avgDiff": 1.9
+  },
+  {
+   "rank": 27,
+   "id": "238058",
+   "name": "Søren Fynboe",
+   "teams": [
+    "6+4 A-række"
+   ],
+   "played": 6,
+   "won": 4,
+   "winPct": 67,
+   "pointsFor": 192,
+   "avgPoints": 32.0,
+   "avgDiff": 1.3
   },
   {
    "rank": 28,
@@ -403,12 +403,12 @@
     "Serie 1",
     "6+4 A-række"
    ],
-   "played": 8,
-   "won": 5,
-   "winPct": 62,
-   "pointsFor": 273,
-   "avgPoints": 34.1,
-   "avgDiff": 1.2
+   "played": 11,
+   "won": 7,
+   "winPct": 64,
+   "pointsFor": 371,
+   "avgPoints": 33.7,
+   "avgDiff": 2.3
   },
   {
    "rank": 30,
@@ -468,6 +468,21 @@
   },
   {
    "rank": 34,
+   "id": "3805",
+   "name": "Lars Lau Jensen",
+   "teams": [
+    "Serie 1",
+    "6+4 A-række"
+   ],
+   "played": 11,
+   "won": 6,
+   "winPct": 55,
+   "pointsFor": 325,
+   "avgPoints": 29.5,
+   "avgDiff": 2.8
+  },
+  {
+   "rank": 35,
    "id": "304386",
    "name": "Simone Brejl",
    "teams": [
@@ -481,7 +496,7 @@
    "avgDiff": 1.5
   },
   {
-   "rank": 35,
+   "rank": 36,
    "id": "62438",
    "name": "Camilla Toft Overgaard",
    "teams": [
@@ -495,7 +510,7 @@
    "avgDiff": 1.8
   },
   {
-   "rank": 36,
+   "rank": 37,
    "id": "250888",
    "name": "Christian Lindvik",
    "teams": [
@@ -510,7 +525,7 @@
    "avgDiff": 3.2
   },
   {
-   "rank": 37,
+   "rank": 38,
    "id": "9805",
    "name": "Nicolai Jonas Maltesen",
    "teams": [
@@ -525,7 +540,7 @@
    "avgDiff": 1.0
   },
   {
-   "rank": 38,
+   "rank": 39,
    "id": "247550",
    "name": "Gustav Kronmann Nielsen",
    "teams": [
@@ -539,21 +554,21 @@
    "avgDiff": 1.5
   },
   {
-   "rank": 39,
-   "id": "169315",
-   "name": "Patrick Eriksson",
+   "rank": 40,
+   "id": "94430",
+   "name": "Susanne Kronmann Nielsen",
    "teams": [
     "6+4 A-række"
    ],
    "played": 2,
    "won": 1,
    "winPct": 50,
-   "pointsFor": 48,
-   "avgPoints": 24.0,
+   "pointsFor": 46,
+   "avgPoints": 23.0,
    "avgDiff": 0.0
   },
   {
-   "rank": 40,
+   "rank": 41,
    "id": "77427",
    "name": "Jonathan Friis",
    "teams": [
@@ -567,7 +582,7 @@
    "avgDiff": -0.5
   },
   {
-   "rank": 41,
+   "rank": 42,
    "id": "368787",
    "name": "Jakob Westergaard",
    "teams": [
@@ -581,7 +596,7 @@
    "avgDiff": -0.5
   },
   {
-   "rank": 42,
+   "rank": 43,
    "id": "303427",
    "name": "Christoffer Norman Rose Søndergaard",
    "teams": [
@@ -595,7 +610,7 @@
    "avgDiff": -0.7
   },
   {
-   "rank": 43,
+   "rank": 44,
    "id": "158875",
    "name": "Klaus Bom Werge",
    "teams": [
@@ -607,20 +622,6 @@
    "pointsFor": 120,
    "avgPoints": 30.0,
    "avgDiff": -1.2
-  },
-  {
-   "rank": 44,
-   "id": "286845",
-   "name": "Jesper Fischer-Møller",
-   "teams": [
-    "6+4 A-række"
-   ],
-   "played": 2,
-   "won": 1,
-   "winPct": 50,
-   "pointsFor": 46,
-   "avgPoints": 23.0,
-   "avgDiff": -1.5
   },
   {
    "rank": 45,
@@ -765,20 +766,6 @@
   },
   {
    "rank": 55,
-   "id": "285231",
-   "name": "Margrethe Lauesen",
-   "teams": [
-    "6+4 A-række"
-   ],
-   "played": 5,
-   "won": 2,
-   "winPct": 40,
-   "pointsFor": 130,
-   "avgPoints": 26.0,
-   "avgDiff": -4.0
-  },
-  {
-   "rank": 56,
    "id": "93884",
    "name": "Josefine Friis",
    "teams": [
@@ -792,22 +779,21 @@
    "avgDiff": -1.6
   },
   {
-   "rank": 57,
-   "id": "3805",
-   "name": "Lars Lau Jensen",
+   "rank": 56,
+   "id": "285231",
+   "name": "Margrethe Lauesen",
    "teams": [
-    "Serie 1",
     "6+4 A-række"
    ],
    "played": 8,
    "won": 3,
    "winPct": 38,
-   "pointsFor": 234,
-   "avgPoints": 29.2,
-   "avgDiff": 0.0
+   "pointsFor": 201,
+   "avgPoints": 25.1,
+   "avgDiff": -4.4
   },
   {
-   "rank": 58,
+   "rank": 57,
    "id": "356472",
    "name": "Nikoline Hoffmann Severin",
    "teams": [
@@ -822,7 +808,7 @@
    "avgDiff": -3.2
   },
   {
-   "rank": 59,
+   "rank": 58,
    "id": "233719",
    "name": "Mads Christensen",
    "teams": [
@@ -836,7 +822,7 @@
    "avgDiff": -1.2
   },
   {
-   "rank": 60,
+   "rank": 59,
    "id": "366219",
    "name": "Jaladhi Jani",
    "teams": [
@@ -850,7 +836,7 @@
    "avgDiff": -6.3
   },
   {
-   "rank": 61,
+   "rank": 60,
    "id": "197296",
    "name": "Mille Fynboe",
    "teams": [
@@ -864,7 +850,7 @@
    "avgDiff": -2.5
   },
   {
-   "rank": 62,
+   "rank": 61,
    "id": "360098",
    "name": "Mathias Mønsted Nybroe",
    "teams": [
@@ -878,7 +864,7 @@
    "avgDiff": -5.0
   },
   {
-   "rank": 63,
+   "rank": 62,
    "id": "245501",
    "name": "Colin Brun Lillholm",
    "teams": [
@@ -892,7 +878,7 @@
    "avgDiff": -0.3
   },
   {
-   "rank": 64,
+   "rank": 63,
    "id": "276371",
    "name": "Isabel Sander-Thomsen",
    "teams": [
@@ -907,7 +893,7 @@
    "avgDiff": -6.8
   },
   {
-   "rank": 65,
+   "rank": 64,
    "id": "363067",
    "name": "Adam Vindal Grønbech",
    "teams": [
@@ -921,7 +907,7 @@
    "avgDiff": -7.0
   },
   {
-   "rank": 66,
+   "rank": 65,
    "id": "366220",
    "name": "Ishita Yadav",
    "teams": [
@@ -935,7 +921,7 @@
    "avgDiff": -7.3
   },
   {
-   "rank": 67,
+   "rank": 66,
    "id": "76688",
    "name": "Stine Brehmer",
    "teams": [
@@ -949,7 +935,7 @@
    "avgDiff": -4.2
   },
   {
-   "rank": 68,
+   "rank": 67,
    "id": "303521",
    "name": "Louise Byrn",
    "teams": [
@@ -963,7 +949,7 @@
    "avgDiff": -6.3
   },
   {
-   "rank": 69,
+   "rank": 68,
    "id": "94218",
    "name": "Christina Sloth",
    "teams": [
@@ -975,6 +961,20 @@
    "pointsFor": 170,
    "avgPoints": 21.2,
    "avgDiff": -8.0
+  },
+  {
+   "rank": 69,
+   "id": "169315",
+   "name": "Patrick Eriksson",
+   "teams": [
+    "6+4 A-række"
+   ],
+   "played": 4,
+   "won": 1,
+   "winPct": 25,
+   "pointsFor": 91,
+   "avgPoints": 22.8,
+   "avgDiff": -4.5
   },
   {
    "rank": 70,
@@ -992,6 +992,20 @@
   },
   {
    "rank": 71,
+   "id": "286845",
+   "name": "Jesper Fischer-Møller",
+   "teams": [
+    "6+4 A-række"
+   ],
+   "played": 4,
+   "won": 1,
+   "winPct": 25,
+   "pointsFor": 81,
+   "avgPoints": 20.2,
+   "avgDiff": -7.0
+  },
+  {
+   "rank": 72,
    "id": "250289",
    "name": "Natascha Lindborg",
    "teams": [
@@ -1005,7 +1019,7 @@
    "avgDiff": -7.2
   },
   {
-   "rank": 72,
+   "rank": 73,
    "id": "336218",
    "name": "Alma Forchhammer Ali",
    "teams": [
@@ -1019,7 +1033,7 @@
    "avgDiff": -7.8
   },
   {
-   "rank": 73,
+   "rank": 74,
    "id": "335677",
    "name": "Frederik Visby Sandbæk",
    "teams": [
@@ -1033,7 +1047,7 @@
    "avgDiff": -8.2
   },
   {
-   "rank": 74,
+   "rank": 75,
    "id": "329201",
    "name": "Emma Gaudesen",
    "teams": [
@@ -1047,7 +1061,7 @@
    "avgDiff": -9.2
   },
   {
-   "rank": 75,
+   "rank": 76,
    "id": "336219",
    "name": "Arthur Asser Kaldahl",
    "teams": [
@@ -1061,7 +1075,7 @@
    "avgDiff": -12.8
   },
   {
-   "rank": 76,
+   "rank": 77,
    "id": "366215",
    "name": "Julie Westergaard",
    "teams": [
@@ -1075,7 +1089,7 @@
    "avgDiff": -11.0
   },
   {
-   "rank": 77,
+   "rank": 78,
    "id": "366218",
    "name": "Inez Hardy",
    "teams": [
@@ -1089,7 +1103,7 @@
    "avgDiff": -10.0
   },
   {
-   "rank": 78,
+   "rank": 79,
    "id": "352850",
    "name": "Valdemar Skotte Mikkelsen",
    "teams": [
@@ -1103,7 +1117,7 @@
    "avgDiff": -10.0
   },
   {
-   "rank": 79,
+   "rank": 80,
    "id": "323622",
    "name": "Advika Nair",
    "teams": [
@@ -1117,7 +1131,7 @@
    "avgDiff": -12.0
   },
   {
-   "rank": 80,
+   "rank": 81,
    "id": "305182",
    "name": "Oscar Bom Werge",
    "teams": [
@@ -1131,7 +1145,7 @@
    "avgDiff": -6.0
   },
   {
-   "rank": 81,
+   "rank": 82,
    "id": "25428",
    "name": "Jesper Kryger Petersen",
    "teams": [
@@ -1145,7 +1159,7 @@
    "avgDiff": -7.5
   },
   {
-   "rank": 82,
+   "rank": 83,
    "id": "317575",
    "name": "Filip Skånstrøm Stjerneby",
    "teams": [
@@ -1159,7 +1173,7 @@
    "avgDiff": -8.0
   },
   {
-   "rank": 83,
+   "rank": 84,
    "id": "10136",
    "name": "Vibeke Lindborg",
    "teams": [
@@ -1173,7 +1187,7 @@
    "avgDiff": -9.5
   },
   {
-   "rank": 84,
+   "rank": 85,
    "id": "209695",
    "name": "Kasper Udholm",
    "teams": [
@@ -1187,7 +1201,7 @@
    "avgDiff": -10.0
   },
   {
-   "rank": 85,
+   "rank": 86,
    "id": "94429",
    "name": "Lone Dueholm",
    "teams": [
@@ -1201,7 +1215,7 @@
    "avgDiff": -11.0
   },
   {
-   "rank": 86,
+   "rank": 87,
    "id": "156970",
    "name": "Sebastian Steen Lundby Hansen",
    "teams": [
@@ -1215,7 +1229,7 @@
    "avgDiff": -11.0
   },
   {
-   "rank": 87,
+   "rank": 88,
    "id": "247563",
    "name": "Alexander Vilstrup Jørgensen",
    "teams": [
@@ -1229,7 +1243,7 @@
    "avgDiff": -12.5
   },
   {
-   "rank": 88,
+   "rank": 89,
    "id": "305031",
    "name": "August Conrad",
    "teams": [
@@ -1243,7 +1257,7 @@
    "avgDiff": -12.5
   },
   {
-   "rank": 89,
+   "rank": 90,
    "id": "352764",
    "name": "Asbjørn Kay",
    "teams": [
@@ -1257,7 +1271,7 @@
    "avgDiff": -15.0
   },
   {
-   "rank": 90,
+   "rank": 91,
    "id": "72765",
    "name": "Andrea Emilie Rasmussen",
    "teams": [
@@ -7331,6 +7345,87 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "2. MD",
+     "partner": [
+      "Merete Meinertz"
+     ],
+     "opponents": [
+      "Henrik Wahlstrøm Hansen",
+      "Charlotte Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "2. HD",
+     "partner": [
+      "Lars Lau Jensen"
+     ],
+     "opponents": [
+      "Simon Jørgensen",
+      "Henrik Wahlstrøm Hansen"
+     ],
+     "sets": [
+      [
+       15,
+       13
+      ],
+      [
+       15,
+       5
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "1. HD",
+     "partner": [
+      "Søren Fynboe"
+     ],
+     "opponents": [
+      "Morten Thomsen",
+      "Ken Heinecke"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "6+4 A-række",
      "teamName": "Nivå-Kokkedal",
@@ -7439,24 +7534,24 @@
      "walkover": ""
     }
    ],
-   "played": 4,
-   "won": 3,
-   "lost": 1,
-   "winPct": 75,
-   "pointsFor": 123,
-   "pointsAgainst": 103,
-   "avgPoints": 30.8,
-   "avgDiff": 5.0,
-   "setsWon": 6,
-   "setsLost": 3,
+   "played": 7,
+   "won": 5,
+   "lost": 2,
+   "winPct": 71,
+   "pointsFor": 205,
+   "pointsAgainst": 172,
+   "avgPoints": 29.3,
+   "avgDiff": 4.7,
+   "setsWon": 10,
+   "setsLost": 5,
    "byDiscipline": {
     "MD": {
-     "played": 1,
-     "won": 1
-    },
-    "HD": {
      "played": 2,
      "won": 2
+    },
+    "HD": {
+     "played": 4,
+     "won": 3
     },
     "HS": {
      "played": 1,
@@ -14716,6 +14811,57 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "2. HS",
+     "partner": [],
+     "opponents": [
+      "Morten Thomsen"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "3. HD",
+     "partner": [
+      "Patrick Eriksson"
+     ],
+     "opponents": [
+      "Peter Waksman",
+      "Ken Heinecke"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "6+4 A-række",
      "teamName": "Nivå-Kokkedal",
@@ -14767,23 +14913,23 @@
      "walkover": ""
     }
    ],
-   "played": 2,
+   "played": 4,
    "won": 1,
-   "lost": 1,
-   "winPct": 50,
-   "pointsFor": 46,
-   "pointsAgainst": 49,
-   "avgPoints": 23.0,
-   "avgDiff": -1.5,
+   "lost": 3,
+   "winPct": 25,
+   "pointsFor": 81,
+   "pointsAgainst": 109,
+   "avgPoints": 20.2,
+   "avgDiff": -7.0,
    "setsWon": 2,
-   "setsLost": 2,
+   "setsLost": 6,
    "byDiscipline": {
     "HS": {
-     "played": 1,
+     "played": 2,
      "won": 0
     },
     "HD": {
-     "played": 1,
+     "played": 2,
      "won": 1
     }
    },
@@ -17428,6 +17574,87 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "3. MD",
+     "partner": [
+      "Margrethe Lauesen"
+     ],
+     "opponents": [
+      "Peter Waksman",
+      "Grethe Fuglsang"
+     ],
+     "sets": [
+      [
+       16,
+       14
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "2. HD",
+     "partner": [
+      "Christoffer Grønfeldt"
+     ],
+     "opponents": [
+      "Simon Jørgensen",
+      "Henrik Wahlstrøm Hansen"
+     ],
+     "sets": [
+      [
+       15,
+       13
+      ],
+      [
+       15,
+       5
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "4. MD",
+     "partner": [
+      "Susanne Kronmann Nielsen"
+     ],
+     "opponents": [
+      "Peter Waksman",
+      "Charlotte Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-12-05",
      "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 3",
@@ -17653,24 +17880,24 @@
      "walkover": ""
     }
    ],
-   "played": 8,
-   "won": 3,
+   "played": 11,
+   "won": 6,
    "lost": 5,
-   "winPct": 38,
-   "pointsFor": 234,
-   "pointsAgainst": 234,
-   "avgPoints": 29.2,
-   "avgDiff": 0.0,
-   "setsWon": 8,
+   "winPct": 55,
+   "pointsFor": 325,
+   "pointsAgainst": 294,
+   "avgPoints": 29.5,
+   "avgDiff": 2.8,
+   "setsWon": 14,
    "setsLost": 11,
    "byDiscipline": {
     "MD": {
-     "played": 3,
-     "won": 1
+     "played": 5,
+     "won": 3
     },
     "HD": {
-     "played": 4,
-     "won": 2
+     "played": 5,
+     "won": 3
     },
     "HS": {
      "played": 1,
@@ -20266,6 +20493,87 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "3. MD",
+     "partner": [
+      "Lars Lau Jensen"
+     ],
+     "opponents": [
+      "Peter Waksman",
+      "Grethe Fuglsang"
+     ],
+     "sets": [
+      [
+       16,
+       14
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "2. DD",
+     "partner": [
+      "Susanne Kronmann Nielsen"
+     ],
+     "opponents": [
+      "Grethe Fuglsang",
+      "Charlotte Nielsen"
+     ],
+     "sets": [
+      [
+       7,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "1. DD",
+     "partner": [
+      "Merete Meinertz"
+     ],
+     "opponents": [
+      "Anja Benfeldt",
+      "Grethe Fuglsang"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "6+4 A-række",
      "teamName": "Nivå-Kokkedal",
@@ -20404,23 +20712,23 @@
      "walkover": ""
     }
    ],
-   "played": 5,
-   "won": 2,
-   "lost": 3,
-   "winPct": 40,
-   "pointsFor": 130,
-   "pointsAgainst": 150,
-   "avgPoints": 26.0,
-   "avgDiff": -4.0,
-   "setsWon": 5,
-   "setsLost": 6,
+   "played": 8,
+   "won": 3,
+   "lost": 5,
+   "winPct": 38,
+   "pointsFor": 201,
+   "pointsAgainst": 236,
+   "avgPoints": 25.1,
+   "avgDiff": -4.4,
+   "setsWon": 7,
+   "setsLost": 10,
    "byDiscipline": {
     "MD": {
-     "played": 2,
-     "won": 1
+     "played": 3,
+     "won": 2
     },
     "DD": {
-     "played": 3,
+     "played": 5,
      "won": 1
     }
    },
@@ -21703,6 +22011,91 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "2. MD",
+     "partner": [
+      "Christoffer Grønfeldt"
+     ],
+     "opponents": [
+      "Henrik Wahlstrøm Hansen",
+      "Charlotte Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "1. MD",
+     "partner": [
+      "Søren Fynboe"
+     ],
+     "opponents": [
+      "Ken Heinecke",
+      "Anja Benfeldt"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       14,
+       16
+      ],
+      [
+       15,
+       7
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "1. DD",
+     "partner": [
+      "Margrethe Lauesen"
+     ],
+     "opponents": [
+      "Anja Benfeldt",
+      "Grethe Fuglsang"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-12-05",
      "team": "Serie 1",
      "teamName": "Nivå-Kokkedal 2",
@@ -21931,23 +22324,23 @@
      "walkover": ""
     }
    ],
-   "played": 8,
-   "won": 5,
-   "lost": 3,
-   "winPct": 62,
-   "pointsFor": 273,
-   "pointsAgainst": 263,
-   "avgPoints": 34.1,
-   "avgDiff": 1.2,
-   "setsWon": 12,
-   "setsLost": 7,
+   "played": 11,
+   "won": 7,
+   "lost": 4,
+   "winPct": 64,
+   "pointsFor": 371,
+   "pointsAgainst": 346,
+   "avgPoints": 33.7,
+   "avgDiff": 2.3,
+   "setsWon": 16,
+   "setsLost": 10,
    "byDiscipline": {
     "MD": {
-     "played": 5,
-     "won": 4
+     "played": 7,
+     "won": 6
     },
     "DD": {
-     "played": 3,
+     "played": 4,
      "won": 1
     }
    },
@@ -24943,6 +25336,57 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "1. HS",
+     "partner": [],
+     "opponents": [
+      "Simon Jørgensen"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "3. HD",
+     "partner": [
+      "Jesper Fischer-Møller"
+     ],
+     "opponents": [
+      "Peter Waksman",
+      "Ken Heinecke"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "6+4 A-række",
      "teamName": "Nivå-Kokkedal",
@@ -24993,23 +25437,23 @@
      "walkover": ""
     }
    ],
-   "played": 2,
+   "played": 4,
    "won": 1,
-   "lost": 1,
-   "winPct": 50,
-   "pointsFor": 48,
-   "pointsAgainst": 48,
-   "avgPoints": 24.0,
-   "avgDiff": 0.0,
+   "lost": 3,
+   "winPct": 25,
+   "pointsFor": 91,
+   "pointsAgainst": 109,
+   "avgPoints": 22.8,
+   "avgDiff": -4.5,
    "setsWon": 2,
-   "setsLost": 2,
+   "setsLost": 6,
    "byDiscipline": {
     "HS": {
-     "played": 1,
+     "played": 2,
      "won": 0
     },
     "HD": {
-     "played": 1,
+     "played": 2,
      "won": 1
     }
    },
@@ -29110,20 +29554,86 @@
   {
    "id": "94430",
    "name": "Susanne Kronmann Nielsen",
-   "teams": [],
+   "teams": [
+    "6+4 A-række"
+   ],
    "adult": true,
-   "games": [],
-   "played": 0,
-   "won": 0,
-   "lost": 0,
-   "winPct": 0,
-   "pointsFor": 0,
-   "pointsAgainst": 0,
-   "avgPoints": 0,
-   "avgDiff": 0,
-   "setsWon": 0,
-   "setsLost": 0,
-   "byDiscipline": {},
+   "games": [
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "2. DD",
+     "partner": [
+      "Margrethe Lauesen"
+     ],
+     "opponents": [
+      "Grethe Fuglsang",
+      "Charlotte Nielsen"
+     ],
+     "sets": [
+      [
+       7,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "4. MD",
+     "partner": [
+      "Lars Lau Jensen"
+     ],
+     "opponents": [
+      "Peter Waksman",
+      "Charlotte Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    }
+   ],
+   "played": 2,
+   "won": 1,
+   "lost": 1,
+   "winPct": 50,
+   "pointsFor": 46,
+   "pointsAgainst": 46,
+   "avgPoints": 23.0,
+   "avgDiff": 0.0,
+   "setsWon": 2,
+   "setsLost": 2,
+   "byDiscipline": {
+    "DD": {
+     "played": 1,
+     "won": 0
+    },
+    "MD": {
+     "played": 1,
+     "won": 1
+    }
+   },
    "clubMember": true,
    "gender": "K",
    "profile": {
@@ -29246,6 +29756,64 @@
    "adult": true,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "1. MD",
+     "partner": [
+      "Merete Meinertz"
+     ],
+     "opponents": [
+      "Ken Heinecke",
+      "Anja Benfeldt"
+     ],
+     "sets": [
+      [
+       15,
+       10
+      ],
+      [
+       14,
+       16
+      ],
+      [
+       15,
+       7
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "6+4 A-række",
+     "teamName": "Nivå-Kokkedal",
+     "opponentTeam": "Frederikssund/Jyllinge",
+     "matchID": "513060",
+     "discipline": "1. HD",
+     "partner": [
+      "Christoffer Grønfeldt"
+     ],
+     "opponents": [
+      "Morten Thomsen",
+      "Ken Heinecke"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "6+4 A-række",
      "teamName": "Nivå-Kokkedal",
@@ -29357,23 +29925,23 @@
      "walkover": ""
     }
    ],
-   "played": 4,
-   "won": 3,
-   "lost": 1,
-   "winPct": 75,
-   "pointsFor": 126,
-   "pointsAgainst": 120,
-   "avgPoints": 31.5,
-   "avgDiff": 1.5,
-   "setsWon": 6,
-   "setsLost": 3,
+   "played": 6,
+   "won": 4,
+   "lost": 2,
+   "winPct": 67,
+   "pointsFor": 192,
+   "pointsAgainst": 184,
+   "avgPoints": 32.0,
+   "avgDiff": 1.3,
+   "setsWon": 8,
+   "setsLost": 6,
    "byDiscipline": {
     "MD": {
-     "played": 2,
-     "won": 2
+     "played": 3,
+     "won": 3
     },
     "HD": {
-     "played": 2,
+     "played": 3,
      "won": 1
     }
    },

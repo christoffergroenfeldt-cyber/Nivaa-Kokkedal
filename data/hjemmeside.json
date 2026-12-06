@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:02:21+00:00",
+ "updated": "2026-12-06T11:30:45+00:00",
  "season": "2026",
  "app": "https://christoffergroenfeldt-cyber.github.io/Nivaa-Kokkedal/",
  "teams": 13,
@@ -25,17 +25,6 @@
    "listedHome": true,
    "venue": "NKK-Hallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18966,16,19,,510282,1153,"
-  },
-  {
-   "team": "6+4 A-række",
-   "club": "Nivå-Kokkedal",
-   "date": "2026-12-06",
-   "time": "10:30",
-   "opponent": "Frederikssund/Jyllinge",
-   "home": true,
-   "listedHome": true,
-   "venue": "NKK-Hallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19064,9,10,,513060,1153,"
   },
   {
    "team": "U15 C-D",
@@ -91,9 +80,34 @@
    "listedHome": true,
    "venue": "NKK-Hallen",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514337,1153,"
+  },
+  {
+   "team": "4+2 Slutspilstider",
+   "club": "Nivå-Kokkedal 4",
+   "date": "2027-01-16",
+   "time": "11:00",
+   "opponent": "Ukendt modstander",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18955,1,10,,509837,1153,"
   }
  ],
  "results": [
+  {
+   "team": "6+4 A-række",
+   "club": "Nivå-Kokkedal",
+   "date": "2026-12-06",
+   "time": "10:30",
+   "opponent": "Frederikssund/Jyllinge",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19064,9,10,,513060,1153,",
+   "result": "5-6",
+   "outcome": "T",
+   "walkover": ""
+  },
   {
    "team": "Serie 1",
    "club": "Nivå-Kokkedal 2",
@@ -191,20 +205,6 @@
    "result": "8-0",
    "outcome": "T",
    "walkover": ""
-  },
-  {
-   "team": "U15 D",
-   "club": "Nivå-Kokkedal 4",
-   "date": "2026-11-15",
-   "time": "11:30",
-   "opponent": "Charlottenlund 2",
-   "home": false,
-   "listedHome": false,
-   "venue": "CBK-Hallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19093,5,8,,514024,1153,",
-   "result": "0-8",
-   "outcome": "V",
-   "walkover": "Afb."
   }
  ]
 }
