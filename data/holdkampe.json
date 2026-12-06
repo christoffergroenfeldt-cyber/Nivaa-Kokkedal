@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:30:37+00:00",
+  "updated": "2026-12-06T11:00:41+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -12043,6 +12043,17 @@
       "standing": [
         {
           "pos": "1",
+          "team": "Frederikssund 1",
+          "teamID": "124564",
+          "isUs": false,
+          "played": "6",
+          "won": "5",
+          "score": "40-8",
+          "sets": "82-23",
+          "points": "21"
+        },
+        {
+          "pos": "2",
           "team": "Lillerød 1",
           "teamID": "124562",
           "isUs": false,
@@ -12053,25 +12064,14 @@
           "points": "14"
         },
         {
-          "pos": "2",
-          "team": "Frederikssund 1",
-          "teamID": "124564",
-          "isUs": false,
-          "played": "4",
-          "won": "3",
-          "score": "24-8",
-          "sets": "50-20",
-          "points": "13"
-        },
-        {
           "pos": "3",
           "team": "Virum 1",
           "teamID": "124568",
           "isUs": false,
-          "played": "4",
+          "played": "5",
           "won": "2",
-          "score": "19-13",
-          "sets": "43-34",
+          "score": "19-21",
+          "sets": "46-50",
           "points": "10"
         },
         {
@@ -12101,10 +12101,10 @@
           "team": "Hørsholm 2",
           "teamID": "124566",
           "isUs": false,
-          "played": "4",
+          "played": "5",
           "won": "1",
-          "score": "12-20",
-          "sets": "34-45",
+          "score": "12-28",
+          "sets": "34-61",
           "points": "6"
         },
         {
