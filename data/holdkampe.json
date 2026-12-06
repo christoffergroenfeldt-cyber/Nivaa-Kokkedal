@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:30:43+00:00",
+  "updated": "2026-12-06T18:00:47+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -13727,44 +13727,44 @@
           "team": "Lillerød 1",
           "teamID": "124562",
           "isUs": false,
-          "played": "4",
-          "won": "4",
-          "score": "23-9",
-          "sets": "50-24",
-          "points": "14"
+          "played": "5",
+          "won": "5",
+          "score": "28-12",
+          "sets": "62-31",
+          "points": "17"
         },
         {
           "pos": "3",
-          "team": "Herlev/Hjorten 1",
-          "teamID": "124565",
-          "isUs": false,
-          "played": "5",
-          "won": "3",
-          "score": "22-18",
-          "sets": "53-44",
-          "points": "11"
-        },
-        {
-          "pos": "4",
           "team": "Hillerød 1",
           "teamID": "124563",
           "isUs": false,
-          "played": "5",
-          "won": "2",
-          "score": "23-17",
-          "sets": "50-38",
-          "points": "10"
+          "played": "6",
+          "won": "3",
+          "score": "28-20",
+          "sets": "60-47",
+          "points": "13"
+        },
+        {
+          "pos": "4",
+          "team": "Herlev/Hjorten 1",
+          "teamID": "124565",
+          "isUs": false,
+          "played": "6",
+          "won": "3",
+          "score": "25-23",
+          "sets": "60-56",
+          "points": "12"
         },
         {
           "pos": "5",
           "team": "Virum 1",
           "teamID": "124568",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "2",
-          "score": "19-21",
-          "sets": "46-50",
-          "points": "10"
+          "score": "22-26",
+          "sets": "55-60",
+          "points": "11"
         },
         {
           "pos": "6",
