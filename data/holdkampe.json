@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:00:42+00:00",
+  "updated": "2026-12-06T15:30:42+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -16841,7 +16841,7 @@
       "name": "Nivå-Kokkedal 2",
       "pulje": "U15 C-D, 5100 (4 spillere) Pulje 2",
       "label": "U15 C-D",
-      "position": "5",
+      "position": "2",
       "standing": [
         {
           "pos": "1",
@@ -16856,6 +16856,17 @@
         },
         {
           "pos": "2",
+          "team": "Nivå-Kokkedal 2",
+          "teamID": "124510",
+          "isUs": true,
+          "played": "3",
+          "won": "3",
+          "score": "19-5",
+          "sets": "39-14",
+          "points": "11"
+        },
+        {
+          "pos": "3",
           "team": "Badminton Roskilde 5",
           "teamID": "124512",
           "isUs": false,
@@ -16866,7 +16877,7 @@
           "points": "10"
         },
         {
-          "pos": "3",
+          "pos": "4",
           "team": "Hillerød 2",
           "teamID": "124507",
           "isUs": false,
@@ -16877,7 +16888,7 @@
           "points": "9"
         },
         {
-          "pos": "4",
+          "pos": "5",
           "team": "Skovlunde 2",
           "teamID": "124511",
           "isUs": false,
@@ -16886,17 +16897,6 @@
           "score": "16-16",
           "sets": "39-35",
           "points": "8"
-        },
-        {
-          "pos": "5",
-          "team": "Nivå-Kokkedal 2",
-          "teamID": "124510",
-          "isUs": true,
-          "played": "2",
-          "won": "2",
-          "score": "12-4",
-          "sets": "25-12",
-          "points": "7"
         },
         {
           "pos": "6",
@@ -16925,10 +16925,10 @@
           "team": "Lillerød 3",
           "teamID": "124506",
           "isUs": false,
-          "played": "3",
+          "played": "4",
           "won": "0",
-          "score": "3-21",
-          "sets": "9-42",
+          "score": "4-28",
+          "sets": "11-56",
           "points": "0"
         }
       ],
@@ -17526,14 +17526,263 @@
           "opponent": "Lillerød 3",
           "organiser": "Hillerød",
           "venue": "Hillerød Badmintonklub 4-6",
-          "result": null,
-          "points": null,
-          "outcome": null,
+          "result": "1-7",
+          "points": "0-4",
+          "outcome": "V",
           "walkover": "",
-          "played": false,
+          "played": true,
           "matchID": "514093",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19095,5,9,,514093,1153,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "340891",
+                  "name": "Felix Bergquist"
+                },
+                {
+                  "id": "361542",
+                  "name": "Christian Lindberg Mundeling"
+                }
+              ],
+              "away": [
+                {
+                  "id": "356472",
+                  "name": "Nikoline Hoffmann Severin"
+                },
+                {
+                  "id": "335693",
+                  "name": "Willads Hye Nørgaard-Højen"
+                }
+              ],
+              "sets": [
+                [
+                  14,
+                  16
+                ],
+                [
+                  12,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "367945",
+                  "name": "Carmen Victoria Alpha Nielsen"
+                },
+                {
+                  "id": "355941",
+                  "name": "Amalie Mikkelsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "363836",
+                  "name": "Lauritz Kim Laursen"
+                },
+                {
+                  "id": "339233",
+                  "name": "Tristan Ullerup"
+                }
+              ],
+              "sets": [
+                [
+                  6,
+                  15
+                ],
+                [
+                  8,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "340891",
+                  "name": "Felix Bergquist"
+                },
+                {
+                  "id": "355941",
+                  "name": "Amalie Mikkelsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "356472",
+                  "name": "Nikoline Hoffmann Severin"
+                },
+                {
+                  "id": "363836",
+                  "name": "Lauritz Kim Laursen"
+                }
+              ],
+              "sets": [
+                [
+                  6,
+                  15
+                ],
+                [
+                  9,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "361542",
+                  "name": "Christian Lindberg Mundeling"
+                },
+                {
+                  "id": "367945",
+                  "name": "Carmen Victoria Alpha Nielsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "335693",
+                  "name": "Willads Hye Nørgaard-Højen"
+                },
+                {
+                  "id": "339233",
+                  "name": "Tristan Ullerup"
+                }
+              ],
+              "sets": [
+                [
+                  3,
+                  15
+                ],
+                [
+                  9,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "340891",
+                  "name": "Felix Bergquist"
+                }
+              ],
+              "away": [
+                {
+                  "id": "335693",
+                  "name": "Willads Hye Nørgaard-Højen"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  16,
+                  14
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "361542",
+                  "name": "Christian Lindberg Mundeling"
+                }
+              ],
+              "away": [
+                {
+                  "id": "356472",
+                  "name": "Nikoline Hoffmann Severin"
+                }
+              ],
+              "sets": [
+                [
+                  2,
+                  15
+                ],
+                [
+                  8,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "355941",
+                  "name": "Amalie Mikkelsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "363836",
+                  "name": "Lauritz Kim Laursen"
+                }
+              ],
+              "sets": [
+                [
+                  3,
+                  15
+                ],
+                [
+                  8,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "367945",
+                  "name": "Carmen Victoria Alpha Nielsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "339233",
+                  "name": "Tristan Ullerup"
+                }
+              ],
+              "sets": [
+                [
+                  8,
+                  15
+                ],
+                [
+                  2,
+                  15
+                ]
+              ],
+              "winner": "away",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 25,
             "km": 18,
@@ -17652,13 +17901,46 @@
         {
           "id": "356472",
           "name": "Nikoline Hoffmann Severin",
-          "games": 5,
-          "won": 3,
+          "games": 8,
+          "won": 6,
           "disciplines": [
             "D",
             "S"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#356472"
+        },
+        {
+          "id": "339233",
+          "name": "Tristan Ullerup",
+          "games": 8,
+          "won": 7,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#339233"
+        },
+        {
+          "id": "335693",
+          "name": "Willads Hye Nørgaard-Højen",
+          "games": 8,
+          "won": 6,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#335693"
+        },
+        {
+          "id": "363836",
+          "name": "Lauritz Kim Laursen",
+          "games": 7,
+          "won": 6,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#363836"
         },
         {
           "id": "343983",
@@ -17670,39 +17952,6 @@
             "S"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#343983"
-        },
-        {
-          "id": "339233",
-          "name": "Tristan Ullerup",
-          "games": 5,
-          "won": 4,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#339233"
-        },
-        {
-          "id": "335693",
-          "name": "Willads Hye Nørgaard-Højen",
-          "games": 5,
-          "won": 4,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#335693"
-        },
-        {
-          "id": "363836",
-          "name": "Lauritz Kim Laursen",
-          "games": 4,
-          "won": 3,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#363836"
         }
       ]
     },

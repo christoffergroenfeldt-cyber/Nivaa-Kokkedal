@@ -1,20 +1,9 @@
 {
- "updated": "2026-12-06T14:43:31+00:00",
+ "updated": "2026-12-06T15:30:42+00:00",
  "season": "2026",
  "app": "https://christoffergroenfeldt-cyber.github.io/Nivaa-Kokkedal/",
  "teams": 13,
  "upcoming": [
-  {
-   "team": "U15 C-D",
-   "club": "Nivå-Kokkedal 2",
-   "date": "2026-12-06",
-   "time": "09:00",
-   "opponent": "Lillerød 3",
-   "home": false,
-   "listedHome": false,
-   "venue": "Hillerød Badmintonklub 4-6",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19095,5,9,,514093,1153,"
-  },
   {
    "team": "U15 C-D",
    "club": "Nivå-Kokkedal 2",
@@ -91,6 +80,17 @@
    "listedHome": true,
    "venue": "NKK-Hallen 1-4",
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18955,1,10,,509837,1153,"
+  },
+  {
+   "team": "Serie 1",
+   "club": "Nivå-Kokkedal 2",
+   "date": "2027-01-16",
+   "time": "13:00",
+   "opponent": "Team Nordkysten",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18929,1,10,,509644,1153,"
   }
  ],
  "results": [
@@ -120,6 +120,20 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18966,16,19,,510282,1153,",
    "result": "3-3",
    "outcome": "U",
+   "walkover": ""
+  },
+  {
+   "team": "U15 C-D",
+   "club": "Nivå-Kokkedal 2",
+   "date": "2026-12-06",
+   "time": "09:00",
+   "opponent": "Lillerød 3",
+   "home": false,
+   "listedHome": false,
+   "venue": "Hillerød Badmintonklub 4-6",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19095,5,9,,514093,1153,",
+   "result": "1-7",
+   "outcome": "V",
    "walkover": ""
   },
   {
@@ -190,20 +204,6 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19102,5,10,,514336,1153,",
    "result": "0-8",
    "outcome": "T",
-   "walkover": ""
-  },
-  {
-   "team": "U15 D",
-   "club": "Nivå-Kokkedal 4",
-   "date": "2026-11-15",
-   "time": "12:30",
-   "opponent": "Brøndby BK 2",
-   "home": false,
-   "listedHome": false,
-   "venue": "CBK-Hallen",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19093,5,8,,514025,1153,",
-   "result": "0-8",
-   "outcome": "V",
    "walkover": ""
   }
  ]

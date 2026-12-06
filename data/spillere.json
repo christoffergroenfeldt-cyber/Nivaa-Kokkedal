@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:00:42+00:00",
+ "updated": "2026-12-06T15:30:42+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -102,6 +102,34 @@
   },
   {
    "rank": 8,
+   "id": "339233",
+   "name": "Tristan Ullerup",
+   "teams": [
+    "U15 C-D"
+   ],
+   "played": 8,
+   "won": 7,
+   "winPct": 88,
+   "pointsFor": 241,
+   "avgPoints": 30.1,
+   "avgDiff": 11.1
+  },
+  {
+   "rank": 9,
+   "id": "363836",
+   "name": "Lauritz Kim Laursen",
+   "teams": [
+    "U15 C-D"
+   ],
+   "played": 7,
+   "won": 6,
+   "winPct": 86,
+   "pointsFor": 211,
+   "avgPoints": 30.1,
+   "avgDiff": 9.7
+  },
+  {
+   "rank": 10,
    "id": "368571",
    "name": "Liam Ørn Rosenkrantz Andresen",
    "teams": [
@@ -115,7 +143,7 @@
    "avgDiff": 10.5
   },
   {
-   "rank": 9,
+   "rank": 11,
    "id": "382",
    "name": "Rasmus Overgaard Olsen",
    "teams": [
@@ -129,7 +157,7 @@
    "avgDiff": 7.9
   },
   {
-   "rank": 10,
+   "rank": 12,
    "id": "343983",
    "name": "Sophie Sönnergren-Larsen",
    "teams": [
@@ -143,21 +171,7 @@
    "avgDiff": 7.8
   },
   {
-   "rank": 11,
-   "id": "339233",
-   "name": "Tristan Ullerup",
-   "teams": [
-    "U15 C-D"
-   ],
-   "played": 5,
-   "won": 4,
-   "winPct": 80,
-   "pointsFor": 151,
-   "avgPoints": 30.2,
-   "avgDiff": 7.0
-  },
-  {
-   "rank": 12,
+   "rank": 13,
    "id": "15955",
    "name": "Sonny Olsen",
    "teams": [
@@ -171,7 +185,7 @@
    "avgDiff": 5.5
   },
   {
-   "rank": 13,
+   "rank": 14,
    "id": "254733",
    "name": "Rasmus Merland",
    "teams": [
@@ -185,7 +199,7 @@
    "avgDiff": 4.2
   },
   {
-   "rank": 14,
+   "rank": 15,
    "id": "227074",
    "name": "Søren Mørup Petersen",
    "teams": [
@@ -199,7 +213,7 @@
    "avgDiff": 6.0
   },
   {
-   "rank": 15,
+   "rank": 16,
    "id": "250889",
    "name": "Mikkel Fynboe",
    "teams": [
@@ -213,7 +227,7 @@
    "avgDiff": 6.6
   },
   {
-   "rank": 16,
+   "rank": 17,
    "id": "264704",
    "name": "Villiam Fischer-Møller",
    "teams": [
@@ -225,20 +239,6 @@
    "pointsFor": 268,
    "avgPoints": 33.5,
    "avgDiff": 8.2
-  },
-  {
-   "rank": 17,
-   "id": "363836",
-   "name": "Lauritz Kim Laursen",
-   "teams": [
-    "U15 C-D"
-   ],
-   "played": 4,
-   "won": 3,
-   "winPct": 75,
-   "pointsFor": 121,
-   "avgPoints": 30.2,
-   "avgDiff": 4.5
   },
   {
    "rank": 18,
@@ -497,6 +497,36 @@
   },
   {
    "rank": 36,
+   "id": "356472",
+   "name": "Nikoline Hoffmann Severin",
+   "teams": [
+    "U15 B",
+    "U15 C-D"
+   ],
+   "played": 11,
+   "won": 6,
+   "winPct": 55,
+   "pointsFor": 285,
+   "avgPoints": 25.9,
+   "avgDiff": 1.3
+  },
+  {
+   "rank": 37,
+   "id": "335693",
+   "name": "Willads Hye Nørgaard-Højen",
+   "teams": [
+    "U15 B",
+    "U15 C-D"
+   ],
+   "played": 11,
+   "won": 6,
+   "winPct": 55,
+   "pointsFor": 291,
+   "avgPoints": 26.5,
+   "avgDiff": -0.5
+  },
+  {
+   "rank": 38,
    "id": "304386",
    "name": "Simone Brejl",
    "teams": [
@@ -510,7 +540,7 @@
    "avgDiff": 1.5
   },
   {
-   "rank": 37,
+   "rank": 39,
    "id": "62438",
    "name": "Camilla Toft Overgaard",
    "teams": [
@@ -524,7 +554,7 @@
    "avgDiff": 1.8
   },
   {
-   "rank": 38,
+   "rank": 40,
    "id": "250888",
    "name": "Christian Lindvik",
    "teams": [
@@ -539,7 +569,7 @@
    "avgDiff": 3.2
   },
   {
-   "rank": 39,
+   "rank": 41,
    "id": "9805",
    "name": "Nicolai Jonas Maltesen",
    "teams": [
@@ -554,7 +584,7 @@
    "avgDiff": 1.0
   },
   {
-   "rank": 40,
+   "rank": 42,
    "id": "247550",
    "name": "Gustav Kronmann Nielsen",
    "teams": [
@@ -568,7 +598,7 @@
    "avgDiff": 1.5
   },
   {
-   "rank": 41,
+   "rank": 43,
    "id": "94430",
    "name": "Susanne Kronmann Nielsen",
    "teams": [
@@ -582,7 +612,7 @@
    "avgDiff": 0.0
   },
   {
-   "rank": 42,
+   "rank": 44,
    "id": "77427",
    "name": "Jonathan Friis",
    "teams": [
@@ -596,7 +626,7 @@
    "avgDiff": -0.5
   },
   {
-   "rank": 43,
+   "rank": 45,
    "id": "368787",
    "name": "Jakob Westergaard",
    "teams": [
@@ -610,7 +640,7 @@
    "avgDiff": -0.5
   },
   {
-   "rank": 44,
+   "rank": 46,
    "id": "303427",
    "name": "Christoffer Norman Rose Søndergaard",
    "teams": [
@@ -624,7 +654,7 @@
    "avgDiff": -0.7
   },
   {
-   "rank": 45,
+   "rank": 47,
    "id": "158875",
    "name": "Klaus Bom Werge",
    "teams": [
@@ -638,7 +668,7 @@
    "avgDiff": -1.2
   },
   {
-   "rank": 46,
+   "rank": 48,
    "id": "366216",
    "name": "Elias Søgaard Ørum",
    "teams": [
@@ -652,7 +682,7 @@
    "avgDiff": -2.5
   },
   {
-   "rank": 47,
+   "rank": 49,
    "id": "352852",
    "name": "Theodor Rahman Fink",
    "teams": [
@@ -666,22 +696,7 @@
    "avgDiff": -1.8
   },
   {
-   "rank": 48,
-   "id": "335693",
-   "name": "Willads Hye Nørgaard-Højen",
-   "teams": [
-    "U15 B",
-    "U15 C-D"
-   ],
-   "played": 8,
-   "won": 4,
-   "winPct": 50,
-   "pointsFor": 207,
-   "avgPoints": 25.9,
-   "avgDiff": -2.5
-  },
-  {
-   "rank": 49,
+   "rank": 50,
    "id": "276370",
    "name": "Esther Sander-Thomsen",
    "teams": [
@@ -695,7 +710,7 @@
    "avgDiff": -2.6
   },
   {
-   "rank": 50,
+   "rank": 51,
    "id": "254761",
    "name": "Emma Kronmann Nielsen",
    "teams": [
@@ -709,7 +724,7 @@
    "avgDiff": 0.5
   },
   {
-   "rank": 51,
+   "rank": 52,
    "id": "91687",
    "name": "William Conrad",
    "teams": [
@@ -723,7 +738,7 @@
    "avgDiff": -0.9
   },
   {
-   "rank": 52,
+   "rank": 53,
    "id": "63202",
    "name": "Jacob Møller",
    "teams": [
@@ -737,7 +752,7 @@
    "avgDiff": 1.2
   },
   {
-   "rank": 53,
+   "rank": 54,
    "id": "361719",
    "name": "Martin Ullerup",
    "teams": [
@@ -751,7 +766,7 @@
    "avgDiff": -1.1
   },
   {
-   "rank": 54,
+   "rank": 55,
    "id": "88685",
    "name": "Emil Kronmann Nielsen",
    "teams": [
@@ -765,7 +780,7 @@
    "avgDiff": -1.2
   },
   {
-   "rank": 55,
+   "rank": 56,
    "id": "93884",
    "name": "Josefine Friis",
    "teams": [
@@ -779,7 +794,7 @@
    "avgDiff": -1.6
   },
   {
-   "rank": 56,
+   "rank": 57,
    "id": "285231",
    "name": "Margrethe Lauesen",
    "teams": [
@@ -791,21 +806,6 @@
    "pointsFor": 201,
    "avgPoints": 25.1,
    "avgDiff": -4.4
-  },
-  {
-   "rank": 57,
-   "id": "356472",
-   "name": "Nikoline Hoffmann Severin",
-   "teams": [
-    "U15 B",
-    "U15 C-D"
-   ],
-   "played": 8,
-   "won": 3,
-   "winPct": 38,
-   "pointsFor": 194,
-   "avgPoints": 24.2,
-   "avgDiff": -3.2
   },
   {
    "rank": 58,
@@ -18723,6 +18723,84 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "4. D",
+     "partner": [
+      "Tristan Ullerup"
+     ],
+     "opponents": [
+      "Carmen Victoria Alpha Nielsen",
+      "Amalie Mikkelsen"
+     ],
+     "sets": [
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "2. D",
+     "partner": [
+      "Nikoline Hoffmann Severin"
+     ],
+     "opponents": [
+      "Felix Bergquist",
+      "Amalie Mikkelsen"
+     ],
+     "sets": [
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "3. S",
+     "partner": [],
+     "opponents": [
+      "Amalie Mikkelsen"
+     ],
+     "sets": [
+      [
+       15,
+       3
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-10-25",
      "team": "U15 C-D",
      "teamName": "Nivå-Kokkedal 2",
@@ -18829,24 +18907,24 @@
      "walkover": ""
     }
    ],
-   "played": 4,
-   "won": 3,
+   "played": 7,
+   "won": 6,
    "lost": 1,
-   "winPct": 75,
-   "pointsFor": 121,
-   "pointsAgainst": 103,
-   "avgPoints": 30.2,
-   "avgDiff": 4.5,
-   "setsWon": 6,
+   "winPct": 86,
+   "pointsFor": 211,
+   "pointsAgainst": 143,
+   "avgPoints": 30.1,
+   "avgDiff": 9.7,
+   "setsWon": 12,
    "setsLost": 3,
    "byDiscipline": {
     "D": {
-     "played": 2,
-     "won": 1
+     "played": 4,
+     "won": 3
     },
     "S": {
-     "played": 2,
-     "won": 2
+     "played": 3,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -25011,6 +25089,84 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "1. D",
+     "partner": [
+      "Willads Hye Nørgaard-Højen"
+     ],
+     "opponents": [
+      "Felix Bergquist",
+      "Christian Lindberg Mundeling"
+     ],
+     "sets": [
+      [
+       16,
+       14
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "2. D",
+     "partner": [
+      "Lauritz Kim Laursen"
+     ],
+     "opponents": [
+      "Felix Bergquist",
+      "Amalie Mikkelsen"
+     ],
+     "sets": [
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "2. S",
+     "partner": [],
+     "opponents": [
+      "Christian Lindberg Mundeling"
+     ],
+     "sets": [
+      [
+       15,
+       2
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -25222,24 +25378,24 @@
      "walkover": ""
     }
    ],
-   "played": 8,
-   "won": 3,
+   "played": 11,
+   "won": 6,
    "lost": 5,
-   "winPct": 38,
-   "pointsFor": 194,
-   "pointsAgainst": 220,
-   "avgPoints": 24.2,
-   "avgDiff": -3.2,
-   "setsWon": 6,
+   "winPct": 55,
+   "pointsFor": 285,
+   "pointsAgainst": 271,
+   "avgPoints": 25.9,
+   "avgDiff": 1.3,
+   "setsWon": 12,
    "setsLost": 11,
    "byDiscipline": {
     "D": {
-     "played": 5,
-     "won": 2
+     "played": 7,
+     "won": 4
     },
     "S": {
-     "played": 3,
-     "won": 1
+     "played": 4,
+     "won": 2
     }
    },
    "clubMember": true,
@@ -31831,6 +31987,84 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "4. D",
+     "partner": [
+      "Lauritz Kim Laursen"
+     ],
+     "opponents": [
+      "Carmen Victoria Alpha Nielsen",
+      "Amalie Mikkelsen"
+     ],
+     "sets": [
+      [
+       15,
+       6
+      ],
+      [
+       15,
+       8
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "3. D",
+     "partner": [
+      "Willads Hye Nørgaard-Højen"
+     ],
+     "opponents": [
+      "Christian Lindberg Mundeling",
+      "Carmen Victoria Alpha Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       3
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "4. S",
+     "partner": [],
+     "opponents": [
+      "Carmen Victoria Alpha Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       8
+      ],
+      [
+       15,
+       2
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
      "date": "2026-10-25",
      "team": "U15 C-D",
      "teamName": "Nivå-Kokkedal 2",
@@ -31967,24 +32201,24 @@
      "walkover": ""
     }
    ],
-   "played": 5,
-   "won": 4,
+   "played": 8,
+   "won": 7,
    "lost": 1,
-   "winPct": 80,
-   "pointsFor": 151,
-   "pointsAgainst": 116,
-   "avgPoints": 30.2,
-   "avgDiff": 7.0,
-   "setsWon": 8,
+   "winPct": 88,
+   "pointsFor": 241,
+   "pointsAgainst": 152,
+   "avgPoints": 30.1,
+   "avgDiff": 11.1,
+   "setsWon": 14,
    "setsLost": 3,
    "byDiscipline": {
     "D": {
-     "played": 4,
-     "won": 3
+     "played": 6,
+     "won": 5
     },
     "S": {
-     "played": 1,
-     "won": 1
+     "played": 2,
+     "won": 2
     }
    },
    "clubMember": true,
@@ -33265,6 +33499,84 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "1. D",
+     "partner": [
+      "Nikoline Hoffmann Severin"
+     ],
+     "opponents": [
+      "Felix Bergquist",
+      "Christian Lindberg Mundeling"
+     ],
+     "sets": [
+      [
+       16,
+       14
+      ],
+      [
+       15,
+       12
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "3. D",
+     "partner": [
+      "Tristan Ullerup"
+     ],
+     "opponents": [
+      "Christian Lindberg Mundeling",
+      "Carmen Victoria Alpha Nielsen"
+     ],
+     "sets": [
+      [
+       15,
+       3
+      ],
+      [
+       15,
+       9
+      ]
+     ],
+     "won": true,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 C-D",
+     "teamName": "Nivå-Kokkedal 2",
+     "opponentTeam": "Lillerød 3",
+     "matchID": "514093",
+     "discipline": "1. S",
+     "partner": [],
+     "opponents": [
+      "Felix Bergquist"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       14,
+       16
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-11-15",
      "team": "U15 B",
      "teamName": "Nivå-Kokkedal 1",
@@ -33483,23 +33795,23 @@
      "walkover": ""
     }
    ],
-   "played": 8,
-   "won": 4,
-   "lost": 4,
-   "winPct": 50,
-   "pointsFor": 207,
-   "pointsAgainst": 227,
-   "avgPoints": 25.9,
-   "avgDiff": -2.5,
-   "setsWon": 8,
-   "setsLost": 10,
+   "played": 11,
+   "won": 6,
+   "lost": 5,
+   "winPct": 55,
+   "pointsFor": 291,
+   "pointsAgainst": 296,
+   "avgPoints": 26.5,
+   "avgDiff": -0.5,
+   "setsWon": 12,
+   "setsLost": 12,
    "byDiscipline": {
     "D": {
-     "played": 6,
-     "won": 3
+     "played": 8,
+     "won": 5
     },
     "S": {
-     "played": 2,
+     "played": 3,
      "won": 1
     }
    },
