@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:00:48+00:00",
+  "updated": "2026-12-06T20:30:35+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -18485,6 +18485,17 @@
       "standing": [
         {
           "pos": "1",
+          "team": "Helsingør 1",
+          "teamID": "124462",
+          "isUs": false,
+          "played": "4",
+          "won": "3",
+          "score": "23-9",
+          "sets": "51-25",
+          "points": "14"
+        },
+        {
+          "pos": "2",
           "team": "Værløse 4",
           "teamID": "124457",
           "isUs": false,
@@ -18495,36 +18506,25 @@
           "points": "12"
         },
         {
-          "pos": "2",
-          "team": "Helsingør 1",
-          "teamID": "124462",
-          "isUs": false,
-          "played": "2",
-          "won": "2",
-          "score": "13-3",
-          "sets": "27-10",
-          "points": "8"
-        },
-        {
           "pos": "3",
           "team": "Frederikssund 3",
           "teamID": "124459",
           "isUs": false,
-          "played": "3",
+          "played": "4",
           "won": "2",
-          "score": "14-10",
-          "sets": "31-25",
-          "points": "8"
+          "score": "18-14",
+          "sets": "40-36",
+          "points": "10"
         },
         {
           "pos": "4",
           "team": "Rudersdal 2",
           "teamID": "124465",
           "isUs": false,
-          "played": "3",
+          "played": "4",
           "won": "2",
-          "score": "13-11",
-          "sets": "28-24",
+          "score": "15-17",
+          "sets": "34-37",
           "points": "8"
         },
         {
