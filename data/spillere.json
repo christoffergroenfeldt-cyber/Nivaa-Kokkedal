@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:00:19+00:00",
+ "updated": "2026-12-07T17:23:51+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -700,8 +700,8 @@
    "id": "352851",
    "name": "Vitus Roug",
    "teams": [
-    "U13 C-D",
-    "U15 D"
+    "U15 D",
+    "U13 C-D"
    ],
    "played": 16,
    "won": 7,
@@ -34313,8 +34313,8 @@
    "id": "352851",
    "name": "Vitus Roug",
    "teams": [
-    "U13 C-D",
-    "U15 D"
+    "U15 D",
+    "U13 C-D"
    ],
    "adult": false,
    "games": [

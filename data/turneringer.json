@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:02:45+00:00",
+ "updated": "2026-12-07T17:10:22+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -17891,11 +17891,12 @@
    "organiser": "Nykøbing F",
    "classes": [
     {
-     "raw": "U09 D",
+     "raw": "U09 C,D",
      "ages": [
       "U09"
      ],
      "levels": [
+      "C",
       "D"
      ],
      "days": "lø 23-sø 24"
@@ -21433,9 +21434,13 @@
   {
    "id": "119382",
    "links": [
+    "program",
+    "resultater",
     "tilmelding"
    ],
    "urls": {
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119382,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119382,-8",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119382"
    },
    "entryOpen": true,
@@ -22591,6 +22596,40 @@
    }
   },
   {
+   "id": "123780",
+   "links": [
+    "invitation",
+    "tilmelding"
+   ],
+   "urls": {
+    "invitation": "https://web.badminton.dk/upload/Invitation---62-Portugal-International-Championships-2027.pdf",
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123780"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-03-10",
+   "end": "2027-03-14",
+   "week": "10",
+   "deadline": "2027-02-07",
+   "organiser": "Portugal International IS",
+   "classes": [
+    {
+     "raw": "SEN E",
+     "ages": [
+      "SEN"
+     ],
+     "levels": [
+      "E"
+     ],
+     "days": "on 10-sø 14"
+    }
+   ],
+   "place": {
+    "abroad": true,
+    "region": "Udland"
+   }
+  },
+  {
    "id": "118017",
    "links": [
     "tilmelding"
@@ -23696,6 +23735,70 @@
    }
   },
   {
+   "id": "123781",
+   "links": [
+    "tilmelding"
+   ],
+   "urls": {
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123781"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-03-16",
+   "end": "2027-03-21",
+   "week": "11",
+   "deadline": "2027-02-07",
+   "organiser": "Swiss Open Super 300",
+   "classes": [
+    {
+     "raw": "SEN E",
+     "ages": [
+      "SEN"
+     ],
+     "levels": [
+      "E"
+     ],
+     "days": "ti 16-sø 21"
+    }
+   ],
+   "place": {
+    "abroad": true,
+    "region": "Udland"
+   }
+  },
+  {
+   "id": "123782",
+   "links": [
+    "tilmelding"
+   ],
+   "urls": {
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123782"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-03-17",
+   "end": "2027-03-21",
+   "week": "11",
+   "deadline": "2027-02-14",
+   "organiser": "Polish Open IC",
+   "classes": [
+    {
+     "raw": "SEN E",
+     "ages": [
+      "SEN"
+     ],
+     "levels": [
+      "E"
+     ],
+     "days": "on 17-sø 21"
+    }
+   ],
+   "place": {
+    "abroad": true,
+    "region": "Udland"
+   }
+  },
+  {
    "id": "117371",
    "links": [
     "tilmelding"
@@ -23792,6 +23895,38 @@
     "region": "Midtjylland",
     "min": 237,
     "roadKm": 362
+   }
+  },
+  {
+   "id": "123783",
+   "links": [
+    "tilmelding"
+   ],
+   "urls": {
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123783"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-03-23",
+   "end": "2027-03-28",
+   "week": "12",
+   "deadline": "2027-02-14",
+   "organiser": "Orleans Masters Super 300",
+   "classes": [
+    {
+     "raw": "SEN E",
+     "ages": [
+      "SEN"
+     ],
+     "levels": [
+      "E"
+     ],
+     "days": "lø 27-sø 28"
+    }
+   ],
+   "place": {
+    "abroad": true,
+    "region": "Udland"
    }
   },
   {
@@ -26046,16 +26181,9 @@
      "days": "fr 16-sø 18"
     },
     {
-     "raw": "U11 A,B,C,D",
-     "ages": [
-      "U11"
-     ],
-     "levels": [
-      "A",
-      "B",
-      "C",
-      "D"
-     ],
+     "raw": "U11 A,B,C,D,X",
+     "ages": [],
+     "levels": [],
      "days": "fr 16-sø 18"
     },
     {

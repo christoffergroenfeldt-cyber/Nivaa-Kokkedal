@@ -510,6 +510,14 @@
   ],
   "116441": [
    {
+    "d": "2026-12-07",
+    "t": "Nye rækker: U09 C,D"
+   },
+   {
+    "d": "2026-12-07",
+    "t": "Rækker fjernet: U09 D"
+   },
+   {
     "d": "2026-11-26",
     "t": "Invitationen er lagt ud"
    },
@@ -883,6 +891,46 @@
     "d": "2026-11-18",
     "t": "Ny turnering i kalenderen"
    }
+  ],
+  "119382": [
+   {
+    "d": "2026-12-07",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
+  ],
+  "123780": [
+   {
+    "d": "2026-12-07",
+    "t": "Ny turnering i kalenderen"
+   }
+  ],
+  "123781": [
+   {
+    "d": "2026-12-07",
+    "t": "Ny turnering i kalenderen"
+   }
+  ],
+  "123782": [
+   {
+    "d": "2026-12-07",
+    "t": "Ny turnering i kalenderen"
+   }
+  ],
+  "123783": [
+   {
+    "d": "2026-12-07",
+    "t": "Ny turnering i kalenderen"
+   }
+  ],
+  "119684": [
+   {
+    "d": "2026-12-07",
+    "t": "Nye rækker: U11 A,B,C,D,X"
+   },
+   {
+    "d": "2026-12-07",
+    "t": "Rækker fjernet: U11 A,B,C,D"
+   }
   ]
  },
  "alias": {
@@ -891,5 +939,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-07T17:00:26+00:00"
+ "updated": "2026-12-07T17:23:57+00:00"
 }
