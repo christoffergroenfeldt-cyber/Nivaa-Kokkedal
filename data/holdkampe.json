@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:00:23+00:00",
+  "updated": "2026-12-07T08:30:28+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -18166,6 +18166,17 @@
       "standing": [
         {
           "pos": "1",
+          "team": "Værløse 4",
+          "teamID": "124457",
+          "isUs": false,
+          "played": "4",
+          "won": "4",
+          "score": "31-1",
+          "sets": "63-8",
+          "points": "16"
+        },
+        {
+          "pos": "2",
           "team": "Helsingør 1",
           "teamID": "124462",
           "isUs": false,
@@ -18174,17 +18185,6 @@
           "score": "23-9",
           "sets": "51-25",
           "points": "14"
-        },
-        {
-          "pos": "2",
-          "team": "Værløse 4",
-          "teamID": "124457",
-          "isUs": false,
-          "played": "3",
-          "won": "3",
-          "score": "23-1",
-          "sets": "47-6",
-          "points": "12"
         },
         {
           "pos": "3",
@@ -18246,10 +18246,10 @@
           "team": "Nivå-Kokkedal 3",
           "teamID": "124460",
           "isUs": true,
-          "played": "3",
+          "played": "4",
           "won": "0",
-          "score": "7-17",
-          "sets": "21-35",
+          "score": "7-25",
+          "sets": "23-51",
           "points": "1"
         },
         {
@@ -18858,14 +18858,271 @@
           "opponent": "Værløse 4",
           "organiser": "Nivå-Kokkedal",
           "venue": "NKK-Hallen",
-          "result": null,
-          "points": null,
-          "outcome": null,
+          "result": "8-0",
+          "points": "4-0",
+          "outcome": "T",
           "walkover": "",
-          "played": false,
+          "played": true,
           "matchID": "513831",
           "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19089,5,10,,513831,1153,",
-          "games": [],
+          "games": [
+            {
+              "discipline": "1. D",
+              "home": [
+                {
+                  "id": "363747",
+                  "name": "Johan Knüppel"
+                },
+                {
+                  "id": "363745",
+                  "name": "Gustav Wiese-Kjeldsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "358948",
+                  "name": "Thor Løbger"
+                },
+                {
+                  "id": "352851",
+                  "name": "Vitus Roug"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  13
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. D",
+              "home": [
+                {
+                  "id": "336286",
+                  "name": "Willum Toksværd"
+                },
+                {
+                  "id": "363739",
+                  "name": "Alexander Damsø"
+                }
+              ],
+              "away": [
+                {
+                  "id": "364998",
+                  "name": "Naja Mujcic"
+                },
+                {
+                  "id": "366217",
+                  "name": "Lucy Long Fonager"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  9
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. D",
+              "home": [
+                {
+                  "id": "363747",
+                  "name": "Johan Knüppel"
+                },
+                {
+                  "id": "363739",
+                  "name": "Alexander Damsø"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366219",
+                  "name": "Jaladhi Jani"
+                },
+                {
+                  "id": "366218",
+                  "name": "Inez Hardy"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  8
+                ],
+                [
+                  15,
+                  2
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. D",
+              "home": [
+                {
+                  "id": "363745",
+                  "name": "Gustav Wiese-Kjeldsen"
+                },
+                {
+                  "id": "336286",
+                  "name": "Willum Toksværd"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366217",
+                  "name": "Lucy Long Fonager"
+                },
+                {
+                  "id": "358948",
+                  "name": "Thor Løbger"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  7
+                ],
+                [
+                  15,
+                  8
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "1. S",
+              "home": [
+                {
+                  "id": "363747",
+                  "name": "Johan Knüppel"
+                }
+              ],
+              "away": [
+                {
+                  "id": "358948",
+                  "name": "Thor Løbger"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  12
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  15,
+                  12
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "2. S",
+              "home": [
+                {
+                  "id": "363745",
+                  "name": "Gustav Wiese-Kjeldsen"
+                }
+              ],
+              "away": [
+                {
+                  "id": "352851",
+                  "name": "Vitus Roug"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  7
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  15,
+                  4
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "3. S",
+              "home": [
+                {
+                  "id": "363739",
+                  "name": "Alexander Damsø"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366219",
+                  "name": "Jaladhi Jani"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  8
+                ],
+                [
+                  15,
+                  3
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            },
+            {
+              "discipline": "4. S",
+              "home": [
+                {
+                  "id": "336286",
+                  "name": "Willum Toksværd"
+                }
+              ],
+              "away": [
+                {
+                  "id": "366218",
+                  "name": "Inez Hardy"
+                }
+              ],
+              "sets": [
+                [
+                  15,
+                  3
+                ],
+                [
+                  15,
+                  6
+                ]
+              ],
+              "winner": "home",
+              "walkover": ""
+            }
+          ],
           "travel": {
             "min": 0,
             "km": 0,
@@ -19269,9 +19526,20 @@
       ],
       "players": [
         {
+          "id": "358948",
+          "name": "Thor Løbger",
+          "games": 10,
+          "won": 4,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#358948"
+        },
+        {
           "id": "366218",
           "name": "Inez Hardy",
-          "games": 7,
+          "games": 9,
           "won": 0,
           "disciplines": [
             "D",
@@ -19291,17 +19559,6 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#366220"
         },
         {
-          "id": "358948",
-          "name": "Thor Løbger",
-          "games": 7,
-          "won": 4,
-          "disciplines": [
-            "D",
-            "S"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#358948"
-        },
-        {
           "id": "325531",
           "name": "Akshitha",
           "games": 6,
@@ -19315,7 +19572,7 @@
         {
           "id": "366219",
           "name": "Jaladhi Jani",
-          "games": 3,
+          "games": 5,
           "won": 1,
           "disciplines": [
             "D",
@@ -19326,7 +19583,7 @@
         {
           "id": "366217",
           "name": "Lucy Long Fonager",
-          "games": 2,
+          "games": 4,
           "won": 0,
           "disciplines": [
             "D",
@@ -19335,24 +19592,25 @@
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#366217"
         },
         {
+          "id": "352851",
+          "name": "Vitus Roug",
+          "games": 4,
+          "won": 0,
+          "disciplines": [
+            "D",
+            "S"
+          ],
+          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#352851"
+        },
+        {
           "id": "364998",
           "name": "Naja Mujcic",
-          "games": 2,
+          "games": 3,
           "won": 1,
           "disciplines": [
             "D"
           ],
           "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#364998"
-        },
-        {
-          "id": "352851",
-          "name": "Vitus Roug",
-          "games": 2,
-          "won": 0,
-          "disciplines": [
-            "D"
-          ],
-          "url": "https://badmintonplayer.dk/DBF/Spiller/VisSpiller/#352851"
         }
       ]
     },

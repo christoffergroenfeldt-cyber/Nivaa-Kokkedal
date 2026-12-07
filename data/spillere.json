@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:00:23+00:00",
+ "updated": "2026-12-07T08:30:28+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -454,20 +454,6 @@
   },
   {
    "rank": 33,
-   "id": "358948",
-   "name": "Thor Løbger",
-   "teams": [
-    "U15 D"
-   ],
-   "played": 7,
-   "won": 4,
-   "winPct": 57,
-   "pointsFor": 236,
-   "avgPoints": 33.7,
-   "avgDiff": 0.7
-  },
-  {
-   "rank": 34,
    "id": "3805",
    "name": "Lars Lau Jensen",
    "teams": [
@@ -482,7 +468,7 @@
    "avgDiff": 2.8
   },
   {
-   "rank": 35,
+   "rank": 34,
    "id": "356472",
    "name": "Nikoline Hoffmann Severin",
    "teams": [
@@ -497,7 +483,7 @@
    "avgDiff": 1.3
   },
   {
-   "rank": 36,
+   "rank": 35,
    "id": "335693",
    "name": "Willads Hye Nørgaard-Højen",
    "teams": [
@@ -512,7 +498,7 @@
    "avgDiff": -0.5
   },
   {
-   "rank": 37,
+   "rank": 36,
    "id": "304386",
    "name": "Simone Brejl",
    "teams": [
@@ -526,7 +512,7 @@
    "avgDiff": 1.5
   },
   {
-   "rank": 38,
+   "rank": 37,
    "id": "62438",
    "name": "Camilla Toft Overgaard",
    "teams": [
@@ -540,7 +526,7 @@
    "avgDiff": 1.8
   },
   {
-   "rank": 39,
+   "rank": 38,
    "id": "250888",
    "name": "Christian Lindvik",
    "teams": [
@@ -555,7 +541,7 @@
    "avgDiff": 3.2
   },
   {
-   "rank": 40,
+   "rank": 39,
    "id": "9805",
    "name": "Nicolai Jonas Maltesen",
    "teams": [
@@ -570,7 +556,7 @@
    "avgDiff": 1.0
   },
   {
-   "rank": 41,
+   "rank": 40,
    "id": "247550",
    "name": "Gustav Kronmann Nielsen",
    "teams": [
@@ -584,22 +570,7 @@
    "avgDiff": 1.5
   },
   {
-   "rank": 42,
-   "id": "352851",
-   "name": "Vitus Roug",
-   "teams": [
-    "U13 C-D",
-    "U15 D"
-   ],
-   "played": 14,
-   "won": 7,
-   "winPct": 50,
-   "pointsFor": 408,
-   "avgPoints": 29.1,
-   "avgDiff": 0.4
-  },
-  {
-   "rank": 43,
+   "rank": 41,
    "id": "94430",
    "name": "Susanne Kronmann Nielsen",
    "teams": [
@@ -613,7 +584,7 @@
    "avgDiff": 0.0
   },
   {
-   "rank": 44,
+   "rank": 42,
    "id": "77427",
    "name": "Jonathan Friis",
    "teams": [
@@ -627,7 +598,7 @@
    "avgDiff": -0.5
   },
   {
-   "rank": 45,
+   "rank": 43,
    "id": "368787",
    "name": "Jakob Westergaard",
    "teams": [
@@ -641,7 +612,7 @@
    "avgDiff": -0.5
   },
   {
-   "rank": 46,
+   "rank": 44,
    "id": "303427",
    "name": "Christoffer Norman Rose Søndergaard",
    "teams": [
@@ -655,7 +626,7 @@
    "avgDiff": -0.7
   },
   {
-   "rank": 47,
+   "rank": 45,
    "id": "158875",
    "name": "Klaus Bom Werge",
    "teams": [
@@ -669,21 +640,7 @@
    "avgDiff": -1.2
   },
   {
-   "rank": 48,
-   "id": "364998",
-   "name": "Naja Mujcic",
-   "teams": [
-    "U15 D"
-   ],
-   "played": 2,
-   "won": 1,
-   "winPct": 50,
-   "pointsFor": 43,
-   "avgPoints": 21.5,
-   "avgDiff": -4.0
-  },
-  {
-   "rank": 49,
+   "rank": 46,
    "id": "366216",
    "name": "Elias Søgaard Ørum",
    "teams": [
@@ -697,7 +654,7 @@
    "avgDiff": -2.5
   },
   {
-   "rank": 50,
+   "rank": 47,
    "id": "352852",
    "name": "Theodor Rahman Fink",
    "teams": [
@@ -711,7 +668,7 @@
    "avgDiff": -1.8
   },
   {
-   "rank": 51,
+   "rank": 48,
    "id": "276370",
    "name": "Esther Sander-Thomsen",
    "teams": [
@@ -725,7 +682,7 @@
    "avgDiff": -2.6
   },
   {
-   "rank": 52,
+   "rank": 49,
    "id": "254761",
    "name": "Emma Kronmann Nielsen",
    "teams": [
@@ -739,7 +696,22 @@
    "avgDiff": 0.5
   },
   {
-   "rank": 53,
+   "rank": 50,
+   "id": "352851",
+   "name": "Vitus Roug",
+   "teams": [
+    "U13 C-D",
+    "U15 D"
+   ],
+   "played": 16,
+   "won": 7,
+   "winPct": 44,
+   "pointsFor": 458,
+   "avgPoints": 28.6,
+   "avgDiff": -1.1
+  },
+  {
+   "rank": 51,
    "id": "91687",
    "name": "William Conrad",
    "teams": [
@@ -753,7 +725,7 @@
    "avgDiff": -0.9
   },
   {
-   "rank": 54,
+   "rank": 52,
    "id": "63202",
    "name": "Jacob Møller",
    "teams": [
@@ -767,7 +739,7 @@
    "avgDiff": 1.2
   },
   {
-   "rank": 55,
+   "rank": 53,
    "id": "361719",
    "name": "Martin Ullerup",
    "teams": [
@@ -781,7 +753,21 @@
    "avgDiff": -1.1
   },
   {
-   "rank": 56,
+   "rank": 54,
+   "id": "358948",
+   "name": "Thor Løbger",
+   "teams": [
+    "U15 D"
+   ],
+   "played": 10,
+   "won": 4,
+   "winPct": 40,
+   "pointsFor": 314,
+   "avgPoints": 31.4,
+   "avgDiff": -1.9
+  },
+  {
+   "rank": 55,
    "id": "88685",
    "name": "Emil Kronmann Nielsen",
    "teams": [
@@ -795,7 +781,7 @@
    "avgDiff": -1.2
   },
   {
-   "rank": 57,
+   "rank": 56,
    "id": "93884",
    "name": "Josefine Friis",
    "teams": [
@@ -809,7 +795,7 @@
    "avgDiff": -1.6
   },
   {
-   "rank": 58,
+   "rank": 57,
    "id": "285231",
    "name": "Margrethe Lauesen",
    "teams": [
@@ -823,7 +809,7 @@
    "avgDiff": -4.4
   },
   {
-   "rank": 59,
+   "rank": 58,
    "id": "361718",
    "name": "Allan Kay",
    "teams": [
@@ -837,7 +823,7 @@
    "avgDiff": -2.0
   },
   {
-   "rank": 60,
+   "rank": 59,
    "id": "233719",
    "name": "Mads Christensen",
    "teams": [
@@ -851,21 +837,7 @@
    "avgDiff": -1.2
   },
   {
-   "rank": 61,
-   "id": "366219",
-   "name": "Jaladhi Jani",
-   "teams": [
-    "U15 D"
-   ],
-   "played": 3,
-   "won": 1,
-   "winPct": 33,
-   "pointsFor": 77,
-   "avgPoints": 25.7,
-   "avgDiff": -6.3
-  },
-  {
-   "rank": 62,
+   "rank": 60,
    "id": "197296",
    "name": "Mille Fynboe",
    "teams": [
@@ -879,7 +851,7 @@
    "avgDiff": -2.5
   },
   {
-   "rank": 63,
+   "rank": 61,
    "id": "360098",
    "name": "Mathias Mønsted Nybroe",
    "teams": [
@@ -893,7 +865,7 @@
    "avgDiff": -5.0
   },
   {
-   "rank": 64,
+   "rank": 62,
    "id": "245501",
    "name": "Colin Brun Lillholm",
    "teams": [
@@ -907,7 +879,7 @@
    "avgDiff": -0.3
   },
   {
-   "rank": 65,
+   "rank": 63,
    "id": "276371",
    "name": "Isabel Sander-Thomsen",
    "teams": [
@@ -922,7 +894,21 @@
    "avgDiff": -6.8
   },
   {
-   "rank": 66,
+   "rank": 64,
+   "id": "364998",
+   "name": "Naja Mujcic",
+   "teams": [
+    "U15 D"
+   ],
+   "played": 3,
+   "won": 1,
+   "winPct": 33,
+   "pointsFor": 61,
+   "avgPoints": 20.3,
+   "avgDiff": -6.7
+  },
+  {
+   "rank": 65,
    "id": "363067",
    "name": "Adam Vindal Grønbech",
    "teams": [
@@ -936,7 +922,7 @@
    "avgDiff": -7.0
   },
   {
-   "rank": 67,
+   "rank": 66,
    "id": "366220",
    "name": "Ishita Yadav",
    "teams": [
@@ -950,7 +936,7 @@
    "avgDiff": -7.3
   },
   {
-   "rank": 68,
+   "rank": 67,
    "id": "336218",
    "name": "Alma Forchhammer Ali",
    "teams": [
@@ -964,7 +950,7 @@
    "avgDiff": -5.4
   },
   {
-   "rank": 69,
+   "rank": 68,
    "id": "76688",
    "name": "Stine Brehmer",
    "teams": [
@@ -978,7 +964,7 @@
    "avgDiff": -4.2
   },
   {
-   "rank": 70,
+   "rank": 69,
    "id": "303521",
    "name": "Louise Byrn",
    "teams": [
@@ -992,7 +978,7 @@
    "avgDiff": -6.3
   },
   {
-   "rank": 71,
+   "rank": 70,
    "id": "94218",
    "name": "Christina Sloth",
    "teams": [
@@ -1006,7 +992,7 @@
    "avgDiff": -8.0
   },
   {
-   "rank": 72,
+   "rank": 71,
    "id": "169315",
    "name": "Patrick Eriksson",
    "teams": [
@@ -1020,7 +1006,7 @@
    "avgDiff": -4.5
   },
   {
-   "rank": 73,
+   "rank": 72,
    "id": "63174",
    "name": "Alberthe Victoria Flagstad",
    "teams": [
@@ -1034,7 +1020,7 @@
    "avgDiff": -4.5
   },
   {
-   "rank": 74,
+   "rank": 73,
    "id": "286845",
    "name": "Jesper Fischer-Møller",
    "teams": [
@@ -1046,6 +1032,20 @@
    "pointsFor": 81,
    "avgPoints": 20.2,
    "avgDiff": -7.0
+  },
+  {
+   "rank": 74,
+   "id": "366219",
+   "name": "Jaladhi Jani",
+   "teams": [
+    "U15 D"
+   ],
+   "played": 5,
+   "won": 1,
+   "winPct": 20,
+   "pointsFor": 98,
+   "avgPoints": 19.6,
+   "avgDiff": -11.6
   },
   {
    "rank": 75,
@@ -1105,20 +1105,6 @@
   },
   {
    "rank": 79,
-   "id": "366217",
-   "name": "Lucy Long Fonager",
-   "teams": [
-    "U15 D"
-   ],
-   "played": 2,
-   "won": 0,
-   "winPct": 0,
-   "pointsFor": 74,
-   "avgPoints": 37.0,
-   "avgDiff": -6.5
-  },
-  {
-   "rank": 80,
    "id": "366215",
    "name": "Julie Westergaard",
    "teams": [
@@ -1130,6 +1116,20 @@
    "pointsFor": 78,
    "avgPoints": 26.0,
    "avgDiff": -11.0
+  },
+  {
+   "rank": 80,
+   "id": "366217",
+   "name": "Lucy Long Fonager",
+   "teams": [
+    "U15 D"
+   ],
+   "played": 4,
+   "won": 0,
+   "winPct": 0,
+   "pointsFor": 107,
+   "avgPoints": 26.8,
+   "avgDiff": -10.0
   },
   {
    "rank": 81,
@@ -1147,20 +1147,6 @@
   },
   {
    "rank": 82,
-   "id": "366218",
-   "name": "Inez Hardy",
-   "teams": [
-    "U15 D"
-   ],
-   "played": 7,
-   "won": 0,
-   "winPct": 0,
-   "pointsFor": 137,
-   "avgPoints": 19.6,
-   "avgDiff": -13.0
-  },
-  {
-   "rank": 83,
    "id": "323622",
    "name": "Advika Nair",
    "teams": [
@@ -1172,6 +1158,20 @@
    "pointsFor": 172,
    "avgPoints": 21.5,
    "avgDiff": -12.0
+  },
+  {
+   "rank": 83,
+   "id": "366218",
+   "name": "Inez Hardy",
+   "teams": [
+    "U15 D"
+   ],
+   "played": 9,
+   "won": 0,
+   "winPct": 0,
+   "pointsFor": 156,
+   "avgPoints": 17.3,
+   "avgDiff": -14.7
   },
   {
    "rank": 84,
@@ -13517,6 +13517,57 @@
      "date": "2026-12-06",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "2. D",
+     "partner": [
+      "Jaladhi Jani"
+     ],
+     "opponents": [
+      "Johan Knüppel",
+      "Alexander Damsø"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       2,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "4. S",
+     "partner": [],
+     "opponents": [
+      "Willum Toksværd"
+     ],
+     "sets": [
+      [
+       3,
+       15
+      ],
+      [
+       6,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
      "opponentTeam": "Virum 3",
      "matchID": "513833",
      "discipline": "4. D",
@@ -13702,23 +13753,23 @@
      "walkover": ""
     }
    ],
-   "played": 7,
+   "played": 9,
    "won": 0,
-   "lost": 7,
+   "lost": 9,
    "winPct": 0,
-   "pointsFor": 137,
-   "pointsAgainst": 228,
-   "avgPoints": 19.6,
-   "avgDiff": -13.0,
+   "pointsFor": 156,
+   "pointsAgainst": 288,
+   "avgPoints": 17.3,
+   "avgDiff": -14.7,
    "setsWon": 2,
-   "setsLost": 14,
+   "setsLost": 18,
    "byDiscipline": {
     "D": {
-     "played": 4,
+     "played": 5,
      "won": 0
     },
     "S": {
-     "played": 3,
+     "played": 4,
      "won": 0
     }
    },
@@ -15154,6 +15205,57 @@
    "adult": false,
    "games": [
     {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "2. D",
+     "partner": [
+      "Inez Hardy"
+     ],
+     "opponents": [
+      "Johan Knüppel",
+      "Alexander Damsø"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       2,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "3. S",
+     "partner": [],
+     "opponents": [
+      "Alexander Damsø"
+     ],
+     "sets": [
+      [
+       8,
+       15
+      ],
+      [
+       3,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
      "date": "2026-10-25",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 3",
@@ -15236,23 +15338,23 @@
      "walkover": ""
     }
    ],
-   "played": 3,
+   "played": 5,
    "won": 1,
-   "lost": 2,
-   "winPct": 33,
-   "pointsFor": 77,
-   "pointsAgainst": 96,
-   "avgPoints": 25.7,
-   "avgDiff": -6.3,
+   "lost": 4,
+   "winPct": 20,
+   "pointsFor": 98,
+   "pointsAgainst": 156,
+   "avgPoints": 19.6,
+   "avgDiff": -11.6,
    "setsWon": 3,
-   "setsLost": 4,
+   "setsLost": 8,
    "byDiscipline": {
     "D": {
-     "played": 2,
+     "played": 3,
      "won": 1
     },
     "S": {
-     "played": 1,
+     "played": 2,
      "won": 0
     }
    },
@@ -20774,6 +20876,60 @@
      "date": "2026-12-06",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "4. D",
+     "partner": [
+      "Naja Mujcic"
+     ],
+     "opponents": [
+      "Willum Toksværd",
+      "Alexander Damsø"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "3. D",
+     "partner": [
+      "Thor Løbger"
+     ],
+     "opponents": [
+      "Gustav Wiese-Kjeldsen",
+      "Willum Toksværd"
+     ],
+     "sets": [
+      [
+       7,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
      "opponentTeam": "Virum 3",
      "matchID": "513833",
      "discipline": "3. D",
@@ -20830,19 +20986,19 @@
      "walkover": ""
     }
    ],
-   "played": 2,
+   "played": 4,
    "won": 0,
-   "lost": 2,
+   "lost": 4,
    "winPct": 0,
-   "pointsFor": 74,
-   "pointsAgainst": 87,
-   "avgPoints": 37.0,
-   "avgDiff": -6.5,
+   "pointsFor": 107,
+   "pointsAgainst": 147,
+   "avgPoints": 26.8,
+   "avgDiff": -10.0,
    "setsWon": 2,
-   "setsLost": 4,
+   "setsLost": 8,
    "byDiscipline": {
     "D": {
-     "played": 1,
+     "played": 3,
      "won": 0
     },
     "S": {
@@ -24738,6 +24894,33 @@
      "date": "2026-12-06",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "4. D",
+     "partner": [
+      "Lucy Long Fonager"
+     ],
+     "opponents": [
+      "Willum Toksværd",
+      "Alexander Damsø"
+     ],
+     "sets": [
+      [
+       9,
+       15
+      ],
+      [
+       9,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
      "opponentTeam": "Virum 3",
      "matchID": "513833",
      "discipline": "4. D",
@@ -24789,19 +24972,19 @@
      "walkover": ""
     }
    ],
-   "played": 2,
+   "played": 3,
    "won": 1,
-   "lost": 1,
-   "winPct": 50,
-   "pointsFor": 43,
-   "pointsAgainst": 51,
-   "avgPoints": 21.5,
-   "avgDiff": -4.0,
+   "lost": 2,
+   "winPct": 33,
+   "pointsFor": 61,
+   "pointsAgainst": 81,
+   "avgPoints": 20.3,
+   "avgDiff": -6.7,
    "setsWon": 2,
-   "setsLost": 2,
+   "setsLost": 4,
    "byDiscipline": {
     "D": {
-     "played": 2,
+     "played": 3,
      "won": 1
     }
    },
@@ -32530,6 +32713,88 @@
      "date": "2026-12-06",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "1. D",
+     "partner": [
+      "Vitus Roug"
+     ],
+     "opponents": [
+      "Johan Knüppel",
+      "Gustav Wiese-Kjeldsen"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       13,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "3. D",
+     "partner": [
+      "Lucy Long Fonager"
+     ],
+     "opponents": [
+      "Gustav Wiese-Kjeldsen",
+      "Willum Toksværd"
+     ],
+     "sets": [
+      [
+       7,
+       15
+      ],
+      [
+       8,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "1. S",
+     "partner": [],
+     "opponents": [
+      "Johan Knüppel"
+     ],
+     "sets": [
+      [
+       12,
+       15
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       12,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
      "opponentTeam": "Virum 3",
      "matchID": "513833",
      "discipline": "2. S",
@@ -32719,24 +32984,24 @@
      "walkover": ""
     }
    ],
-   "played": 7,
+   "played": 10,
    "won": 4,
-   "lost": 3,
-   "winPct": 57,
-   "pointsFor": 236,
-   "pointsAgainst": 231,
-   "avgPoints": 33.7,
-   "avgDiff": 0.7,
-   "setsWon": 10,
-   "setsLost": 7,
+   "lost": 6,
+   "winPct": 40,
+   "pointsFor": 314,
+   "pointsAgainst": 333,
+   "avgPoints": 31.4,
+   "avgDiff": -1.9,
+   "setsWon": 11,
+   "setsLost": 13,
    "byDiscipline": {
-    "S": {
-     "played": 3,
-     "won": 0
-    },
     "D": {
-     "played": 4,
+     "played": 6,
      "won": 4
+    },
+    "S": {
+     "played": 4,
+     "won": 0
     }
    },
    "clubMember": true,
@@ -34057,6 +34322,61 @@
      "date": "2026-12-06",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "1. D",
+     "partner": [
+      "Thor Løbger"
+     ],
+     "opponents": [
+      "Johan Knüppel",
+      "Gustav Wiese-Kjeldsen"
+     ],
+     "sets": [
+      [
+       11,
+       15
+      ],
+      [
+       13,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
+     "opponentTeam": "Værløse 4",
+     "matchID": "513831",
+     "discipline": "2. S",
+     "partner": [],
+     "opponents": [
+      "Gustav Wiese-Kjeldsen"
+     ],
+     "sets": [
+      [
+       7,
+       15
+      ],
+      [
+       15,
+       12
+      ],
+      [
+       4,
+       15
+      ]
+     ],
+     "won": false,
+     "walkover": ""
+    },
+    {
+     "date": "2026-12-06",
+     "team": "U15 D",
+     "teamName": "Nivå-Kokkedal 3",
      "opponentTeam": "Virum 3",
      "matchID": "513833",
      "discipline": "1. D",
@@ -34436,23 +34756,23 @@
      "walkover": ""
     }
    ],
-   "played": 14,
+   "played": 16,
    "won": 7,
-   "lost": 7,
-   "winPct": 50,
-   "pointsFor": 408,
-   "pointsAgainst": 403,
-   "avgPoints": 29.1,
-   "avgDiff": 0.4,
-   "setsWon": 16,
-   "setsLost": 16,
+   "lost": 9,
+   "winPct": 44,
+   "pointsFor": 458,
+   "pointsAgainst": 475,
+   "avgPoints": 28.6,
+   "avgDiff": -1.1,
+   "setsWon": 17,
+   "setsLost": 20,
    "byDiscipline": {
     "D": {
-     "played": 10,
+     "played": 11,
      "won": 5
     },
     "S": {
-     "played": 4,
+     "played": 5,
      "won": 2
     }
    },
