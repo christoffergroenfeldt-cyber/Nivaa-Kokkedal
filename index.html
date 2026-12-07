@@ -5014,6 +5014,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       loadActivities(true);
       return load();
     }).then(function () { return loadReg(); })
+      .then(function () { return refreshRole(); })   // hent rollen igen, så nye administratorer/holdledere slår igennem
       .then(function () { route(true); SNAK.pub = null; USR.data = null; FB.mine = null; FB.all = null; loadFbMine(true); loadFbAll(true); loadPub(); var rm = curRoom(); if (rm && ME && ME.token) fetchMsgs(rm, true); loadActs(true); return loadRooms(true); })
       .then(function () { toast('Opdateret'); })
       .catch(function () { toast('Kunne ikke opdatere — tjek forbindelsen'); })
@@ -5027,7 +5028,7 @@ textarea.inp{resize:vertical;line-height:1.45}
       if (!reloading) { loadRooms(true); var rm = curRoom(); if (rm && ME && ME.token) fetchMsgs(rm, true); }
       if (reloading || Date.now() - lastLoad < 10 * 60000) return;
       lastLoad = Date.now(); FORCE = Date.now();
-      load().then(function () { return loadReg(); }).then(function () { route(true); }).catch(function () {}).then(function () { FORCE = 0; });
+      load().then(function () { return loadReg(); }).then(function () { route(true); return refreshRole(); }).catch(function () {}).then(function () { FORCE = 0; });
     });
   });
   setTimeout(function () { checkAppVersion(false); }, 1500);
