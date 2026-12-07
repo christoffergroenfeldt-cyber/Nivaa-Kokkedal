@@ -630,12 +630,6 @@
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
   ],
-  "x3d9185f66b": [
-   {
-    "d": "2026-11-18",
-    "t": "Ny turnering i kalenderen"
-   }
-  ],
   "116310": [
    {
     "d": "2026-12-04",
@@ -879,13 +873,23 @@
     "d": "2026-12-05",
     "t": "Invitationen er lagt ud"
    }
+  ],
+  "123656": [
+   {
+    "d": "2026-12-07",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
+    "d": "2026-11-18",
+    "t": "Ny turnering i kalenderen"
+   }
   ]
  },
  "alias": {
   "xb540de5e1a": "123645",
   "xddfcf04009": "121353",
   "x456c6b3ee4": "118959",
-  "123656": "x3d9185f66b"
+  "x3d9185f66b": "123656"
  },
- "updated": "2026-12-06T23:12:59+00:00"
+ "updated": "2026-12-07T02:17:27+00:00"
 }

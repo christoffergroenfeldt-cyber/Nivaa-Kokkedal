@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T23:12:54+00:00",
+ "updated": "2026-12-07T02:17:23+00:00",
  "season": "2026",
  "app": "https://christoffergroenfeldt-cyber.github.io/Nivaa-Kokkedal/",
- "teams": 13,
+ "teams": 14,
  "upcoming": [
   {
    "team": "Serie 1",
@@ -165,20 +165,6 @@
    "walkover": ""
   },
   {
-   "team": "4+2 B-række",
-   "club": "Nivå-Kokkedal 4",
-   "date": "2026-12-05",
-   "time": "17:00",
-   "opponent": "Slangerup/Frederiksværk 3",
-   "home": true,
-   "listedHome": true,
-   "venue": "NKK-Hallen 1-4",
-   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18958,1,10,,509870,1153,",
-   "result": "0-11",
-   "outcome": "T",
-   "walkover": "Afb."
-  },
-  {
    "team": "Serie 1",
    "club": "Nivå-Kokkedal 2",
    "date": "2026-12-05",
@@ -204,6 +190,20 @@
    "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18928,1,10,,509612,1153,",
    "result": "0-13",
    "outcome": "T",
+   "walkover": ""
+  },
+  {
+   "team": "Danmarksserien",
+   "club": "Nivå-Kokkedal",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "opponent": "Holte 2",
+   "home": true,
+   "listedHome": true,
+   "venue": "NKK-Hallen 1-4",
+   "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,18858,1,1,,507829,1153,",
+   "result": "12-1",
+   "outcome": "V",
    "walkover": ""
   }
  ]
