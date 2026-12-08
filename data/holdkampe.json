@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:42:25+00:00",
+  "updated": "2026-12-08T05:15:31+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -7646,11 +7646,11 @@
           "team": "Hillerød 4",
           "teamID": "122508",
           "isUs": false,
-          "played": "5",
-          "won": "4",
-          "score": "46-19",
-          "sets": "97-49",
-          "points": "13"
+          "played": "6",
+          "won": "5",
+          "score": "56-22",
+          "sets": "118-57",
+          "points": "16"
         },
         {
           "pos": "3",
@@ -7701,10 +7701,10 @@
           "team": "Team Nordkysten",
           "teamID": "122504",
           "isUs": false,
-          "played": "5",
+          "played": "6",
           "won": "1",
-          "score": "25-40",
-          "sets": "62-89",
+          "score": "28-50",
+          "sets": "70-110",
           "points": "3"
         },
         {
@@ -10719,14 +10719,25 @@
           "team": "Jernløse 2",
           "teamID": "122497",
           "isUs": false,
-          "played": "4",
+          "played": "5",
           "won": "4",
-          "score": "41-11",
-          "sets": "85-38",
+          "score": "44-21",
+          "sets": "94-58",
           "points": "12"
         },
         {
           "pos": "2",
+          "team": "Karlslunde 2",
+          "teamID": "122501",
+          "isUs": false,
+          "played": "5",
+          "won": "4",
+          "score": "43-22",
+          "sets": "91-56",
+          "points": "12"
+        },
+        {
+          "pos": "3",
           "team": "Tune",
           "teamID": "122495",
           "isUs": false,
@@ -10737,7 +10748,7 @@
           "points": "12"
         },
         {
-          "pos": "3",
+          "pos": "4",
           "team": "Køge 2",
           "teamID": "122498",
           "isUs": false,
@@ -10745,17 +10756,6 @@
           "won": "4",
           "score": "35-30",
           "sets": "77-66",
-          "points": "9"
-        },
-        {
-          "pos": "4",
-          "team": "Karlslunde 2",
-          "teamID": "122501",
-          "isUs": false,
-          "played": "4",
-          "won": "3",
-          "score": "33-19",
-          "sets": "71-47",
           "points": "9"
         },
         {
@@ -19959,8 +19959,8 @@
         },
         {
           "pos": "1",
-          "team": "Ukendt modstander 2",
-          "teamID": "122577",
+          "team": "Ukendt modstander 1",
+          "teamID": "122568",
           "isUs": false,
           "played": "0",
           "won": "0",
@@ -19970,8 +19970,8 @@
         },
         {
           "pos": "1",
-          "team": "Ukendt modstander 1",
-          "teamID": "122568",
+          "team": "Ukendt modstander 2",
+          "teamID": "122577",
           "isUs": false,
           "played": "0",
           "won": "0",
