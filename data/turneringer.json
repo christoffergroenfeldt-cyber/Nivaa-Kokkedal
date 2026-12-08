@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:02:40+00:00",
+ "updated": "2026-12-08T16:51:15+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -16998,9 +16998,11 @@
   {
    "id": "115811",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115811,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#115811"
    },
    "entryOpen": true,
@@ -17666,9 +17668,11 @@
   {
    "id": "117626",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117626,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#117626"
    },
    "entryOpen": true,
@@ -19011,6 +19015,75 @@
     "region": "Syddanmark",
     "min": 217,
     "roadKm": 336
+   }
+  },
+  {
+   "id": "123786",
+   "links": [
+    "invitation",
+    "tilmelding"
+   ],
+   "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#123786,",
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123786"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-01-30",
+   "end": "2027-01-30",
+   "week": "4",
+   "deadline": "2027-01-14",
+   "organiser": "Begynderturnering i Idom-Råsted",
+   "classes": [
+    {
+     "raw": "U09 D",
+     "ages": [
+      "U09"
+     ],
+     "levels": [
+      "D"
+     ],
+     "days": "lø 30"
+    },
+    {
+     "raw": "U11 D",
+     "ages": [
+      "U11"
+     ],
+     "levels": [
+      "D"
+     ],
+     "days": "lø 30"
+    },
+    {
+     "raw": "U13 D",
+     "ages": [
+      "U13"
+     ],
+     "levels": [
+      "D"
+     ],
+     "days": "lø 30"
+    },
+    {
+     "raw": "U15 D",
+     "ages": [
+      "U15"
+     ],
+     "levels": [
+      "D"
+     ],
+     "days": "lø 30"
+    }
+   ],
+   "place": {
+    "name": "Idom-Råsted",
+    "lat": 56.3383,
+    "lon": 8.4871,
+    "km": 253,
+    "region": "Midtjylland",
+    "min": 247,
+    "roadKm": 376
    }
   },
   {
@@ -23094,12 +23167,13 @@
      "days": "lø 13"
     },
     {
-     "raw": "U13 M",
+     "raw": "U13 M,A",
      "ages": [
       "U13"
      ],
      "levels": [
-      "M"
+      "M",
+      "A"
      ],
      "days": "lø 13-sø 14"
     },

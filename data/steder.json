@@ -272,6 +272,15 @@
   "min": 233,
   "roadKm": 338
  },
+ "Begynderturnering i Idom-Råsted": {
+  "sted": "Idom-Råsted",
+  "lat": 56.3383,
+  "lon": 8.4871,
+  "region": "Midtjylland",
+  "via": "nominatim",
+  "min": 247,
+  "roadKm": 376
+ },
  "Begynderturnering i Jernløse": {
   "sted": "Jernløse",
   "lat": 55.6589,
