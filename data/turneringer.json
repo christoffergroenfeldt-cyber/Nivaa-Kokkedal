@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:02:45+00:00",
+ "updated": "2026-12-09T19:04:55+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -18466,6 +18466,16 @@
       "D"
      ],
      "days": "lø 23"
+    },
+    {
+     "raw": "U09 C",
+     "ages": [
+      "U09"
+     ],
+     "levels": [
+      "C"
+     ],
+     "days": "lø 23-sø 24"
     }
    ],
    "place": {
@@ -21525,9 +21535,9 @@
    "organiser": "Drive",
    "classes": [
     {
-     "raw": "U11 B",
+     "raw": "U15 B",
      "ages": [
-      "U11"
+      "U15"
      ],
      "levels": [
       "B"
@@ -21555,9 +21565,9 @@
      "days": "lø 27-sø 28"
     },
     {
-     "raw": "U15 B",
+     "raw": "U11 B",
      "ages": [
-      "U15"
+      "U11"
      ],
      "levels": [
       "B"
