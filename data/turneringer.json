@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:02:53+00:00",
+ "updated": "2026-12-10T20:03:02+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -14620,10 +14620,14 @@
   {
    "id": "117997",
    "links": [
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117997,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117997,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117997,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117997,-8"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -17313,9 +17317,11 @@
   {
    "id": "120904",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#120904,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#120904"
    },
    "entryOpen": true,
@@ -18987,9 +18993,11 @@
   {
    "id": "123613",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#123613,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123613"
    },
    "entryOpen": true,
@@ -21211,9 +21219,11 @@
   {
    "id": "123652",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://web.badminton.dk/upload/YGO27---Prospectus_Final.pdf",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123652"
    },
    "entryOpen": true,
@@ -21521,11 +21531,13 @@
   {
    "id": "119382",
    "links": [
+    "invitation",
     "program",
     "resultater",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119382,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119382,-8",
     "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119382,-8",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119382"

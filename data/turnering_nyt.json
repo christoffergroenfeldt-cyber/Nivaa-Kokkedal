@@ -914,6 +914,10 @@
   ],
   "119382": [
    {
+    "d": "2026-12-10",
+    "t": "Invitationen er lagt ud"
+   },
+   {
     "d": "2026-12-07",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
@@ -985,6 +989,30 @@
     "d": "2026-12-09",
     "t": "Invitationen er lagt ud"
    }
+  ],
+  "117997": [
+   {
+    "d": "2026-12-10",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
+  ],
+  "120904": [
+   {
+    "d": "2026-12-10",
+    "t": "Invitationen er lagt ud"
+   }
+  ],
+  "123613": [
+   {
+    "d": "2026-12-10",
+    "t": "Invitationen er lagt ud"
+   }
+  ],
+  "123652": [
+   {
+    "d": "2026-12-10",
+    "t": "Invitationen er lagt ud"
+   }
   ]
  },
  "alias": {
@@ -993,5 +1021,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-10T05:16:39+00:00"
+ "updated": "2026-12-10T20:16:53+00:00"
 }
