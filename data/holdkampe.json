@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T20:16:48+00:00",
+  "updated": "2026-12-10T21:13:23+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -20086,8 +20086,8 @@
         },
         {
           "pos": "1",
-          "team": "Nivå-Kokkedal 2",
-          "teamID": "122574",
+          "team": "Nivå-Kokkedal 3",
+          "teamID": "122565",
           "isUs": true,
           "played": "0",
           "won": "0",
@@ -20097,8 +20097,8 @@
         },
         {
           "pos": "1",
-          "team": "Nivå-Kokkedal 3",
-          "teamID": "122565",
+          "team": "Nivå-Kokkedal 2",
+          "teamID": "122574",
           "isUs": true,
           "played": "0",
           "won": "0",
