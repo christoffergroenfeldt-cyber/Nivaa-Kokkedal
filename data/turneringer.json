@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:03:06+00:00",
+ "updated": "2026-12-11T20:03:08+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -15829,17 +15829,19 @@
   {
    "id": "117353",
    "links": [
-    "invitation"
+    "invitation",
+    "tilmelding"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117353,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117353,",
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#117353"
    },
-   "entryOpen": false,
+   "entryOpen": true,
    "hasResults": false,
    "start": "2026-12-28",
    "end": "2026-12-30",
    "week": "53",
-   "deadline": "2026-12-10",
+   "deadline": "2026-12-13",
    "organiser": "Thorsager Rønde",
    "classes": [
     {
@@ -16416,7 +16418,7 @@
    "entryOpen": true,
    "hasResults": false,
    "start": "2027-01-09",
-   "end": "2027-01-10",
+   "end": "2027-01-09",
    "week": "1",
    "deadline": "2026-12-24",
    "organiser": "Gug",
@@ -16429,7 +16431,7 @@
      "levels": [
       "D"
      ],
-     "days": "lø 09-sø 10"
+     "days": "lø 09"
     },
     {
      "raw": "U11 C,D",
@@ -16440,7 +16442,7 @@
       "C",
       "D"
      ],
-     "days": "lø 09-sø 10"
+     "days": "lø 09"
     },
     {
      "raw": "U13 A,B,C,D",
@@ -16453,7 +16455,7 @@
       "C",
       "D"
      ],
-     "days": "lø 09-sø 10"
+     "days": "lø 09"
     }
    ],
    "place": {
@@ -17524,11 +17526,12 @@
    "organiser": "Brønderslev",
    "classes": [
     {
-     "raw": "U09 D",
+     "raw": "U09 C,D",
      "ages": [
       "U09"
      ],
      "levels": [
+      "C",
       "D"
      ],
      "days": "lø 23"
@@ -17700,9 +17703,13 @@
   {
    "id": "116917",
    "links": [
+    "program",
+    "resultater",
     "tilmelding"
    ],
    "urls": {
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116917,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116917,-8",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#116917"
    },
    "entryOpen": true,
@@ -18439,11 +18446,12 @@
    "organiser": "Ølstykke",
    "classes": [
     {
-     "raw": "U09 D",
+     "raw": "U09 C,D",
      "ages": [
       "U09"
      ],
      "levels": [
+      "C",
       "D"
      ],
      "days": "lø 23"
@@ -18458,16 +18466,6 @@
       "D"
      ],
      "days": "lø 23"
-    },
-    {
-     "raw": "U09 C",
-     "ages": [
-      "U09"
-     ],
-     "levels": [
-      "C"
-     ],
-     "days": "lø 23-sø 24"
     }
    ],
    "place": {
@@ -22831,11 +22829,12 @@
    "organiser": "Bjergby-Mygdal",
    "classes": [
     {
-     "raw": "U09 D",
+     "raw": "U09 C,D",
      "ages": [
       "U09"
      ],
      "levels": [
+      "C",
       "D"
      ],
      "days": "lø 13"
@@ -30747,9 +30746,11 @@
   {
    "id": "116860",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116860,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#116860"
    },
    "entryOpen": true,
