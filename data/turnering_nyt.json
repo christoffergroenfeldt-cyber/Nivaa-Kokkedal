@@ -106,6 +106,10 @@
   ],
   "117606": [
    {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-19",
     "t": "Invitationen er lagt ud"
    },
@@ -292,6 +296,10 @@
   ],
   "115694": [
    {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-20",
     "t": "Invitationen er lagt ud"
    }
@@ -465,6 +473,10 @@
    }
   ],
   "118528": [
+   {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-11-25",
     "t": "Nye rækker: U13 D, U13 B,C"
@@ -992,6 +1004,10 @@
   ],
   "117997": [
    {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-10",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
@@ -1013,6 +1029,42 @@
     "d": "2026-12-10",
     "t": "Invitationen er lagt ud"
    }
+  ],
+  "116964": [
+   {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "116973": [
+   {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "119789": [
+   {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "119380": [
+   {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "118651": [
+   {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "119790": [
+   {
+    "d": "2026-12-11",
+    "t": "Deltagerlisten er offentliggjort"
+   }
   ]
  },
  "alias": {
@@ -1021,5 +1073,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-10T21:13:27+00:00"
+ "updated": "2026-12-11T05:17:33+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T21:13:23+00:00",
+  "updated": "2026-12-11T05:17:28+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -6456,25 +6456,25 @@
       "standing": [
         {
           "pos": "1",
-          "team": "Frederikssund/Jyllinge",
-          "teamID": "124272",
-          "isUs": false,
-          "played": "2",
-          "won": "2",
-          "score": "13-9",
-          "sets": "28-22",
-          "points": "5"
-        },
-        {
-          "pos": "2",
           "team": "Greve",
           "teamID": "124269",
           "isUs": false,
-          "played": "2",
+          "played": "3",
+          "won": "3",
+          "score": "20-13",
+          "sets": "41-30",
+          "points": "7"
+        },
+        {
+          "pos": "2",
+          "team": "Frederikssund/Jyllinge",
+          "teamID": "124272",
+          "isUs": false,
+          "played": "3",
           "won": "2",
-          "score": "12-10",
-          "sets": "24-22",
-          "points": "4"
+          "score": "16-17",
+          "sets": "36-39",
+          "points": "5"
         },
         {
           "pos": "3",
@@ -20086,8 +20086,8 @@
         },
         {
           "pos": "1",
-          "team": "Nivå-Kokkedal 3",
-          "teamID": "122565",
+          "team": "Nivå-Kokkedal 2",
+          "teamID": "122574",
           "isUs": true,
           "played": "0",
           "won": "0",
@@ -20097,8 +20097,8 @@
         },
         {
           "pos": "1",
-          "team": "Nivå-Kokkedal 2",
-          "teamID": "122574",
+          "team": "Nivå-Kokkedal 3",
+          "teamID": "122565",
           "isUs": true,
           "played": "0",
           "won": "0",
@@ -20185,8 +20185,8 @@
         },
         {
           "pos": "1",
-          "team": "Ukendt modstander 1",
-          "teamID": "122568",
+          "team": "Ukendt modstander 2",
+          "teamID": "122577",
           "isUs": false,
           "played": "0",
           "won": "0",
@@ -20196,8 +20196,8 @@
         },
         {
           "pos": "1",
-          "team": "Ukendt modstander 2",
-          "teamID": "122577",
+          "team": "Ukendt modstander 1",
+          "teamID": "122568",
           "isUs": false,
           "played": "0",
           "won": "0",
