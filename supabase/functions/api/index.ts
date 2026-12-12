@@ -11,7 +11,7 @@ import {
 } from "./db.ts";
 import { mailLeft, sendMail, smtpOn } from "./mail.ts";
 
-const SCRIPT_VERSION = '2026-11-29.4';   // vises af ?action=version
+const SCRIPT_VERSION = '2026-12-12.1';   // vises af ?action=version
 const CLUB = env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
 const SHORT = env('CLUB_SHORT', 'NKB');
 const APP_URL = env('APP_URL').replace(/\/?$/, '/');
@@ -1078,14 +1078,113 @@ async function taskSign_(b) {
   const t = a.tasks.filter((x) => x.id === tid)[0];
   if (!t) return { ok: false, error: 'Opgaven findes ikke' };
   if (a.end < localNow_()) return { ok: false, error: 'Aktiviteten er slut' };
-  const em = ses.email.toLowerCase();
-  return withLock(async () => {
-    const l = (await signups_())[aid + '|' + tid] || [], has = l.some((x) => x.email === em);
-    if (b.on && !has && t.need && l.length >= t.need) return { ok: false, error: 'Opgaven er fuld' };
-    if (!!b.on !== has) await append('Opgavetilmeldinger', [new Date(), aid, tid, em, ses.playerId, ses.playerName, b.on ? 'ja' : 'nej']);
+  const me = ses.email.toLowerCase();
+  // Administrator sætter en anden på (eller tager en af) opgaven: b.who = {u: spiller-id} | {c: conventus-id} | {x: navn} | {rm: 1, p, n}
+  let who = null;
+  if (b.who) {
+    if (!admin) return { ok: false, error: 'Kun administrator' };
+    if (!b.who.rm) { who = await taskWho_(b.who); if (!who) return { ok: false, error: 'Personen findes ikke' }; }
+  }
+  let changed = false;
+  const res = await withLock(async () => {
+    const l = (await signups_())[aid + '|' + tid] || [];
+    if (b.who && b.who.rm) {   // fjern: find personen på listen ud fra spiller-id + navn
+      const hit = l.filter((x) => x.p === clean_(b.who.p, 60) && x.n === clean_(b.who.n, 80))[0];
+      if (!hit) return { ok: false, error: 'Personen er ikke på opgaven' };
+      who = { key: hit.email, p: hit.p, n: hit.n, emails: /@/.test(hit.email) ? [hit.email] : [], mail: '' };
+    }
+    const em = who ? who.key : me, on = who ? !b.who.rm : !!b.on, has = l.some((x) => x.email === em);
+    if (on && !has && t.need && l.length >= t.need) return { ok: false, error: 'Opgaven er fuld' };
+    if (on && has && who) return { ok: false, error: who.n + ' er allerede på opgaven' };
+    if (on !== has) { await append('Opgavetilmeldinger', [new Date(), aid, tid, em, who ? who.p : ses.playerId, who ? who.n : ses.playerName, on ? 'ja' : 'nej']); changed = true; }
     const now = (await signups_())[aid + '|' + tid] || [];
-    return { ok: true, task: { id: t.id, title: t.title, need: t.need, from: t.from || '', to: t.to || '', n: now.length, mine: !!b.on, who: now.map((x) => ({ p: x.p, n: x.n })) } };
+    return { ok: true, task: { id: t.id, title: t.title, need: t.need, from: t.from || '', to: t.to || '', n: now.length, mine: now.some((x) => x.email === me), who: now.map((x) => ({ p: x.p, n: x.n })) } };
   });
+  if (res.ok && who && changed) {   // besked til personen — push + indbakke, ellers mail
+    try { res.notified = await taskNotify_(who, a, t, !b.who.rm); } catch (e) { console.error('taskNotify', e); res.notified = ''; }
+  }
+  return res;
+}
+// Hvem administratoren vil sætte på en opgave. key = det, tilmeldingen gemmes under (e-mail for appens brugere,
+// så de selv kan se og melde fra; c:<id> for medlemmer uden appen; x:<navn> for andre). emails = hvem der får push/indbakke.
+async function taskWho_(w) {
+  if (w.u) {
+    const id = clean_(w.u, 60), rows = (await data('Spillere')).filter((r) => String(r[0]) === id && em_(r[2]));
+    if (!rows.length) return null;
+    const emails = [...new Set(rows.map((r) => em_(r[2])))];
+    return { key: emails[0], p: id, n: String(rows[0][1]), emails, mail: '' };
+  }
+  if (w.c) {
+    if (!convOn_()) return null;
+    const cid = clean_(w.c, 40), r = (await data('Conventus')).filter((x) => String(x[0]) === cid)[0];
+    if (!r) return null;
+    const mail = em_(String(r[5] || '').split(/[;, ]+/)[0]);
+    const app = mail && (await data('Spillere')).some((x) => em_(x[2]) === mail);
+    return { key: 'c:' + cid, p: 'c:' + cid, n: String(r[1]), emails: app ? [mail] : [], mail: app ? '' : mail };
+  }
+  const n = clean_(w.x, 80);
+  if (!n) return null;
+  return { key: 'x:' + fold_(n).slice(0, 60), p: '', n, emails: [], mail: '' };
+}
+function taskWhen_(a, t) {
+  const DAYS = ['søn', 'man', 'tir', 'ons', 'tor', 'fre', 'lør'], s = t.from || a.start;
+  const d = new Date(s.slice(0, 10) + 'T12:00:00Z');
+  return DAYS[d.getUTCDay()] + ' ' + Number(s.slice(8, 10)) + '/' + Number(s.slice(5, 7)) + (s.slice(11, 16) && s.slice(11, 16) !== '00:00' ? ' kl. ' + s.slice(11, 16) : '');
+}
+async function taskNotify_(who, a, t, on) {
+  const title = on ? 'Du er sat på en opgave' : 'Du er taget af en opgave';
+  const txt = t.title + ' · ' + a.name + ' · ' + taskWhen_(a, t);
+  const url = APP_URL + '#/aktivitet/' + a.id, out = [];
+  if (who.emails.length) {
+    const want = {}; who.emails.forEach((e) => { want[e] = 1; });
+    const jobs = (await pushTargets_(async (em) => !!want[em])).map((r) => [new Date(), r.endpoint, r.p256dh, r.auth, clean_(title, 80), clean_(txt, 140), url, 'o:' + a.id]);
+    await queuePush_(jobs);   // lægger også beskeden i indbakken for dem med push
+    const pushed = {}; if (jobs.length) (await data('Push')).forEach((r) => { if (want[em_(r[0])]) pushed[em_(r[0])] = 1; });
+    const rest = who.emails.filter((e) => !pushed[e]);
+    await inboxAdd_(rest.map((e) => [e, title, txt, url, 'o:' + a.id]));
+    out.push(jobs.length ? 'push' : 'indbakke');
+    if (on) for (const e of rest) { if (await mailOn_(e)) { try { await sendMail({ to: e, subject: SHORT + ': ' + title + ' — ' + t.title, body: taskMailBody_(who.n, a, t, url) }); out.push('mail'); } catch { /* kvote */ } } }
+  } else if (on && who.mail) {
+    try { await sendMail({ to: who.mail, subject: SHORT + ': ' + who.n.split(' ')[0] + ' er sat på en opgave — ' + t.title, body: taskMailBody_(who.n, a, t, url) }); out.push('mail'); } catch { /* kvote */ }
+  }
+  return out.join('+');
+}
+function taskMailBody_(name, a, t, url) {
+  return 'Hej\n\n' + name + ' er af en administrator sat på opgaven "' + t.title + '" til ' + a.name + ' (' + taskWhen_(a, t) + ').\n\n' +
+    'Se aktiviteten og hvem der ellers hjælper i ' + SHORT + '-appen: ' + url + '\n\nKan du alligevel ikke, så giv klubben besked.\n\nVenlig hilsen\n' + CLUB;
+}
+
+// ---------- Indbakke: tidligere notifikationer pr. person (kun klubber med tabellen indbakke — i dag HØBK) ----------
+// queuePush_ lægger hver push-besked her for ejeren af telefonen; brugeren ser dem under Min side → Notifikationer og kan slette dem.
+const inboxOn_ = () => CLUB_ID === 'hoebk' || env('INBOX') === 'true';
+async function inboxAdd_(rows) {   // [email, titel, tekst, url, tag]
+  if (!inboxOn_() || !rows.length) return;
+  try { await appendMany('Indbakke', rows.map((r) => [new Date(), ...r])); } catch (e) { console.error('indbakke', e); }
+}
+async function inbox_(b) {
+  const ses = await session_(b.token);
+  if (!ses) return { ok: false, error: 'login', message: 'Log ind igen' };
+  if (!inboxOn_()) return { ok: true, items: [], off: true };
+  const T = sql(TABS['Indbakke'].t), em = em_(ses.email);
+  const rows = await sql`select rid, tidspunkt, titel, tekst, url from ${T} where email = ${em} order by rid desc limit 100`;
+  return { ok: true, items: rows.map((r) => ({ id: Number(r.rid), t: ts_(r.tidspunkt), title: String(r.titel || ''), text: String(r.tekst || ''), url: String(r.url || '') })) };
+}
+async function inboxDel_(b) {
+  const ses = await session_(b.token);
+  if (!ses) return { ok: false, error: 'login', message: 'Log ind igen' };
+  if (!inboxOn_()) return { ok: false, error: 'Ikke slået til' };
+  const T = sql(TABS['Indbakke'].t), em = em_(ses.email);
+  if (b.all) await sql`delete from ${T} where email = ${em}`;
+  else {
+    const ids = (Array.isArray(b.ids) ? b.ids : [b.id]).map((x) => parseInt(x, 10)).filter((x) => x > 0).slice(0, 200);
+    if (!ids.length) return { ok: false, error: 'Intet valgt' };
+    await sql`delete from ${T} where email = ${em} and rid in ${sql(ids)}`;
+  }
+  return { ok: true };
+}
+async function inboxCleanup_() {
+  if (!inboxOn_()) return;
+  await sql`delete from ${sql(TABS['Indbakke'].t)} where tidspunkt < now() - interval '90 days'`;
 }
 
 // ---------- Samkørsel ----------
@@ -1238,6 +1337,14 @@ async function pushTargets_(want) {
 async function queuePush_(rows) {
   if (!rows || !rows.length) return;
   await withLock(() => appendMany('PushKø', rows));
+  if (inboxOn_()) {   // samme besked i indbakken — én gang pr. person, også når de har flere telefoner
+    try {
+      const by = {}, seen = {}, box = [];
+      (await data('Push')).forEach((r) => { by[String(r[2])] = em_(r[0]); });
+      rows.forEach((r) => { const em = by[String(r[1])], k = em + '|' + r[4] + '|' + r[5]; if (!em || seen[k]) return; seen[k] = 1; box.push([em, r[4], r[5], r[6], r[7]]); });
+      await inboxAdd_(box);
+    } catch (e) { console.error('indbakke', e); }
+  }
   await setProp('PUSH_PENDING', '1');
   if (Date.now() - Number(await prop('PUSH_DISPATCHED') || 0) > 60000) {
     await setProp('PUSH_DISPATCHED', String(Date.now()));
@@ -1548,6 +1655,7 @@ async function tick_() {
   try { const iv = await inviteDrain_(); if (iv) res.push(iv); } catch (e) { console.error('invitationer', e); }
   try { const pv = await trialTick_(); if (pv) res.push(pv); } catch (e) { console.error('prøvespillere', e); }
   try { await attCleanup_(); } catch (e) { console.error('fremmøde', e); }
+  try { await inboxCleanup_(); } catch (e) { console.error('indbakke', e); }
   try { await healthAlert_(); } catch (e) { console.error('healthAlert', e); }
   try { await statCleanup(); } catch { /* ok */ }
   await setProp('LAST_TICK', now.toISOString());
@@ -2190,6 +2298,8 @@ async function route_(b) {
     case 'actSave': return actSave_(b);
     case 'actDel': return actDel_(b);
     case 'taskSign': return taskSign_(b);
+    case 'inbox': return inbox_(b);
+    case 'inboxDel': return inboxDel_(b);
     case 'rides': return rides_(b);
     case 'rideSet': return rideSet_(b);
     case 'rideTake': return rideTake_(b);
