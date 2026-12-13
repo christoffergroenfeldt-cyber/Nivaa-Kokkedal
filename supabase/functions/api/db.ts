@@ -68,6 +68,7 @@ const TABS0: Record<string, { t: string; cols: Col[] }> = {
   'Conventus grupper': { t: 'conventus_grupper', cols: c('gruppe_id,titel,type,aktivitet,aktiv,periode_fra,periode_til,pris,medlemmer:int,ledere:int,hentet:ts,afdeling,traeningshold,online,tilmeld_fra,tilmeld_til') },
   'Fremmøde': { t: 'fremmoede', cols: c('traening,dag,hold,conventus_id,navn,af,tidspunkt:ts') },
   Indbakke: { t: 'indbakke', cols: c('tidspunkt:ts,email,titel,tekst,url,tag') },
+  'Trænervagter': { t: 'traenervagter', cols: c('noegle,emails,note,af,tidspunkt:ts') },
   'Prøvespillere': { t: 'proevespillere', cols: c('id,oprettet:ts,navn,email,hold,traeninger,sidst:ts,mail,mail_tid:ts,fejl,af,medlem:ts') },
 };
 export const TABS: Record<string, { t: string; cols: Col[] }> = {};

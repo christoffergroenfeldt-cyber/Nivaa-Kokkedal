@@ -11,7 +11,7 @@ import {
 } from "./db.ts";
 import { mailLeft, sendMail, smtpOn } from "./mail.ts";
 
-const SCRIPT_VERSION = '2026-12-12.1';   // vises af ?action=version
+const SCRIPT_VERSION = '2026-12-13.1';   // vises af ?action=version
 const CLUB = env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
 const SHORT = env('CLUB_SHORT', 'NKB');
 const APP_URL = env('APP_URL').replace(/\/?$/, '/');
@@ -1655,6 +1655,7 @@ async function tick_() {
   try { const iv = await inviteDrain_(); if (iv) res.push(iv); } catch (e) { console.error('invitationer', e); }
   try { const pv = await trialTick_(); if (pv) res.push(pv); } catch (e) { console.error('prøvespillere', e); }
   try { await attCleanup_(); } catch (e) { console.error('fremmøde', e); }
+  try { await dutyCleanup_(); } catch (e) { console.error('trænerplan', e); }
   try { await inboxCleanup_(); } catch (e) { console.error('indbakke', e); }
   try { await healthAlert_(); } catch (e) { console.error('healthAlert', e); }
   try { await statCleanup(); } catch { /* ok */ }
@@ -1986,10 +1987,11 @@ async function rosterCtx_(b) {   // {ses, can(hold) → Conventus-grupper træne
   const admin = await isAdmin_(ses.email, ses.playerId), tr = trainerOf_(await data('Trænere'), ses.email);
   const crows = await data('Conventus'), grows = await data('Conventus grupper'), em = em_(ses.email), leads = [];
   crows.forEach((r) => { if (em && em_(r[5]) === em) rosterSplit_(r[3]).forEach((t) => { if (leads.indexOf(t) < 0) leads.push(t); }); });
-  if (!admin && !tr.groups.length && !leads.length) return { err: { ok: false, error: 'Kun for trænere' } };
+  const onPlan = await dutyHolds_(em);   // hold hvor personen står i trænerplanen (fast eller vikar)
+  if (!admin && !tr.groups.length && !leads.length && !onPlan.length) return { err: { ok: false, error: 'Kun for trænere' } };
   const can = (hold) => {
     const groups = rosterGroups_(hold, grows);
-    const byAdmin = admin || tr.groups.indexOf(hold) >= 0 || tr.groups.indexOf(hold.split('/')[0]) >= 0;
+    const byAdmin = admin || tr.groups.indexOf(hold) >= 0 || tr.groups.indexOf(hold.split('/')[0]) >= 0 || onPlan.indexOf(hold) >= 0;
     return byAdmin ? { groups, ok: true } : { groups: groups.filter((g) => leads.indexOf(g.title) >= 0), ok: groups.some((g) => leads.indexOf(g.title) >= 0) };
   };
   const members = (groups) => {
@@ -2066,6 +2068,89 @@ async function attStats_(b) {
 async function attCleanup_() {   // fremmøde gemmes i 400 dage
   if (!convOn_()) return;
   await sql`delete from ${sql(TABS['Fremmøde'].t)} where dag < ${cph(new Date(Date.now() - 400 * 86400000), false)}`;
+}
+// ---------- Trænerplan: hvem der træner hvilken træning ----------
+// Faste trænere pr. ugentlig træning ('f:<ugedag>:<gruppe>[:<hold>]') gentages hver uge. En enkelt dag kan ændres
+// (vikar ved ferie/sygdom) med træningens id ('t:<dato>:<gruppe>[:<hold>]') — dagens liste går forud for de faste.
+// Administratorer retter planen; alle indloggede kan se den (navne, ikke e-mails). Trænere i planen får adgang til holdets
+// liste og fremmøde (rosterCtx_). Nye/fjernede trænere får besked (push eller indbakke).
+const dutyFixedKey_ = (x) => { const v = clean_(x, 120); return /^f:[1-7]:[\w .æøåÆØÅ\/+:-]+$/.test(v) ? v : ''; };
+const dutySplit_ = (x) => String(x || '').split(';').map((e) => em_(e)).filter(String);
+function dutySlot_(eid) {   // t:2026-12-17:Ungdom:Øvede 1 → f:4:Ungdom:Øvede 1
+  const d = new Date(String(eid).slice(2, 12) + 'T12:00:00Z');
+  return 'f:' + (d.getUTCDay() || 7) + ':' + String(eid).slice(13);
+}
+const dutyHoldOf_ = (key) => { const p = String(key).replace(/^f:\d:/, '').replace(/^t:\d{4}-\d{2}-\d{2}:/, '').split(':'); return p[0] + (p[1] ? '/' + p.slice(1).join(':') : ''); };
+async function dutyHolds_(email) {   // hold hvor personen er fast træner, eller vikar fra 14 dage siden og frem
+  const em = em_(email), out = []; if (!em) return out;
+  let rows; try { rows = await data('Trænervagter'); } catch { return out; }
+  const oldest = cph(new Date(Date.now() - 14 * 86400000), false);
+  rows.forEach((r) => {
+    const k = String(r[0]); if (dutySplit_(r[1]).indexOf(em) < 0) return;
+    if (/^t:/.test(k) && k.slice(2, 12) < oldest) return;
+    const h = dutyHoldOf_(k); if (out.indexOf(h) < 0) out.push(h);
+  });
+  return out;
+}
+async function duty_(b) {
+  const ses = await session_(b.token);
+  if (!ses) return { ok: false, error: 'login' };
+  const admin = await isAdmin_(ses.email, ses.playerId), me = em_(ses.email), names = {};
+  (await data('Trænere')).forEach((r) => { const e = em_(r[0]); if (e) names[e] = String(r[1]) || e.split('@')[0]; });
+  const who = (list) => list.filter((e) => names[e]).map((e) => { const o: any = { n: names[e] }; if (e === me) o.me = true; if (admin) o.e = e; return o; });
+  const from = cph(new Date(Date.now() - 14 * 86400000), false), to = cph(new Date(Date.now() + 200 * 86400000), false), fixed = {}, days = {};
+  (await data('Trænervagter')).forEach((r) => {
+    const k = String(r[0]), list = dutySplit_(r[1]);
+    if (/^f:/.test(k)) fixed[k] = who(list);
+    else if (/^t:/.test(k) && k.slice(2, 12) >= from && k.slice(2, 12) <= to) days[k] = { list: who(list), note: String(r[2]), by: String(r[3]) };
+  });
+  return { ok: true, fixed, days, admin };
+}
+// {key, emails:[…], note?, label?, when?, reset?} — kun administratorer
+async function dutySet_(b) {
+  const ses = await session_(b.token);
+  if (!ses || !await isAdmin_(ses.email, ses.playerId)) return { ok: false, error: 'Kun administrator' };
+  const fixedKey = dutyFixedKey_(b.key), dayKey = fixedKey ? '' : trialEid_(b.key), key = fixedKey || dayKey;
+  if (!key) return { ok: false, error: 'Ukendt træning' };
+  if (dayKey && dayKey.slice(2, 12) < cph(new Date(Date.now() - 14 * 86400000), false)) return { ok: false, error: 'Træningen er for gammel' };
+  const names = {}; (await data('Trænere')).forEach((r) => { const e = em_(r[0]); if (e) names[e] = String(r[1]) || e.split('@')[0]; });
+  const emails = [];
+  (Array.isArray(b.emails) ? b.emails : []).slice(0, 12).forEach((e) => { e = em_(e); if (names[e] && emails.indexOf(e) < 0) emails.push(e); });
+  if ((Array.isArray(b.emails) ? b.emails.length : 0) > emails.length) return { ok: false, error: 'Kun personer der er udnævnt som trænere kan sættes på' };
+  const note = clean_(b.note, 140), reset = !!b.reset || (!!fixedKey && !emails.length);
+  const T = TABS['Trænervagter'].t;
+  const res = await withLock(async () => {
+    const rows = await data('Trænervagter'), get = (k) => { const r = rows.find((x) => String(x[0]) === k); return r ? dutySplit_(r[1]) : null; };
+    const fixedNow = get(dayKey ? dutySlot_(dayKey) : key) || [], before = dayKey ? (get(dayKey) || fixedNow) : fixedNow;
+    if (reset) await sql`delete from ${sql(T)} where noegle = ${key}`;
+    else await sql`insert into ${sql(T)} (noegle, emails, note, af, tidspunkt) values (${key}, ${emails.join(';')}, ${note}, ${clean_(ses.playerName || ses.email, 80)}, ${new Date()})
+      on conflict (noegle) do update set emails = excluded.emails, note = excluded.note, af = excluded.af, tidspunkt = excluded.tidspunkt`;
+    const after = reset ? (dayKey ? fixedNow : []) : emails;
+    return { before, after, fixedNow };
+  });
+  // Besked til dem der kommer på eller går af — for en dag kun hvis den ikke er overstået
+  const label = clean_(b.label, 80) || dutyHoldOf_(key).split('/').pop(), when = clean_(b.when, 60), out = [];
+  if (!dayKey || dayKey.slice(2, 12) >= cph(new Date(), false)) {
+    const added = res.after.filter((e) => res.before.indexOf(e) < 0), gone = res.before.filter((e) => res.after.indexOf(e) < 0);
+    const tag = 'd:' + key;
+    if (added.length) out.push(await dutyNotify_(added, dayKey ? (res.fixedNow.indexOf(added[0]) >= 0 ? 'Du træner igen' : 'Du er sat på som træner') : 'Du er fast træner',
+      label + (when ? ' · ' + when : '') + (dayKey && note ? ' · ' + note : ''), tag));
+    if (gone.length) out.push(await dutyNotify_(gone, dayKey ? 'Du er taget af en træning' : 'Du er ikke længere fast træner',
+      label + (when ? ' · ' + when : '') + (dayKey && note ? ' · ' + note : ''), tag));
+  }
+  return { ok: true, key, reset, notified: out.filter(String).join('+') };
+}
+async function dutyNotify_(emails, title, txt, tag) {
+  const want = {}; emails.forEach((e) => { want[e] = 1; });
+  const url = APP_URL + '#/fremmoede';
+  const jobs = (await pushTargets_(async (em) => !!want[em])).map((r) => [new Date(), r.endpoint, r.p256dh, r.auth, clean_(title, 80), clean_(txt, 140), url, tag]);
+  await queuePush_(jobs);   // lægger også beskeden i indbakken for dem med push
+  const pushed = {}; if (jobs.length) (await data('Push')).forEach((r) => { if (want[em_(r[0])]) pushed[em_(r[0])] = 1; });
+  await inboxAdd_(emails.filter((e) => !pushed[e]).map((e) => [e, title, txt, url, tag]));
+  return jobs.length ? 'push' : 'indbakke';
+}
+async function dutyCleanup_() {   // dagsændringer gemmes i 400 dage
+  await sql`delete from ${sql(TABS['Trænervagter'].t)} where noegle like 't:%' and substr(noegle, 3, 10) < ${cph(new Date(Date.now() - 400 * 86400000), false)}`;
 }
 function trialLink_(gid) {
   return 'https://www.conventus.dk/dataudv/www/new_tilmelding.php?foreningsid=' + encodeURIComponent(env('CONVENTUS_FORENING', '6493')) + (gid ? '&gruppe=' + encodeURIComponent(gid) : '');
@@ -2330,6 +2415,8 @@ async function route_(b) {
     case 'teamRoster': return teamRoster_(b);
     case 'attSet': return attSet_(b);
     case 'attStats': return attStats_(b);
+    case 'duty': return duty_(b);
+    case 'dutySet': return dutySet_(b);
     case 'export': return export_(b);
     case 'importTab': return importTab_(b);
     case 'importEnd': return importEnd_(b);
