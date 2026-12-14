@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:09:25+00:00",
+ "updated": "2026-12-14T20:03:19+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -2143,13 +2143,7 @@
     }
    ],
    "place": {
-    "name": "Aarhus",
-    "lat": 56.1496,
-    "lon": 10.2134,
-    "km": 144,
-    "region": "Midtjylland",
-    "min": null,
-    "roadKm": null
+    "unknown": true
    }
   },
   {
@@ -17682,11 +17676,13 @@
   {
    "id": "116917",
    "links": [
+    "invitation",
     "program",
     "resultater",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116917,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116917,-8",
     "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116917,-8",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#116917"
