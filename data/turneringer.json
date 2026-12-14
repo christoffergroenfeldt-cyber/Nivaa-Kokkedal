@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:03:19+00:00",
+ "updated": "2026-12-14T22:51:37+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -2143,7 +2143,13 @@
     }
    ],
    "place": {
-    "unknown": true
+    "name": "Aarhus",
+    "lat": 56.1496,
+    "lon": 10.2134,
+    "km": 144,
+    "region": "Midtjylland",
+    "min": null,
+    "roadKm": null
    }
   },
   {
