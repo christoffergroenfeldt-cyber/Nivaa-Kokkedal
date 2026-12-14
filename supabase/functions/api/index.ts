@@ -11,7 +11,7 @@ import {
 } from "./db.ts";
 import { mailLeft, sendMail, smtpOn } from "./mail.ts";
 
-const SCRIPT_VERSION = '2026-12-13.1';   // vises af ?action=version
+const SCRIPT_VERSION = '2026-12-14.1';   // vises af ?action=version
 const CLUB = env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
 const SHORT = env('CLUB_SHORT', 'NKB');
 const APP_URL = env('APP_URL').replace(/\/?$/, '/');
@@ -2072,7 +2072,7 @@ async function attCleanup_() {   // fremmøde gemmes i 400 dage
 // ---------- Trænerplan: hvem der træner hvilken træning ----------
 // Faste trænere pr. ugentlig træning ('f:<ugedag>:<gruppe>[:<hold>]') gentages hver uge. En enkelt dag kan ændres
 // (vikar ved ferie/sygdom) med træningens id ('t:<dato>:<gruppe>[:<hold>]') — dagens liste går forud for de faste.
-// Administratorer retter planen; alle indloggede kan se den (navne, ikke e-mails). Trænere i planen får adgang til holdets
+// Administratorer retter planen; alle kan se den, også uden login (kun navne — e-mails kun til administratorer). Trænere i planen får adgang til holdets
 // liste og fremmøde (rosterCtx_). Nye/fjernede trænere får besked (push eller indbakke).
 const dutyFixedKey_ = (x) => { const v = clean_(x, 120); return /^f:[1-7]:[\w .æøåÆØÅ\/+:-]+$/.test(v) ? v : ''; };
 const dutySplit_ = (x) => String(x || '').split(';').map((e) => em_(e)).filter(String);
@@ -2093,11 +2093,10 @@ async function dutyHolds_(email) {   // hold hvor personen er fast træner, elle
   return out;
 }
 async function duty_(b) {
-  const ses = await session_(b.token);
-  if (!ses) return { ok: false, error: 'login' };
-  const admin = await isAdmin_(ses.email, ses.playerId), me = em_(ses.email), names = {};
+  const ses = b.token ? await session_(b.token) : null;   // uden login: kun navne
+  const admin = !!ses && await isAdmin_(ses.email, ses.playerId), me = ses ? em_(ses.email) : '', names = {};
   (await data('Trænere')).forEach((r) => { const e = em_(r[0]); if (e) names[e] = String(r[1]) || e.split('@')[0]; });
-  const who = (list) => list.filter((e) => names[e]).map((e) => { const o: any = { n: names[e] }; if (e === me) o.me = true; if (admin) o.e = e; return o; });
+  const who = (list) => list.filter((e) => names[e]).map((e) => { const o: any = { n: names[e] }; if (me && e === me) o.me = true; if (admin) o.e = e; return o; });
   const from = cph(new Date(Date.now() - 14 * 86400000), false), to = cph(new Date(Date.now() + 200 * 86400000), false), fixed = {}, days = {};
   (await data('Trænervagter')).forEach((r) => {
     const k = String(r[0]), list = dutySplit_(r[1]);
