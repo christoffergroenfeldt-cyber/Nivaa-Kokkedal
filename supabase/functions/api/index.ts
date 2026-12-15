@@ -11,7 +11,7 @@ import {
 } from "./db.ts";
 import { mailLeft, sendMail, smtpOn } from "./mail.ts";
 
-const SCRIPT_VERSION = '2026-12-14.1';   // vises af ?action=version
+const SCRIPT_VERSION = '2026-12-15.1';   // vises af ?action=version
 const CLUB = env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
 const SHORT = env('CLUB_SHORT', 'NKB');
 const APP_URL = env('APP_URL').replace(/\/?$/, '/');
@@ -664,7 +664,29 @@ function cleanKids_(l) {
   return (l || []).slice(0, 8).map((k) => ({ id: clean_(k && k.id, 40), name: clean_(k && k.name, 80) }))
     .filter((k) => { if (!k.id || !k.name || /^p:/.test(k.id) || seen[k.id]) return false; seen[k.id] = 1; return true; });
 }
-async function kids_(email) { const em = em_(email); return (await data('Forældre')).filter((r) => em_(r[0]) === em).map((r) => ({ id: String(r[3]), name: String(r[4]) })); }
+async function kids_(email) {
+  const em = em_(email), kids = (await data('Forældre')).filter((r) => em_(r[0]) === em).map((r) => ({ id: String(r[3]), name: String(r[4]) }));
+  try { await kidConvGroups_(kids); } catch (e) { console.error('kids conventus', e); }
+  return kids;
+}
+// Barnets træningshold i Conventus (titlerne på holdene med traeningshold = ja), fundet på navnet: fuldt navn, ellers fornavn + efternavn
+// hvis det er entydigt. groups mangler, når barnet ikke findes — så viser appen barnet på al ungdomstræning som før.
+async function kidConvGroups_(kids) {
+  if (!kids.length || !convOn_()) return;
+  const training = {}; (await data('Conventus grupper')).forEach((r) => { if (String(r[12]) === 'ja' && String(r[4]) !== 'false') training[String(r[1]).trim()] = 1; });
+  const rows = await data('Conventus'), byFull = {}, byFL = {};
+  rows.forEach((r) => {
+    const w = fold_(r[1]).split(' ').filter(String); if (!w.length) return;
+    (byFull[w.join(' ')] = byFull[w.join(' ')] || []).push(r);
+    const fl = w[0] + ' ' + w[w.length - 1]; (byFL[fl] = byFL[fl] || []).push(r);
+  });
+  kids.forEach((k) => {
+    const w = fold_(k.name).split(' ').filter(String); if (!w.length) return;
+    let hit = byFull[w.join(' ')]; if (!hit || hit.length !== 1) hit = byFL[w[0] + ' ' + w[w.length - 1]];
+    if (!hit || hit.length !== 1) return;
+    (k as any).groups = rosterSplit_(hit[0][2]).filter((t) => training[t]);
+  });
+}
 async function setKids_(email, pid, pname, kids) {
   const em = em_(email);
   await withLock(async () => {
