@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:02:59+00:00",
+ "updated": "2026-12-15T20:03:04+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -16742,10 +16742,14 @@
    "id": "118989",
    "links": [
     "invitation",
+    "program",
+    "resultater",
     "tilmelding"
    ],
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118989,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118989,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118989,-8",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#118989"
    },
    "entryOpen": true,
@@ -21214,6 +21218,43 @@
    }
   },
   {
+   "id": "119985",
+   "links": [
+    "tilmelding"
+   ],
+   "urls": {
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119985"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-02-25",
+   "end": "2027-02-28",
+   "week": "8",
+   "deadline": "2027-02-11",
+   "organiser": "8 nations i Brøndby Hallen",
+   "classes": [
+    {
+     "raw": "U15 E",
+     "ages": [
+      "U15"
+     ],
+     "levels": [
+      "E"
+     ],
+     "days": "to 25-sø 28"
+    }
+   ],
+   "place": {
+    "name": "Brøndby",
+    "lat": 55.6441,
+    "lon": 12.4217,
+    "km": 33,
+    "region": "Hovedstaden",
+    "min": 29,
+    "roadKm": 38
+   }
+  },
+  {
    "id": "115610",
    "links": [
     "tilmelding"
@@ -21300,43 +21341,6 @@
     "region": "Nordjylland",
     "min": 285,
     "roadKm": 443
-   }
-  },
-  {
-   "id": "119985",
-   "links": [
-    "tilmelding"
-   ],
-   "urls": {
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#119985"
-   },
-   "entryOpen": true,
-   "hasResults": false,
-   "start": "2027-02-27",
-   "end": "2027-02-28",
-   "week": "8",
-   "deadline": "2027-02-11",
-   "organiser": "8 nations i Brøndby Hallen",
-   "classes": [
-    {
-     "raw": "U15 E",
-     "ages": [
-      "U15"
-     ],
-     "levels": [
-      "E"
-     ],
-     "days": "lø 27-sø 28"
-    }
-   ],
-   "place": {
-    "name": "Brøndby",
-    "lat": 55.6441,
-    "lon": 12.4217,
-    "km": 33,
-    "region": "Hovedstaden",
-    "min": 29,
-    "roadKm": 38
    }
   },
   {
@@ -23004,9 +23008,13 @@
   {
    "id": "116923",
    "links": [
+    "program",
+    "resultater",
     "tilmelding"
    ],
    "urls": {
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116923,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116923,-8",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#116923"
    },
    "entryOpen": true,

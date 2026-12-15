@@ -936,6 +936,10 @@
   ],
   "118989": [
    {
+    "d": "2026-12-15",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   },
+   {
     "d": "2026-12-04",
     "t": "Invitationen er lagt ud"
    }
@@ -1185,6 +1189,18 @@
     "d": "2026-12-13",
     "t": "Invitationen er lagt ud"
    }
+  ],
+  "119985": [
+   {
+    "d": "2026-12-15",
+    "t": "Datoen er ændret til tor 25. feb–søn 28. feb (var lør 27. feb–søn 28. feb)"
+   }
+  ],
+  "116923": [
+   {
+    "d": "2026-12-15",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
   ]
  },
  "alias": {
@@ -1193,5 +1209,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-15T05:16:41+00:00"
+ "updated": "2026-12-15T20:17:01+00:00"
 }
