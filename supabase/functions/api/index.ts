@@ -11,7 +11,7 @@ import {
 } from "./db.ts";
 import { mailLeft, sendMail, smtpOn } from "./mail.ts";
 
-const SCRIPT_VERSION = '2026-12-15.1';   // vises af ?action=version
+const SCRIPT_VERSION = '2026-12-15.2';   // vises af ?action=version
 const CLUB = env('CLUB_NAME', 'Nivå Kokkedal Badmintonklub');
 const SHORT = env('CLUB_SHORT', 'NKB');
 const APP_URL = env('APP_URL').replace(/\/?$/, '/');
@@ -2173,6 +2173,85 @@ async function dutyNotify_(emails, title, txt, tag) {
 async function dutyCleanup_() {   // dagsændringer gemmes i 400 dage
   await sql`delete from ${sql(TABS['Trænervagter'].t)} where noegle like 't:%' and substr(noegle, 3, 10) < ${cph(new Date(Date.now() - 400 * 86400000), false)}`;
 }
+// ---------- Baneleje: ugeskema over banerne med ledige tider (15. dec 2026) ----------
+// Planen ligger som JSON i kv ('courts:plan'): {courts, conv, price, info, days: {'1'..'7': [{f:'HH:MM', t:'HH:MM', c:['' | tekst, …]}]}}.
+// c[i] = '' → ledig; ellers hvorfor banen er optaget ('Træning', 'Optaget', 'Lejet: navn' …) — kun administratorer ser teksten.
+// Skjult for alle andre end administratorer, indtil en administrator frigiver den ('courts:public' = '1').
+// Forespørgsler ('courts:req'): indloggede trykker "Book" → gemmes til administratorerne (og indbakke), og Conventus åbnes i appen.
+const COURT_T = /^([01]\d|2[0-3]):[0-5]\d$/;
+async function courtPlan_() { try { const v = await prop('courts:plan'); return v ? JSON.parse(v) : null; } catch { return null; } }
+async function courtReqs_() { try { const v = await prop('courts:req'); return v ? JSON.parse(v) : []; } catch { return []; } }
+function courtClean_(p) {
+  const n = Math.max(1, Math.min(16, Math.round(Number(p && p.courts) || 7))), days = {};
+  for (let wd = 1; wd <= 7; wd++) {
+    const list = (p && p.days && Array.isArray(p.days[wd]) ? p.days[wd] : []).slice(0, 40).map((s) => {
+      const f = clean_(s && s.f, 5), t = clean_(s && s.t, 5);
+      if (!COURT_T.test(f) || !COURT_T.test(t) || f >= t) return null;
+      const c = []; for (let i = 0; i < n; i++) c.push(clean_(s.c && s.c[i], 60));
+      return { f, t, c };
+    }).filter(Boolean).sort((a, b) => a.f.localeCompare(b.f));
+    if (list.length) days[wd] = list;
+  }
+  return { courts: n, conv: clean_(p && p.conv, 12).replace(/\D/g, ''), price: clean_(p && p.price, 200), info: clean_(p && p.info, 600), days };
+}
+async function courts_(b) {
+  const ses = b.token ? await session_(b.token) : null;
+  const admin = !!ses && await isAdmin_(ses.email, ses.playerId), pub = (await prop('courts:public')) === '1';
+  if (!pub && !admin) return { ok: true, hidden: true };
+  const plan = await courtPlan_(), out: any = { ok: true, public: pub, admin, forening: env('CONVENTUS_FORENING', '6493') };
+  if (plan) {
+    out.plan = admin ? plan : { ...plan, days: Object.fromEntries(Object.entries(plan.days || {}).map(([k, v]: any) => [k, v.map((s) => ({ f: s.f, t: s.t, c: s.c.map((x) => x ? 'Booket' : '') }))])) };
+    out.at = await prop('courts:at') || '';
+  }
+  if (admin) out.req = (await courtReqs_()).slice(-60).reverse();
+  else if (ses) out.mine = (await courtReqs_()).filter((r) => r.e === em_(ses.email)).map((r) => ({ id: r.id, wd: r.wd, f: r.f, t: r.t, c: r.c }));
+  return out;
+}
+async function courtSave_(b) {
+  const ses = await session_(b.token);
+  if (!ses || !await isAdmin_(ses.email, ses.playerId)) return { ok: false, error: 'Kun administrator' };
+  const plan = courtClean_(b.plan);
+  if (!Object.keys(plan.days).length) return { ok: false, error: 'Planen har ingen tider' };
+  await setProp('courts:plan', JSON.stringify(plan));
+  await setProp('courts:at', new Date().toISOString() + ' · ' + clean_(ses.playerName || ses.email, 60));
+  return { ok: true };
+}
+async function courtPublish_(b) {
+  const ses = await session_(b.token);
+  if (!ses || !await isAdmin_(ses.email, ses.playerId)) return { ok: false, error: 'Kun administrator' };
+  if (b.on && !await courtPlan_()) return { ok: false, error: 'Gem planen, før den frigives' };
+  await setProp('courts:public', b.on ? '1' : '0');
+  return { ok: true, public: !!b.on };
+}
+// {token, wd, f, t, c:[baner], note} — indlogget forespørgsel på en ledig tid; {token, del:id} fjerner (egen eller admin)
+async function courtAsk_(b) {
+  const ses = await session_(b.token);
+  if (!ses) return { ok: false, error: 'login', message: 'Log ind for at sende en forespørgsel' };
+  const admin = await isAdmin_(ses.email, ses.playerId), em = em_(ses.email);
+  if ((await prop('courts:public')) !== '1' && !admin) return { ok: false, error: 'Baneleje er ikke åbnet endnu' };
+  if (b.del) {
+    await withLock(async () => {
+      const list = (await courtReqs_()).filter((r) => !(r.id === String(b.del) && (admin || r.e === em)));
+      await setProp('courts:req', JSON.stringify(list));
+    });
+    return { ok: true };
+  }
+  const plan = await courtPlan_(), wd = Math.round(Number(b.wd)), slot = plan && plan.days && (plan.days[wd] || []).find((s) => s.f === b.f && s.t === b.t);
+  if (!slot) return { ok: false, error: 'Ukendt tid' };
+  const courts = (Array.isArray(b.c) ? b.c : []).map((x) => Math.round(Number(x))).filter((i, k, a) => i >= 1 && i <= plan.courts && a.indexOf(i) === k).slice(0, 4);
+  if (!courts.length) return { ok: false, error: 'Vælg en bane' };
+  if (courts.some((i) => slot.c[i - 1])) return { ok: false, error: 'Banen er ikke ledig længere' };
+  const r = { id: crypto.randomUUID().slice(0, 8), at: new Date().toISOString(), n: clean_(ses.playerName, 80), e: em, wd, f: slot.f, t: slot.t, c: courts, note: clean_(b.note, 200) };
+  await withLock(async () => {
+    const list = (await courtReqs_()).filter((x) => Date.now() - Date.parse(x.at) < 180 * 86400000);
+    if (list.filter((x) => x.e === em).length >= 5) throw new Error('Du har allerede 5 forespørgsler');
+    list.push(r); await setProp('courts:req', JSON.stringify(list.slice(-200)));
+  });
+  const DAYS = ['', 'mandag', 'tirsdag', 'onsdag', 'torsdag', 'fredag', 'lørdag', 'søndag'];
+  const txt = r.n + ': bane ' + courts.join(', ') + ' · ' + DAYS[wd] + ' ' + r.f + '–' + r.t + (r.note ? ' · ' + r.note : '');
+  try { await inboxAdd_((await adminEmails_()).map((e) => [e, 'Forespørgsel om baneleje', clean_(txt, 140), APP_URL + '#/baneleje', 'bl:' + r.id])); } catch (e) { console.error('baneleje', e); }
+  return { ok: true, id: r.id };
+}
 function trialLink_(gid) {
   return 'https://www.conventus.dk/dataudv/www/new_tilmelding.php?foreningsid=' + encodeURIComponent(env('CONVENTUS_FORENING', '6493')) + (gid ? '&gruppe=' + encodeURIComponent(gid) : '');
 }
@@ -2437,6 +2516,10 @@ async function route_(b) {
     case 'attSet': return attSet_(b);
     case 'attStats': return attStats_(b);
     case 'duty': return duty_(b);
+    case 'courts': return courts_(b);
+    case 'courtSave': return courtSave_(b);
+    case 'courtPublish': return courtPublish_(b);
+    case 'courtAsk': return courtAsk_(b).catch((e) => ({ ok: false, error: e.message }));
     case 'dutySet': return dutySet_(b);
     case 'export': return export_(b);
     case 'importTab': return importTab_(b);
