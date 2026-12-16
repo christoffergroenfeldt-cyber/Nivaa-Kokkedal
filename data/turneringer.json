@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:03:14+00:00",
+ "updated": "2026-12-16T16:04:54+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -15757,10 +15757,14 @@
   {
    "id": "117732",
    "links": [
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117732,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117732,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117732,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117732,-8"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -17706,18 +17710,6 @@
    "organiser": "Gladsaxe Søborg",
    "classes": [
     {
-     "raw": "U13 B,C,D",
-     "ages": [
-      "U13"
-     ],
-     "levels": [
-      "B",
-      "C",
-      "D"
-     ],
-     "days": "lø 23-sø 24"
-    },
-    {
      "raw": "U15 B,C,D",
      "ages": [
       "U15"
@@ -17727,7 +17719,19 @@
       "C",
       "D"
      ],
-     "days": "lø 23-sø 24"
+     "days": "lø 23"
+    },
+    {
+     "raw": "U13 B,C,D",
+     "ages": [
+      "U13"
+     ],
+     "levels": [
+      "B",
+      "C",
+      "D"
+     ],
+     "days": "sø 24"
     }
    ],
    "place": {
