@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:03:01+00:00",
+ "updated": "2026-12-17T05:03:06+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -13171,9 +13171,11 @@
   {
    "id": "123705",
    "links": [
+    "deltagere",
     "resultater"
    ],
    "urls": {
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/123705",
     "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#123705,"
    },
    "entryOpen": false,
@@ -15220,10 +15222,14 @@
   {
    "id": "115679",
    "links": [
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115679,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115679,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115679,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115679,-8"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -15604,10 +15610,14 @@
   {
    "id": "115769",
    "links": [
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115769,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115769,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115769,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115769,-8"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -15680,10 +15690,14 @@
   {
    "id": "115683",
    "links": [
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115683,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115683,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115683,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115683,-8"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -26703,7 +26717,7 @@
    "start": "2027-04-24",
    "end": "2027-04-25",
    "week": "16",
-   "deadline": "2027-04-08",
+   "deadline": "2027-03-25",
    "organiser": "VICTOR DMU Hold (TILMELDING I HOLDMODUL)",
    "classes": [
     {

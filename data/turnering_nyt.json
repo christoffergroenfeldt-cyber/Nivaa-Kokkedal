@@ -408,6 +408,10 @@
   ],
   "123705": [
    {
+    "d": "2026-12-17",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-10",
     "t": "Resultaterne er klar"
    },
@@ -1207,6 +1211,30 @@
     "d": "2026-12-16",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    }
+  ],
+  "115679": [
+   {
+    "d": "2026-12-17",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
+  ],
+  "115769": [
+   {
+    "d": "2026-12-17",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
+  ],
+  "115683": [
+   {
+    "d": "2026-12-17",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
+  ],
+  "119507": [
+   {
+    "d": "2026-12-17",
+    "t": "Tilmeldingsfristen er ændret til tor 25. mar (var tor 8. apr)"
+   }
   ]
  },
  "alias": {
@@ -1215,5 +1243,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-16T20:42:10+00:00"
+ "updated": "2026-12-17T05:17:38+00:00"
 }
