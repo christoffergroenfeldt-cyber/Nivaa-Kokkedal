@@ -1235,6 +1235,22 @@
     "d": "2026-12-17",
     "t": "Tilmeldingsfristen er ændret til tor 25. mar (var tor 8. apr)"
    }
+  ],
+  "117202": [
+   {
+    "d": "2026-12-17",
+    "t": "Invitationen er lagt ud"
+   },
+   {
+    "d": "2026-12-17",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
+  ],
+  "116066": [
+   {
+    "d": "2026-12-17",
+    "t": "Invitationen er lagt ud"
+   }
   ]
  },
  "alias": {
@@ -1243,5 +1259,5 @@
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656"
  },
- "updated": "2026-12-17T05:17:38+00:00"
+ "updated": "2026-12-17T12:02:02+00:00"
 }
