@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T00:00:22+00:00",
+ "updated": "2026-12-17T07:15:12+00:00",
  "scriptVersion": "2026-12-15.2",
  "latest": {
   "players": 21,
   "emails": 21,
   "loggedIn": 27,
   "active7": 2,
-  "active30": 15,
+  "active30": 14,
   "followers": 5,
   "teamFollows": 6,
   "tourFollows": 0,
@@ -567,7 +567,7 @@
    "emails": 21,
    "loggedIn": 27,
    "active7": 2,
-   "active30": 15,
+   "active30": 14,
    "followers": 5,
    "teamFollows": 6,
    "tourFollows": 0,
