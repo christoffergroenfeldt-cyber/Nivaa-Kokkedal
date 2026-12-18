@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:03:28+00:00",
+ "updated": "2026-12-18T11:27:36+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -19136,9 +19136,11 @@
   {
    "id": "118208",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118208,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#118208"
    },
    "entryOpen": true,
@@ -21468,6 +21470,73 @@
     "region": "Midtjylland",
     "min": 202,
     "roadKm": 293
+   }
+  },
+  {
+   "id": "123835",
+   "links": [
+    "tilmelding"
+   ],
+   "urls": {
+    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123835"
+   },
+   "entryOpen": true,
+   "hasResults": false,
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "week": "8",
+   "deadline": "2027-02-11",
+   "organiser": "Begynderturnering i Virklund",
+   "classes": [
+    {
+     "raw": "U09 D",
+     "ages": [
+      "U09"
+     ],
+     "levels": [
+      "D"
+     ],
+     "days": "lø 27"
+    },
+    {
+     "raw": "U11 D",
+     "ages": [
+      "U11"
+     ],
+     "levels": [
+      "D"
+     ],
+     "days": "lø 27"
+    },
+    {
+     "raw": "U13 D",
+     "ages": [
+      "U13"
+     ],
+     "levels": [
+      "D"
+     ],
+     "days": "lø 27"
+    },
+    {
+     "raw": "U15 D",
+     "ages": [
+      "U15"
+     ],
+     "levels": [
+      "D"
+     ],
+     "days": "lø 27"
+    }
+   ],
+   "place": {
+    "name": "Virklund",
+    "lat": 56.1301,
+    "lon": 9.5539,
+    "km": 184,
+    "region": "Midtjylland",
+    "min": 218,
+    "roadKm": 314
    }
   },
   {

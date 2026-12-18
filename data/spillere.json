@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:18:25+00:00",
+ "updated": "2026-12-18T11:42:16+00:00",
  "season": "2026",
  "clubRanking": [
   {
@@ -23,8 +23,8 @@
    "teams": [
     "U15 D"
    ],
-   "played": 11,
-   "won": 11,
+   "played": 8,
+   "won": 8,
    "winPct": 100,
    "pointsFor": 240,
    "avgPoints": 30.0,
@@ -65,8 +65,8 @@
    "teams": [
     "U15 D"
    ],
-   "played": 11,
-   "won": 11,
+   "played": 8,
+   "won": 8,
    "winPct": 100,
    "pointsFor": 253,
    "avgPoints": 31.6,
@@ -79,8 +79,8 @@
    "teams": [
     "U15 D"
    ],
-   "played": 10,
-   "won": 10,
+   "played": 7,
+   "won": 7,
    "winPct": 100,
    "pointsFor": 222,
    "avgPoints": 31.7,
@@ -107,9 +107,9 @@
    "teams": [
     "U15 D"
    ],
-   "played": 10,
-   "won": 9,
-   "winPct": 90,
+   "played": 7,
+   "won": 6,
+   "winPct": 86,
    "pointsFor": 237,
    "avgPoints": 33.9,
    "avgDiff": 11.9
@@ -6672,49 +6672,6 @@
      "date": "2026-11-15",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "4. DD",
-     "partner": [
-      "Sophia Thorborg Mørk"
-     ],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "3. DD",
-     "partner": [
-      "Sofie Visby Sandbæk"
-     ],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "2. DS",
-     "partner": [],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
      "opponentTeam": "Brøndby BK 2",
      "matchID": "514025",
      "discipline": "4. DD",
@@ -6899,8 +6856,8 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 10,
+   "played": 7,
+   "won": 7,
    "lost": 0,
    "winPct": 100,
    "pointsFor": 222,
@@ -6911,12 +6868,12 @@
    "setsLost": 1,
    "byDiscipline": {
     "DD": {
-     "played": 7,
-     "won": 7
+     "played": 5,
+     "won": 5
     },
     "DS": {
-     "played": 3,
-     "won": 3
+     "played": 2,
+     "won": 2
     }
    },
    "clubMember": true,
@@ -29059,49 +29016,6 @@
      "date": "2026-11-15",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "1. DD",
-     "partner": [
-      "Sofie Visby Sandbæk"
-     ],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "2. DD",
-     "partner": [
-      "Sophia Thorborg Mørk"
-     ],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "4. DS",
-     "partner": [],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
      "opponentTeam": "Brøndby BK 2",
      "matchID": "514025",
      "discipline": "1. DD",
@@ -29290,10 +29204,10 @@
      "walkover": ""
     }
    ],
-   "played": 10,
-   "won": 9,
+   "played": 7,
+   "won": 6,
    "lost": 1,
-   "winPct": 90,
+   "winPct": 86,
    "pointsFor": 237,
    "pointsAgainst": 154,
    "avgPoints": 33.9,
@@ -29302,12 +29216,12 @@
    "setsLost": 3,
    "byDiscipline": {
     "DD": {
-     "played": 7,
-     "won": 7
+     "played": 5,
+     "won": 5
     },
     "DS": {
-     "played": 3,
-     "won": 2
+     "played": 2,
+     "won": 1
     }
    },
    "clubMember": true,
@@ -29798,49 +29712,6 @@
      "date": "2026-11-15",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "1. DD",
-     "partner": [
-      "Selma Wind Kegel"
-     ],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "3. DD",
-     "partner": [
-      "Celine Z. Byrn"
-     ],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "1. DS",
-     "partner": [],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
      "opponentTeam": "Brøndby BK 2",
      "matchID": "514025",
      "discipline": "1. DD",
@@ -30049,8 +29920,8 @@
      "walkover": ""
     }
    ],
-   "played": 11,
-   "won": 11,
+   "played": 8,
+   "won": 8,
    "lost": 0,
    "winPct": 100,
    "pointsFor": 253,
@@ -30061,12 +29932,12 @@
    "setsLost": 1,
    "byDiscipline": {
     "DD": {
-     "played": 7,
-     "won": 7
+     "played": 5,
+     "won": 5
     },
     "DS": {
-     "played": 4,
-     "won": 4
+     "played": 3,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -30496,49 +30367,6 @@
      "date": "2026-11-15",
      "team": "U15 D",
      "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "4. DD",
-     "partner": [
-      "Celine Z. Byrn"
-     ],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "2. DD",
-     "partner": [
-      "Selma Wind Kegel"
-     ],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
-     "opponentTeam": "Charlottenlund 2",
-     "matchID": "514024",
-     "discipline": "3. DS",
-     "partner": [],
-     "opponents": [],
-     "sets": [],
-     "won": true,
-     "walkover": ""
-    },
-    {
-     "date": "2026-11-15",
-     "team": "U15 D",
-     "teamName": "Nivå-Kokkedal 4",
      "opponentTeam": "Brøndby BK 2",
      "matchID": "514025",
      "discipline": "4. DD",
@@ -30743,8 +30571,8 @@
      "walkover": ""
     }
    ],
-   "played": 11,
-   "won": 11,
+   "played": 8,
+   "won": 8,
    "lost": 0,
    "winPct": 100,
    "pointsFor": 240,
@@ -30755,12 +30583,12 @@
    "setsLost": 0,
    "byDiscipline": {
     "DD": {
-     "played": 7,
-     "won": 7
+     "played": 5,
+     "won": 5
     },
     "DS": {
-     "played": 4,
-     "won": 4
+     "played": 3,
+     "won": 3
     }
    },
    "clubMember": true,
@@ -33748,6 +33576,31 @@
       "placement": "6906"
      }
     ],
+    "license": "Ingen"
+   }
+  },
+  {
+   "id": "212380",
+   "name": "Ulrikke Juul Søeborg",
+   "teams": [],
+   "adult": false,
+   "games": [],
+   "played": 0,
+   "won": 0,
+   "lost": 0,
+   "winPct": 0,
+   "pointsFor": 0,
+   "pointsAgainst": 0,
+   "avgPoints": 0,
+   "avgDiff": 0,
+   "setsWon": 0,
+   "setsLost": 0,
+   "byDiscipline": {},
+   "clubMember": true,
+   "gender": "K",
+   "profile": {
+    "level": "",
+    "rankings": [],
     "license": "Ingen"
    }
   },

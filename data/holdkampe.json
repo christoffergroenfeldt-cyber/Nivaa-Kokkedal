@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:18:25+00:00",
+  "updated": "2026-12-18T11:42:16+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -18791,15 +18791,15 @@
           "points": "3"
         },
         {
-          "pos": "10",
+          "pos": "",
           "team": "Charlottenlund 2",
           "teamID": "124489",
           "isUs": false,
-          "played": "0",
-          "won": "0",
-          "score": "0-0",
-          "sets": "0-0",
-          "points": "0"
+          "played": "",
+          "won": "",
+          "score": "",
+          "sets": "",
+          "points": ""
         }
       ],
       "leagueGroupID": "19093",
@@ -19381,153 +19381,6 @@
         },
         {
           "date": "2026-11-15",
-          "time": "11:30",
-          "home": "Charlottenlund 2",
-          "away": "Nivå-Kokkedal 4",
-          "isHome": false,
-          "opponent": "Charlottenlund 2",
-          "organiser": "Charlottenlund",
-          "venue": "CBK-Hallen",
-          "result": "0-8",
-          "points": "0-4",
-          "outcome": "V",
-          "walkover": "Afb.",
-          "played": true,
-          "matchID": "514024",
-          "url": "https://badmintonplayer.dk/DBF/HoldTurnering/Stilling/#5,2026,19093,5,8,,514024,1153,",
-          "games": [
-            {
-              "discipline": "1. DD",
-              "home": [],
-              "away": [
-                {
-                  "id": "358875",
-                  "name": "Sofie Visby Sandbæk"
-                },
-                {
-                  "id": "360099",
-                  "name": "Selma Wind Kegel"
-                }
-              ],
-              "sets": [],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. DD",
-              "home": [],
-              "away": [
-                {
-                  "id": "358872",
-                  "name": "Celine Z. Byrn"
-                },
-                {
-                  "id": "357082",
-                  "name": "Sophia Thorborg Mørk"
-                }
-              ],
-              "sets": [],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. DD",
-              "home": [],
-              "away": [
-                {
-                  "id": "360099",
-                  "name": "Selma Wind Kegel"
-                },
-                {
-                  "id": "357082",
-                  "name": "Sophia Thorborg Mørk"
-                }
-              ],
-              "sets": [],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. DD",
-              "home": [],
-              "away": [
-                {
-                  "id": "358875",
-                  "name": "Sofie Visby Sandbæk"
-                },
-                {
-                  "id": "358872",
-                  "name": "Celine Z. Byrn"
-                }
-              ],
-              "sets": [],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "1. DS",
-              "home": [],
-              "away": [
-                {
-                  "id": "358875",
-                  "name": "Sofie Visby Sandbæk"
-                }
-              ],
-              "sets": [],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "2. DS",
-              "home": [],
-              "away": [
-                {
-                  "id": "358872",
-                  "name": "Celine Z. Byrn"
-                }
-              ],
-              "sets": [],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "3. DS",
-              "home": [],
-              "away": [
-                {
-                  "id": "357082",
-                  "name": "Sophia Thorborg Mørk"
-                }
-              ],
-              "sets": [],
-              "winner": "away",
-              "walkover": ""
-            },
-            {
-              "discipline": "4. DS",
-              "home": [],
-              "away": [
-                {
-                  "id": "360099",
-                  "name": "Selma Wind Kegel"
-                }
-              ],
-              "sets": [],
-              "winner": "away",
-              "walkover": ""
-            }
-          ],
-          "travel": {
-            "min": 23,
-            "km": 25,
-            "precision": "by",
-            "lat": 55.7553,
-            "lon": 12.5671,
-            "query": "CBK-Hallen, Charlottenlund"
-          }
-        },
-        {
-          "date": "2026-11-15",
           "time": "12:30",
           "home": "Brøndby BK 2",
           "away": "Nivå-Kokkedal 4",
@@ -19936,8 +19789,8 @@
         {
           "id": "358875",
           "name": "Sofie Visby Sandbæk",
-          "games": 11,
-          "won": 11,
+          "games": 8,
+          "won": 8,
           "disciplines": [
             "DD",
             "DS"
@@ -19947,8 +19800,8 @@
         {
           "id": "357082",
           "name": "Sophia Thorborg Mørk",
-          "games": 11,
-          "won": 11,
+          "games": 8,
+          "won": 8,
           "disciplines": [
             "DD",
             "DS"
@@ -19958,8 +19811,8 @@
         {
           "id": "358872",
           "name": "Celine Z. Byrn",
-          "games": 10,
-          "won": 10,
+          "games": 7,
+          "won": 7,
           "disciplines": [
             "DD",
             "DS"
@@ -19969,8 +19822,8 @@
         {
           "id": "360099",
           "name": "Selma Wind Kegel",
-          "games": 10,
-          "won": 9,
+          "games": 7,
+          "won": 6,
           "disciplines": [
             "DD",
             "DS"
