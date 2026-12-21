@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:03:35+00:00",
+ "updated": "2026-12-20T23:49:30+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -14487,16 +14487,14 @@
    "id": "117606",
    "links": [
     "deltagere",
-    "program",
     "resultater"
    ],
    "urls": {
-    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117606,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117606,-8",
-    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117606"
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117606",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117606,"
    },
    "entryOpen": false,
-   "hasResults": false,
+   "hasResults": true,
    "start": "2026-12-19",
    "end": "2026-12-20",
    "week": "51",
@@ -14550,16 +14548,14 @@
    "id": "119380",
    "links": [
     "deltagere",
-    "program",
     "resultater"
    ],
    "urls": {
-    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119380,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119380,-8",
-    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119380"
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119380",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119380,"
    },
    "entryOpen": false,
-   "hasResults": false,
+   "hasResults": true,
    "start": "2026-12-19",
    "end": "2026-12-20",
    "week": "51",
@@ -14594,16 +14590,14 @@
    "id": "117997",
    "links": [
     "deltagere",
-    "program",
     "resultater"
    ],
    "urls": {
-    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117997,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117997,-8",
-    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117997"
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117997",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117997,"
    },
    "entryOpen": false,
-   "hasResults": false,
+   "hasResults": true,
    "start": "2026-12-19",
    "end": "2026-12-20",
    "week": "51",
@@ -14733,16 +14727,14 @@
    "id": "119790",
    "links": [
     "deltagere",
-    "program",
     "resultater"
    ],
    "urls": {
-    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119790,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119790,-8",
-    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119790"
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/119790",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119790,"
    },
    "entryOpen": false,
-   "hasResults": false,
+   "hasResults": true,
    "start": "2026-12-19",
    "end": "2026-12-20",
    "week": "51",
@@ -14794,16 +14786,14 @@
    "id": "118528",
    "links": [
     "deltagere",
-    "program",
     "resultater"
    ],
    "urls": {
-    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118528,-8",
-    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118528,-8",
-    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118528"
+    "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118528",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118528,"
    },
    "entryOpen": false,
-   "hasResults": false,
+   "hasResults": true,
    "start": "2026-12-19",
    "end": "2026-12-20",
    "week": "51",
@@ -15367,10 +15357,14 @@
    "id": "118506",
    "links": [
     "deltagere",
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
     "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118506,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118506,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118506,-8",
     "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/118506"
    },
    "entryOpen": false,
@@ -17304,16 +17298,14 @@
    }
   },
   {
-   "id": "121354",
+   "id": "x1e68d9c654",
    "links": [
-    "invitation",
-    "tilmelding"
+    "invitation"
    ],
    "urls": {
-    "invitation": "https://web.badminton.dk/upload/Invitation---VICTOR-Swedish-Open-2027-hosted-by-PONG.pdf",
-    "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#121354"
+    "invitation": "https://web.badminton.dk/upload/Invitation---VICTOR-Swedish-Open-2027-hosted-by-PONG.pdf"
    },
-   "entryOpen": true,
+   "entryOpen": false,
    "hasResults": false,
    "start": "2027-01-21",
    "end": "2027-01-24",
