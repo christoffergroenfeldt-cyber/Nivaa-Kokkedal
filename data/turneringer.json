@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:03:20+00:00",
+ "updated": "2026-12-21T13:08:49+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -19869,9 +19869,11 @@
   {
    "id": "121535",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#121535,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#121535"
    },
    "entryOpen": true,
@@ -20628,9 +20630,11 @@
   {
    "id": "123651",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://web.badminton.dk/upload/Thailand-Master-2027_Final.pdf",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#123651"
    },
    "entryOpen": true,

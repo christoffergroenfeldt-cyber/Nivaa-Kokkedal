@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T05:18:01+00:00",
+  "updated": "2026-12-21T13:22:22+00:00",
   "season": "2026",
   "clubID": "1153",
   "source": "badmintonplayer.dk",
@@ -13544,10 +13544,10 @@
           "teamID": "122007",
           "isUs": false,
           "played": "6",
-          "won": "3",
-          "score": "37-41",
-          "sets": "89-96",
-          "points": "46"
+          "won": "2",
+          "score": "32-46",
+          "sets": "77-104",
+          "points": "38"
         },
         {
           "pos": "7",
@@ -13555,10 +13555,10 @@
           "teamID": "122003",
           "isUs": false,
           "played": "6",
-          "won": "1",
-          "score": "20-58",
-          "sets": "53-127",
-          "points": "23"
+          "won": "2",
+          "score": "25-53",
+          "sets": "61-115",
+          "points": "31"
         },
         {
           "pos": "8",
@@ -20038,8 +20038,8 @@
         },
         {
           "pos": "1",
-          "team": "Ukendt modstander 1",
-          "teamID": "122568",
+          "team": "Ukendt modstander 2",
+          "teamID": "122577",
           "isUs": false,
           "played": "0",
           "won": "0",
@@ -20049,8 +20049,8 @@
         },
         {
           "pos": "1",
-          "team": "Ukendt modstander 2",
-          "teamID": "122577",
+          "team": "Ukendt modstander 1",
+          "teamID": "122568",
           "isUs": false,
           "played": "0",
           "won": "0",
