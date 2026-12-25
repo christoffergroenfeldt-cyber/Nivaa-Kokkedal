@@ -468,6 +468,10 @@
   ],
   "117353": [
    {
+    "d": "2026-12-25",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   },
+   {
     "d": "2026-12-18",
     "t": "Tilmeldingsfristen er ændret til tor 10. dec (var tor 17. dec)"
    },
@@ -1432,7 +1436,8 @@
   "xddfcf04009": "121353",
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656",
-  "121354": "x1e68d9c654"
+  "121354": "x1e68d9c654",
+  "118106": "x668ab5d1c8"
  },
- "updated": "2026-12-24T20:15:40+00:00"
+ "updated": "2026-12-25T05:16:48+00:00"
 }
