@@ -862,12 +862,6 @@
     "t": "Invitationen er lagt ud"
    }
   ],
-  "123773": [
-   {
-    "d": "2026-12-03",
-    "t": "Ny turnering i kalenderen"
-   }
-  ],
   "119814": [
    {
     "d": "2026-12-03",
@@ -995,6 +989,10 @@
    }
   ],
   "123656": [
+   {
+    "d": "2026-12-28",
+    "t": "Resultaterne er klar"
+   },
    {
     "d": "2026-12-07",
     "t": "Deltagerlisten er offentliggjort"
@@ -1374,6 +1372,10 @@
   ],
   "115970": [
    {
+    "d": "2026-12-28",
+    "t": "Resultaterne er klar"
+   },
+   {
     "d": "2026-12-18",
     "t": "Deltagerlisten er offentliggjort"
    }
@@ -1439,6 +1441,18 @@
     "d": "2026-12-25",
     "t": "Invitationen er lagt ud"
    }
+  ],
+  "x1e6ada1a25": [
+   {
+    "d": "2026-12-03",
+    "t": "Ny turnering i kalenderen"
+   }
+  ],
+  "121354": [
+   {
+    "d": "2026-12-28",
+    "t": "Deltagerlisten er offentliggjort"
+   }
   ]
  },
  "alias": {
@@ -1446,8 +1460,10 @@
   "xddfcf04009": "121353",
   "x456c6b3ee4": "118959",
   "x3d9185f66b": "123656",
-  "121354": "x1e68d9c654",
-  "118106": "x668ab5d1c8"
+  "118106": "x668ab5d1c8",
+  "x1e68d9c654": "121354",
+  "121355": "xf0d97bd952",
+  "123773": "x1e6ada1a25"
  },
- "updated": "2026-12-27T12:08:56+00:00"
+ "updated": "2026-12-28T00:52:59+00:00"
 }
