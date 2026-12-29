@@ -1459,6 +1459,16 @@
     "d": "2026-12-29",
     "t": "Invitationen er lagt ud"
    }
+  ],
+  "115913": [
+   {
+    "d": "2026-12-29",
+    "t": "Navnet er ændret til Ejby Sjælland"
+   },
+   {
+    "d": "2026-12-29",
+    "t": "Invitationen er lagt ud"
+   }
   ]
  },
  "alias": {
@@ -1471,5 +1481,5 @@
   "121355": "xf0d97bd952",
   "123773": "x1e6ada1a25"
  },
- "updated": "2026-12-29T13:55:39+00:00"
+ "updated": "2026-12-29T20:16:14+00:00"
 }

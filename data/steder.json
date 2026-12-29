@@ -739,6 +739,15 @@
   "min": 147,
   "roadKm": 222
  },
+ "Ejby Sjælland": {
+  "sted": "Ejby Sjælland",
+  "lat": 55.6885,
+  "lon": 11.8506,
+  "region": "Sjælland",
+  "via": "nominatim",
+  "min": 60,
+  "roadKm": 78
+ },
  "Elitecenter Aarhus": {
   "sted": "Aarhus",
   "lat": 56.1496,

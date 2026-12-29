@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:40:07+00:00",
+ "updated": "2026-12-29T20:03:10+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -26523,9 +26523,11 @@
   {
    "id": "115913",
    "links": [
+    "invitation",
     "tilmelding"
    ],
    "urls": {
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115913,",
     "tilmelding": "https://www.badmintonplayer.dk/DBF/Turnering/TilmeldTurnering/#115913"
    },
    "entryOpen": true,
@@ -26534,7 +26536,7 @@
    "end": "2027-04-18",
    "week": "15",
    "deadline": "2027-04-01",
-   "organiser": "Ejby",
+   "organiser": "Ejby Sjælland",
    "classes": [
     {
      "raw": "SEN B,C,D",
@@ -26562,13 +26564,13 @@
     }
    ],
    "place": {
-    "name": "Ejby",
-    "lat": 55.4279,
-    "lon": 9.9305,
-    "km": 171,
-    "region": "Syddanmark",
-    "min": 147,
-    "roadKm": 222
+    "name": "Ejby Sjælland",
+    "lat": 55.6885,
+    "lon": 11.8506,
+    "km": 49,
+    "region": "Sjælland",
+    "min": 60,
+    "roadKm": 78
    }
   },
   {
