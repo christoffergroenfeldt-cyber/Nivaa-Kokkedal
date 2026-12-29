@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:03:06+00:00",
+ "updated": "2026-12-29T05:02:47+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -2143,7 +2143,13 @@
     }
    ],
    "place": {
-    "unknown": true
+    "name": "Aarhus",
+    "lat": 56.1496,
+    "lon": 10.2134,
+    "km": 144,
+    "region": "Midtjylland",
+    "min": null,
+    "roadKm": null
    }
   },
   {
@@ -6206,7 +6212,13 @@
     }
    ],
    "place": {
-    "unknown": true
+    "name": "Odense",
+    "lat": 55.3997,
+    "lon": 10.3852,
+    "km": 145,
+    "region": "Syddanmark",
+    "min": null,
+    "roadKm": null
    }
   },
   {
@@ -15418,12 +15430,10 @@
    "id": "117292",
    "links": [
     "deltagere",
-    "invitation",
     "program",
     "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117292,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117292,-8",
     "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117292,-8",
     "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117292"
@@ -15481,11 +15491,9 @@
    "id": "115970",
    "links": [
     "deltagere",
-    "invitation",
     "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115970,",
     "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115970",
     "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115970,"
    },
@@ -15669,12 +15677,10 @@
    "id": "115683",
    "links": [
     "deltagere",
-    "invitation",
     "program",
     "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115683,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115683,-8",
     "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115683,-8",
     "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115683"
@@ -15752,12 +15758,10 @@
    "id": "117732",
    "links": [
     "deltagere",
-    "invitation",
     "program",
     "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#117732,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117732,-8",
     "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#117732,-8",
     "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/117732"
@@ -16060,12 +16064,10 @@
    "id": "115863",
    "links": [
     "deltagere",
-    "invitation",
     "program",
     "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#115863,",
     "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115863,-8",
     "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#115863,-8",
     "deltagere": "https://www.badmintonplayer.dk/DBF/Turnering/DeltagerListe/115863"
