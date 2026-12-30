@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:57:20+00:00",
+ "updated": "2026-12-30T20:03:01+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -16775,42 +16775,6 @@
     "region": "Sjælland",
     "min": 61,
     "roadKm": 58
-   }
-  },
-  {
-   "id": "x668ab5d1c8",
-   "links": [],
-   "urls": {},
-   "entryOpen": false,
-   "hasResults": false,
-   "start": "2027-01-09",
-   "end": "2027-01-10",
-   "week": "1",
-   "deadline": "2026-12-24",
-   "organiser": "Lindholm",
-   "classes": [
-    {
-     "raw": "SEN A,B,C,D",
-     "ages": [
-      "SEN"
-     ],
-     "levels": [
-      "A",
-      "B",
-      "C",
-      "D"
-     ],
-     "days": "lø 09-sø 10"
-    }
-   ],
-   "place": {
-    "name": "Lindholm",
-    "lat": 55.0061,
-    "lon": 12.2236,
-    "km": 105,
-    "region": "Sjælland",
-    "min": 111,
-    "roadKm": 148
    }
   },
   {
