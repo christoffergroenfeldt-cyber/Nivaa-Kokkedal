@@ -1170,6 +1170,10 @@
   ],
   "118481": [
    {
+    "d": "2026-12-31",
+    "t": "Programmet er klar (lodtrækning og spilletider)"
+   },
+   {
     "d": "2026-12-11",
     "t": "Datoen er ændret til lør 9. jan (var lør 9. jan–søn 10. jan)"
    }
@@ -1490,5 +1494,5 @@
   "121355": "xf0d97bd952",
   "123773": "x1e6ada1a25"
  },
- "updated": "2026-12-31T05:17:46+00:00"
+ "updated": "2026-12-31T13:27:39+00:00"
 }

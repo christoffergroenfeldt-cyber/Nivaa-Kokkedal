@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:03:08+00:00",
+ "updated": "2026-12-31T13:14:53+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -16377,10 +16377,14 @@
   {
    "id": "118481",
    "links": [
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118481,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118481,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118481,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118481,-8"
    },
    "entryOpen": false,
    "hasResults": false,
