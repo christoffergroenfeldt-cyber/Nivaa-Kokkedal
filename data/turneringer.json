@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:14:53+00:00",
+ "updated": "2026-12-31T20:02:47+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -16535,10 +16535,14 @@
   {
    "id": "119269",
    "links": [
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119269,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#119269,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119269,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#119269,-8"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -16582,10 +16586,14 @@
   {
    "id": "118114",
    "links": [
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118114,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#118114,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118114,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#118114,-8"
    },
    "entryOpen": false,
    "hasResults": false,
@@ -16818,10 +16826,14 @@
   {
    "id": "116458",
    "links": [
-    "invitation"
+    "invitation",
+    "program",
+    "resultater"
    ],
    "urls": {
-    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116458,"
+    "invitation": "https://www.badmintonplayer.dk/DBF/Turnering/VisInvitation/#116458,",
+    "program": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116458,-8",
+    "resultater": "https://www.badmintonplayer.dk/DBF/Turnering/VisResultater/#116458,-8"
    },
    "entryOpen": false,
    "hasResults": false,
