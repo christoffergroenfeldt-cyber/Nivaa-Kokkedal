@@ -52,6 +52,10 @@
   ],
   "117495": [
    {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-16",
     "t": "Tilmeldingsfristen er ændret til tor 24. dec (var tor 17. dec)"
    }
@@ -548,6 +552,10 @@
   ],
   "116458": [
    {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-31",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    },
@@ -654,6 +662,10 @@
   ],
   "119269": [
    {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-31",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    },
@@ -696,6 +708,10 @@
   ],
   "115871": [
    {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-11-27",
     "t": "Invitationen er lagt ud"
    },
@@ -711,6 +727,10 @@
    }
   ],
   "116764": [
+   {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-12-03",
     "t": "Invitationen er lagt ud"
@@ -788,6 +808,10 @@
   ],
   "119105": [
    {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-01",
     "t": "Invitationen er lagt ud"
    }
@@ -849,6 +873,10 @@
    }
   ],
   "117623": [
+   {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-12-02",
     "t": "Invitationen er lagt ud"
@@ -970,6 +998,10 @@
   ],
   "118989": [
    {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-15",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    },
@@ -979,6 +1011,10 @@
    }
   ],
   "118386": [
+   {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-12-04",
     "t": "Invitationen er lagt ud"
@@ -1055,6 +1091,10 @@
    }
   ],
   "115811": [
+   {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-12-08",
     "t": "Invitationen er lagt ud"
@@ -1178,6 +1218,10 @@
   ],
   "118481": [
    {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-31",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    },
@@ -1245,6 +1289,10 @@
    }
   ],
   "116415": [
+   {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
    {
     "d": "2026-12-13",
     "t": "Invitationen er lagt ud"
@@ -1494,8 +1542,30 @@
   ],
   "118114": [
    {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   },
+   {
     "d": "2026-12-31",
     "t": "Programmet er klar (lodtrækning og spilletider)"
+   }
+  ],
+  "117777": [
+   {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "117329": [
+   {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
+   }
+  ],
+  "119854": [
+   {
+    "d": "2027-01-01",
+    "t": "Deltagerlisten er offentliggjort"
    }
   ]
  },
@@ -1508,5 +1578,5 @@
   "121355": "xf0d97bd952",
   "123773": "x1e6ada1a25"
  },
- "updated": "2026-12-31T20:15:43+00:00"
+ "updated": "2027-01-01T05:17:16+00:00"
 }
