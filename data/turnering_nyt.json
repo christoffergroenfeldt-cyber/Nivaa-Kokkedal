@@ -809,6 +809,10 @@
   "119105": [
    {
     "d": "2027-01-01",
+    "t": "Navnet er ændret til Værløse"
+   },
+   {
+    "d": "2027-01-01",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    },
    {
@@ -1212,6 +1216,14 @@
   ],
   "119790": [
    {
+    "d": "2027-01-01",
+    "t": "Nye rækker: U13 M"
+   },
+   {
+    "d": "2027-01-01",
+    "t": "Rækker fjernet: U13M - Puljer-cup alle kategorier"
+   },
+   {
     "d": "2026-12-12",
     "t": "Programmet er klar (lodtrækning og spilletider)"
    },
@@ -1582,5 +1594,5 @@
   "121355": "xf0d97bd952",
   "123773": "x1e6ada1a25"
  },
- "updated": "2027-01-01T14:01:18+00:00"
+ "updated": "2027-01-01T20:16:43+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:46:42+00:00",
+ "updated": "2027-01-01T20:02:56+00:00",
  "season": "2026",
  "source": "badmintonplayer.dk sæsonplan",
  "levels": [
@@ -14747,9 +14747,13 @@
      "days": "lø 19"
     },
     {
-     "raw": "U13M - Puljer-cup alle kategorier",
-     "ages": [],
-     "levels": [],
+     "raw": "U13 M",
+     "ages": [
+      "U13"
+     ],
+     "levels": [
+      "M"
+     ],
      "days": "lø 19-sø 20"
     },
     {
@@ -17027,7 +17031,7 @@
    "end": "2027-01-10",
    "week": "1",
    "deadline": "2026-12-24",
-   "organiser": "Værløse: Puljeturnering i single",
+   "organiser": "Værløse",
    "classes": [
     {
      "raw": "U15 E",
